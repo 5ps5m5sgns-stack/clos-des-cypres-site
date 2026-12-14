@@ -21,6 +21,7 @@ python3 -m venv ~/.venv-clos-min          # une seule fois, HORS du dépôt
 ```
 
 - Idempotent : relancé sans changement de source, il répond « inchangé » (mêmes octets).
+- Ensuite, relancer `python3 tools/version_assets.py` (adresse à empreinte des `.min.js`, voir plus bas).
 - `rjsmin` ne retire que les espaces et les commentaires (aucun renommage de variable) : le
   fichier est plus gros que l'ancien (≈ 17 Ko contre 13 Ko pour `main`), mais sans risque.
 - Avant d'écrire, le script vérifie que chaînes, gabarits et expressions régulières sont
@@ -28,6 +29,30 @@ python3 -m venv ~/.venv-clos-min          # une seule fois, HORS du dépôt
   fait un test de syntaxe avec JavaScriptCore (`osascript`, macOS) ou, à défaut, `node --check`.
 - `animations.min.js` n'est PAS régénéré par défaut : il date de l'ancienne chaîne et
   `animations.js` n'a pas changé. Ne le relancer que si `animations.js` est modifié.
+
+## Versionner CSS et JS (cache d'un an) : `version_assets.py`
+
+Les pages ne chargent pas `/style.min.css` ou `/main.min.js` mais leur copie versionnée, `/v/<empreinte>/style.min.css`
+(empreinte = 10 premiers caractères du sha256 du contenu). `_headers` sert `/v/*` avec
+`Cache-Control: public, max-age=31536000, immutable` : le navigateur garde le fichier un an sans revalider, et une
+modification change l'adresse, donc jamais de CSS ou de JS périmé.
+
+```sh
+python3 tools/version_assets.py          # écrit v/<empreinte>/..., met à jour toutes les pages .html, retire les anciennes copies
+python3 tools/version_assets.py --check  # ne modifie rien : « à jour » ou la liste des écarts (code retour 1)
+```
+
+- Fichiers concernés : `style.min.css`, `blog.css`, `main.min.js`, `consent.min.js`, `animations.min.js`, `lots-3d.js`,
+  `lotissement-3d-config.js`, `lotissement-3d.min.js` (liste `ASSETS` du script).
+- **On modifie toujours la source** (`style.min.css`, `main.js` puis `minify.py`, la vue 3D…), **jamais `v/`**, puis on
+  relance `version_assets.py`. `build_blog.py` calcule l'adresse de `blog.css` de la même façon et reprend les autres
+  dans `index.html` : relancé ensuite, il ne change rien.
+- Conséquence : une retouche de CSS ou de JS modifie toutes les pages HTML (nouvelle adresse), donc leur date de
+  dernier commit, leur `dateModified` et leur `lastmod`.
+
+Ordre complet avant de publier : modifier les pages ou les sources, `minify.py` si un `.js` a changé,
+`version_assets.py`, `sync_datemodified.py`, `build_blog.py`, `build_llms.py`, puis les contrôles (`--check` de chacun,
+`lastmod_check.py`, `csp_check.py`).
 
 ## Ce qui n'est PAS régénérable (chaîne d'origine perdue)
 
@@ -53,7 +78,7 @@ en cas d'écart, 2 si le dépôt est « shallow ».
 
 `python3 tools/sync_datemodified.py` aligne le `dateModified` des données structurées (JSON-LD) des pages de la racine
 sur la même date (`--check` pour seulement contrôler). Ordre conseillé avant de publier : modifier les pages, lancer
-`sync_datemodified.py`, `build_blog.py` (sitemap, flux), `build_llms.py`, puis commiter.
+`version_assets.py`, `sync_datemodified.py`, `build_blog.py` (sitemap, flux), `build_llms.py`, puis commiter.
 
 ## En-têtes de sécurité (CSP)
 

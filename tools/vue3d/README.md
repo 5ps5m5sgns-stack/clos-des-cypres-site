@@ -28,7 +28,7 @@ npm run build        # écrit ../../lotissement-3d.min.js (Three.js + la scène,
 python3 serveur.py   # http://127.0.0.1:8766/lots : le site comme en ligne, sans cache
 ```
 
-Toute modification d'un fichier de `src/` doit être suivie de `npm run build`, sinon le site ne change pas.
+Toute modification d'un fichier de `src/` doit être suivie de `npm run build`, puis (depuis la racine du dépôt) de `python3 tools/version_assets.py` : la page charge la copie versionnée `/v/<empreinte>/lotissement-3d.min.js`, sinon le site ne change pas. Idem après une modification de `lotissement-3d-config.js`.
 
 | Fichier | Rôle |
 | --- | --- |

@@ -48,6 +48,9 @@ from pathlib import Path
 
 sys.dont_write_bytecode = True
 
+# Adresse versionnée de blog.css (/v/<empreinte>/blog.css, cache d'un an) : même calcul que tools/version_assets.py.
+from version_assets import asset_url  # noqa: E402  (même dossier tools/)
+
 # =====================================================================================
 # 1. RÉGLAGES (tout ce qui peut changer un jour est ici)
 # =====================================================================================
@@ -1527,7 +1530,7 @@ class Builder:
                   '<meta name="twitter:image:alt" content="%s">' % esc(ialt)]
         items = list(t.head_items)
         k = next((n for n, it in enumerate(items) if it.lower().startswith("<script")), len(items))
-        items.insert(k, '<link rel="stylesheet" href="/blog.css">')
+        items.insert(k, '<link rel="stylesheet" href="%s">' % asset_url("blog.css", str(self.root)))
         lines += items
         ld_text = json.dumps(ld, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
         lines.append('<script type="application/ld+json">\n%s\n</script>' % ld_text)

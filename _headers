@@ -31,14 +31,16 @@
   Cross-Origin-Opener-Policy: same-origin
   X-DNS-Prefetch-Control: on
 
-# --- CSS et JavaScript : noms de fichier NON versionnés (style.min.css, main.min.js...) ---
-# On revalide à chaque chargement (réponse 304 quasi instantanée si inchangé) :
-# plus de CSS périmé chez les visiteurs après une mise en ligne.
-# Pour un cache long, il faudrait un nom à empreinte (style.<hash>.css) généré au build.
-/*.css
-  Cache-Control: public, max-age=0, must-revalidate
-/*.js
-  Cache-Control: public, max-age=0, must-revalidate
+# --- CSS et JavaScript VERSIONNÉS : /v/<empreinte>/<nom> (style.min.css, blog.css, main.min.js...) ---
+# Les pages ne chargent que ces copies, écrites par tools/version_assets.py : l'empreinte (sha256 du contenu) change
+# dès que le fichier change, l'adresse aussi. Cache d'un an, immuable : aucune revalidation, jamais de CSS périmé.
+# Ne jamais modifier un fichier de v/ à la main : modifier la source (style.min.css, main.js + minify.py...), puis
+# relancer python3 tools/version_assets.py.
+# Les fichiers d'origine (/style.min.css, /main.min.js...) restent servis sans règle : la plate-forme envoie alors
+# « public, max-age=0, must-revalidate » (comme pour le HTML). Pas de règle /*.css ni /*.js : elle s'ajouterait à
+# celle de /v/* (valeurs fusionnées, en-tête invalide).
+/v/*
+  Cache-Control: public, max-age=31536000, immutable
 
 # --- Fichiers dont le NOM ne change jamais de contenu : cache 1 an, immuable ---
 # Règle d'or : ne jamais écraser un fichier de ces dossiers sous le même nom
