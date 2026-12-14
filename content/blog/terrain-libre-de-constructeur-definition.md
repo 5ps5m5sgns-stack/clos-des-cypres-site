@@ -1,6 +1,6 @@
 ---
-title: Terrain libre de constructeur : définition et pièges
-description: Terrain libre de constructeur : ce que l'expression veut dire, la différence avec un terrain lié, CCMI ou architecte, et quoi demander avant de signer.
+title: Terrain libre de constructeur ou non : définition et pièges
+description: Terrain libre de constructeur : vous choisissez constructeur, architecte ou artisans. Non libre (terrain lié) : constructeur imposé. Différences et pièges.
 slug: terrain-libre-de-constructeur-definition
 date: 2026-10-05
 updated: 2026-10-09

@@ -1,6 +1,6 @@
 ---
 title: Quelle surface de terrain pour une maison avec piscine ?
-description: Surface de terrain pour une maison avec piscine : méthode de calcul, autorisation selon le bassin, taxe d'aménagement et distance aux limites.
+description: Surface de terrain pour une maison avec piscine : pas de minimum légal. Calcul pas à pas (emprise au sol, reculs, pleine terre), autorisation, taxe.
 slug: surface-terrain-maison-piscine
 date: 2026-10-06
 updated: 2026-10-09

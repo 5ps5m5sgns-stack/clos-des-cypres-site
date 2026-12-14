@@ -1,6 +1,6 @@
 ---
 title: Bornage terrain à bâtir : obligatoire ? Plan et frais
-description: Bornage terrain à bâtir : à quoi il sert, quand la vente l'exige, ce que fait le géomètre-expert, qui paie et comment lire un plan de bornage.
+description: Bornage terrain à bâtir : obligatoire à la vente d'un lot ? Qui paie le géomètre-expert, bornage amiable ou judiciaire, plan de bornage, borne disparue.
 slug: bornage-terrain-geometre
 date: 2026-10-14
 category: acheter-un-terrain

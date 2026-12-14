@@ -1,6 +1,6 @@
 ---
 title: Acheter un terrain en lotissement à Gardanne : les étapes
-description: Acheter un terrain en lotissement à Gardanne : étapes, documents remis avant signature, promesse, rétractation et délais pour construire.
+description: Acheter un terrain en lotissement à Gardanne : documents à recevoir avant de signer, promesse, rétractation de 10 jours, conditions suspensives, délais.
 slug: guide-acheter-terrain-lotissement-gardanne-biver
 date: 2026-10-05
 updated: 2026-11-11

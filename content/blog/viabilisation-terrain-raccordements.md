@@ -1,6 +1,6 @@
 ---
 title: Viabilisation d'un terrain : réseaux, démarches, qui paie
-description: Viabilisation d'un terrain : voirie, eau, assainissement, électricité (Enedis), fibre. Ce que comprend un terrain viabilisé, qui paie et quelles démarches.
+description: Viabilisation d'un terrain : voirie, eau, assainissement, électricité (Enedis), fibre. Ce qu'inclut un terrain viabilisé, qui paie, devis, délais.
 slug: viabilisation-terrain-raccordements
 date: 2026-10-09
 category: acheter-un-terrain

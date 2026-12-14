@@ -1,6 +1,6 @@
 ---
 title: Haie en limite de propriété : distances, clôture et mur
-description: Haie en limite de propriété : distances de plantation (2 m, 0,50 m), clôture et mur de 2 m. Déclaration préalable, lotissement et PLUi.
+description: Haie en limite de propriété : 2 m de la limite au-delà de 2 m de haut, 0,50 m sinon (code civil, art. 671). Clôture, mur, déclaration préalable, PLUi.
 slug: haie-arbres-cloture-limite-terrain-distances
 date: 2026-11-11
 category: construire-en-provence

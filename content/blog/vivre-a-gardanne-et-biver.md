@@ -1,6 +1,6 @@
 ---
-title: Vivre à Gardanne et à Biver : trajets, écoles, commerces
-description: Vivre à Gardanne et à Biver : distances vers Aix-en-Provence et Marseille, TER et bus, écoles, collèges, lycées, commerces et marché, avec sources.
+title: Fait-il bon vivre à Gardanne et à Biver ? Trajets, écoles
+description: Vivre à Gardanne et à Biver : Aix en 8 à 9 min et Marseille en 27 à 36 min en TER, écoles, 2 collèges, 2 lycées, marchés et commerces. Avec sources.
 slug: vivre-a-gardanne-et-biver
 date: 2026-10-09
 category: vivre-a-gardanne-biver

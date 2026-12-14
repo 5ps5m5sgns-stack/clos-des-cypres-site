@@ -96,7 +96,7 @@ INDEX_INTRO = ("Des guides pratiques pour acheter un terrain en lotissement, con
 # Texte d'accueil de l'index (Markdown, même moteur que les articles : liens, encadré). Il porte les deux appels
 # exigés (D55) : « Appelez-nous au … » (tel:) et « Envoyez-nous un message » (/contact), les liens vers les pages
 # commerciales (une ancre par cible) et le parcours de lecture. Un seul lien par ancre et par cible.
-INDEX_BODY_MD = """Une question, un projet ? [Appelez-nous au 06 09 20 45 90](tel:+33609204590) ou [envoyez-nous un message](/contact). Les huit [terrains libres de constructeur](/lots) du Clos des Cyprès sont à Biver.
+INDEX_BODY_MD = """Une question, un projet ? [Appelez-nous au 06 09 20 45 90](tel:+33609204590) ou [envoyez-nous un message](/contact#contact-form). Les huit [terrains libres de constructeur](/lots) du Clos des Cyprès sont à Biver.
 
 :::callout Par où commencer ?
 1. [Terrain à bâtir, constructible, viabilisé : les différences](/blog/terrain-a-batir-constructible-viabilise-differences/)
@@ -126,33 +126,36 @@ INDEX_CTA_MD = """:::cta Un projet de terrain à Biver ?
 Huit terrains à bâtir libres de constructeur, à Biver. Le prix vous est communiqué lors de notre échange.
 
 - [Appelez-nous au 06 09 20 45 90](tel:+33609204590)
-- [Envoyez-nous un message](/contact)
+- [Envoyez-nous un message](/contact#contact-form)
 - [Voir les huit lots](/lots)
 :::
 """
 
 # Bloc d'appel à l'action final (ajouté automatiquement sous chaque article)
 CTA_FINAL_TITLE = "Un projet de terrain à Biver, pour construire votre maison ?"
-CTA_FINAL_TEXT = ("Huit terrains à bâtir libres de constructeur, à Biver. Appelez-nous au 06 09 20 45 90 "
+CTA_FINAL_TEXT = ("Huit terrains à bâtir libres de constructeur, à Biver (Gardanne). Appelez-nous au 06 09 20 45 90 "
                   "ou envoyez-nous un message : le prix vous est communiqué lors de notre échange.")
 # Libellé du bouton vers la page « /terrain-a-batir-gardanne » : varié d'un article à l'autre (pas cinq liens
-# identiques vers la même page). Clé = slug ; un nouvel article reçoit le libellé par défaut.
-CTA_PILLAR_DEFAULT = "Présentation du programme"
+# identiques vers la même page), mais toujours DESCRIPTIF (ancre qui dit ce qu'on trouve : terrain, Gardanne), jamais
+# « Présentation du programme ». Clé = slug ; un nouvel article reçoit le libellé par défaut.
+CTA_PILLAR_DEFAULT = "Terrain à bâtir à Gardanne"
 CTA_PILLAR_LABELS = {
-    "budget-terrain-maison-pres-aix-gardanne": "Découvrir le programme",
-    "construire-sur-terrain-en-pente-restanques-provence": "Les terrains du lotissement",
-    "guide-acheter-terrain-lotissement-gardanne-biver": "Le Clos des Cyprès en détail",
-    "terrain-libre-de-constructeur-definition": "Présentation des terrains",
-    "verifier-avant-dacheter-terrain-biver-gardanne": "La page du terrain à Biver",
-    "terrain-a-batir-constructible-viabilise-differences": "Le terrain à bâtir à Gardanne",
-    "construire-sa-maison-etapes-du-terrain-aux-cles": "Découvrir le terrain à bâtir",
-    "surface-terrain-maison-piscine": "Le terrain à Gardanne en détail",
+    "budget-terrain-maison-pres-aix-gardanne": "Terrain à vendre à Gardanne",
+    "construire-sur-terrain-en-pente-restanques-provence": "Terrain constructible à Gardanne",
+    "guide-acheter-terrain-lotissement-gardanne-biver": "Terrain à bâtir à Biver (Gardanne)",
+    "terrain-libre-de-constructeur-definition": "Terrains à vendre à Gardanne",
+    "verifier-avant-dacheter-terrain-biver-gardanne": "Terrain constructible à Biver",
+    "terrain-a-batir-constructible-viabilise-differences": "Terrains viabilisés à Gardanne",
+    "construire-sa-maison-etapes-du-terrain-aux-cles": "Faire construire à Gardanne",
+    "surface-terrain-maison-piscine": "Le terrain à bâtir à Gardanne",
+    "fenetre-limite-propriete-distances-vues-voisin": "Terrains à bâtir à Biver",
+    "vivre-a-gardanne-et-biver": "Terrain à vendre à Biver",
 }
 CTA_FINAL_BUTTONS = (("Appelez-nous au " + PHONE_DISPLAY.replace(" ", "\u00a0"), "tel:" + PHONE_TEL),
                      ("Voir les huit lots", "/lots"),
                      (CTA_PILLAR_DEFAULT, "/terrain-a-batir-gardanne"),
-                     ("Envoyez-nous un message", "/contact"))
-CTA_DEFAULT_BUTTONS = (("Voir les huit lots", "/lots"), ("Envoyez-nous un message", "/contact"))
+                     ("Envoyez-nous un message", "/contact#contact-form"))
+CTA_DEFAULT_BUTTONS = (("Voir les huit lots", "/lots"), ("Envoyez-nous un message", "/contact#contact-form"))
 # Couvertures : variantes allégées « <nom>-<largeur>.<ext> » placées à côté de l'image (ex. couverture-640.avif,
 # couverture-1024.avif). Si elles existent, la page déclare un srcset (la largeur d'origine reste le dernier choix) ;
 # sinon l'image est servie seule, comme avant. « sizes » = largeur d'affichage réelle (voir blog.css).

@@ -1,6 +1,6 @@
 ---
-title: Fenêtre en limite de propriété : les distances de vue
-description: Fenêtre en limite de propriété : 1,90 m pour une vue droite, 0,60 m pour une vue oblique, balcon, terrasse et jours de souffrance (code civil).
+title: Fenêtre en limite de propriété : distances du code civil
+description: Fenêtre en limite de propriété : 1,90 m en vue droite, 0,60 m en vue oblique (code civil, art. 678 et 679). Mesure, balcon, terrasse, jour de souffrance.
 slug: fenetre-limite-propriete-distances-vues-voisin
 date: 2026-11-11
 category: construire-en-provence

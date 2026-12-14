@@ -1,6 +1,6 @@
 ---
-title: Sécurité d'une piscine privée : barrière, alarme, couverture
-description: Sécurité d'une piscine privée : barrière, alarme, couverture ou abri, un dispositif au moins, normes NF et amende de 45 000 €. Les règles.
+title: Sécurité d'une piscine privée : alarme, barrière ou abri ?
+description: Sécurité d'une piscine privée : alarme, barrière, couverture ou abri, un dispositif normé suffit (NF P90-306 à 309). Note à remettre, amende de 45 000 €.
 slug: piscine-privee-securite-barriere-alarme-couverture-abri
 date: 2026-11-11
 category: construire-en-provence
