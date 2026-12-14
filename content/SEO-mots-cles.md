@@ -80,3 +80,12 @@ Audit mesuré des 47 pages (titres, descriptions, h1, canoniques, données struc
 - **Données structurées** : `/lots` est aussi déclarée `RealEstateListing` ; `alternateName` du site. Pas de `Product` ni d'`Offer` : aucun prix n'est public.
 
 À faire quand la Search Console sera connectée : juger `/terrain-a-batir-provence` (la plus générale des quatre pages locales) sur ses impressions réelles ; sans impression, la fusionner dans `/terrain-a-batir-gardanne` par une redirection 301.
+
+## 7. Reprise du 14 décembre 2026 (Search Console, trois mois)
+
+Totaux : 58 clics, 1 722 impressions, CTR 3,4 %, position moyenne 14,9. Les guides ont beaucoup d'impressions et presque aucun clic ; les requêtes locales transactionnelles (« terrain à bâtir Gardanne », « terrain à vendre Gardanne », « lotissement Gardanne ») restent rares ou loin (positions 50 à 70).
+
+- **Titres et descriptions réécrits** (front matter, le h1 suit le titre) : terrain libre de constructeur (« ou non » : requête « terrain non libre de constructeur »), fenêtre en limite de propriété (« code civil », distances chiffrées dans la description), sécurité d'une piscine privée (« alarme » en tête), vivre à Gardanne (« Fait-il bon vivre… »), et les descriptions de six autres guides (surface pour une piscine, constructible/viabilisé, bornage, viabilisation, haie, acheter en lotissement). Le corps des articles n'a pas changé : les requêtes visées y avaient déjà leur réponse (questions fréquentes).
+- **Pages de la racine** : `/lots` vise « lotissement neuf Gardanne » ; `/environnement` « Biver, quartier de Gardanne » ; `/terrain-a-batir-provence` « terrain à bâtir Bouches-du-Rhône ». Accueil et `/terrain-a-batir-gardanne` : « Gardanne » dans les intertitres, une question fréquente de plus chacune (où trouver un terrain à vendre à Gardanne ; comment faire construire à Gardanne), fil d'Ariane « Terrain à bâtir à Gardanne ». Titre de l'accueil inchangé (CTR 20,8 %).
+- **Requêtes écartées** : « alarme / sécurité piscine privée 06, Nice » (hors région, position 50) ; « cloture persienne gardanne » (aucun contenu vérifié sur le sujet).
+- À revoir en mars 2027 : CTR des pages modifiées, et `/terrain-a-batir-provence` (position 30) sur la requête « Bouches-du-Rhône ».

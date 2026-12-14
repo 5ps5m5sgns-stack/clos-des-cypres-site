@@ -3617,3 +3617,6 @@ section[id], div[id="permis"] { scroll-margin-top: 4.5rem; }
 .vue-lots { max-width: 70rem; margin: 0 auto 2.4rem; }
 .vue-lots .ed-figure { border-radius: 14px; border: 1px solid var(--trait); box-shadow: 0 20px 44px rgba(31, 48, 40, .16); }
 .vue-lots figcaption { margin-top: .9rem; text-align: center; }
+
+/* Formulaire atteint par un lien /contact#contact-form : ne pas le cacher sous la barre de navigation fixe */
+#contact-form { scroll-margin-top: 5.5rem; }
