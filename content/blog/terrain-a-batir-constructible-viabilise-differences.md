@@ -121,7 +121,7 @@ Tableau : Acheter en lotissement ou hors lotissement
 | Rétractation | 10 jours si le lot est vendu sous permis d'aménager | Pas de délai de 10 jours pour un terrain à bâtir (notaires.fr) |
 | Protection de l'acquéreur | Règlement de lotissement et cahier des charges | Condition suspensive d'obtention du permis, « fortement conseillée » (notaires.fr) |
 
-La démarche complète, de la promesse à l'acte : [acheter un terrain en lotissement à Gardanne : les étapes](/blog/guide-acheter-terrain-lotissement-gardanne-biver/). Pour la nature de ces lots, lisez aussi [terrain libre de constructeur : sens, avantages et limites](/blog/terrain-libre-de-constructeur-definition/).
+La démarche complète, de la promesse à l'acte : [acheter un terrain en lotissement à Gardanne : les étapes](/blog/guide-acheter-terrain-lotissement-gardanne-biver/). Pour la nature de ces lots, lisez aussi [terrain libre de constructeur : sens, avantages et limites](/blog/terrain-libre-de-constructeur-definition/). Avantages et inconvénients de chaque formule, y compris le lot détaché d'un jardin : [lotissement ou terrain isolé](/blog/lotissement-ou-terrain-isole-avantages-inconvenients/).
 
 ### Qu'est-ce qu'un terrain en dent creuse ?
 

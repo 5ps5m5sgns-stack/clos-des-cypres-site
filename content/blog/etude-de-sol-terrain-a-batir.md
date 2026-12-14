@@ -151,6 +151,9 @@ En zone d'exposition moyenne ou forte, oui à la vente (G1). Avant de construire
 ### Quelle différence entre l'étude de sol G1, G2 et G3 ?
 La G1 est l'étude préalable : elle identifie les risques du site et donne des principes généraux, sans dimensionner les fondations. La G2 est l'étude de conception : elle fixe les prescriptions pour votre maison. La G3 est l'étude et le suivi d'exécution, réalisés pour l'entreprise pendant les travaux ; la G4 les supervise pour le maître d'ouvrage.
 
+### L'étude de sol G2 est-elle obligatoire ?
+Pas en tant que telle. En zone d'exposition moyenne ou forte au retrait-gonflement des argiles, le constructeur a le choix : suivre les recommandations d'une étude de conception (G2), ou appliquer les techniques particulières de construction fixées par arrêté (CCH, art. L. 132-7). Hors de ces zones, la loi ELAN n'impose rien. La G2, à la charge du maître d'ouvrage, ne vaut que pour le projet étudié.
+
 ### Qui fournit l'étude de sol lors de la vente d'un terrain ?
 Le vendeur, à ses frais, en zone d'exposition moyenne ou forte. Elle est annexée à la promesse de vente ou, à défaut, à l'acte, puis suit le titre de propriété. Les textes ne prévoient pas de sanction propre en cas d'oubli, mais les notaires rappellent que le droit commun (vices du consentement, vices cachés) reste applicable.
 

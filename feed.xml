@@ -5,9 +5,41 @@
     <link>https://clos-des-cypres.fr/blog/</link>
     <description>Guides pratiques pour acheter un terrain à bâtir et construire sa maison en Provence, près de Biver : démarches, règles, budget et financement.</description>
     <language>fr-FR</language>
-    <lastBuildDate>Wed, 11 Nov 2026 08:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 08:00:00 GMT</lastBuildDate>
     <generator>build_blog.py</generator>
     <atom:link href="https://clos-des-cypres.fr/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Clôture à Gardanne : hauteur, PLUi et déclaration préalable</title>
+      <link>https://clos-des-cypres.fr/blog/cloture-gardanne-regles-plui-declaration-prealable/</link>
+      <guid isPermaLink="true">https://clos-des-cypres.fr/blog/cloture-gardanne-regles-plui-declaration-prealable/</guid>
+      <pubDate>Mon, 14 Dec 2026 08:00:00 GMT</pubDate>
+      <category>Construire en Provence</category>
+      <description>Clôture à Gardanne : 2 m au plus, mur bahut de 1,20 m côté rue, persienne ou grillage, déclaration préalable. Les règles du PLUi du Pays d'Aix.</description>
+    </item>
+    <item>
+      <title>Faire construire à Gardanne : PLUi, démarches et délais</title>
+      <link>https://clos-des-cypres.fr/blog/faire-construire-a-gardanne-plui-demarches-delais/</link>
+      <guid isPermaLink="true">https://clos-des-cypres.fr/blog/faire-construire-a-gardanne-plui-demarches-delais/</guid>
+      <pubDate>Mon, 14 Dec 2026 08:00:00 GMT</pubDate>
+      <category>Construire en Provence</category>
+      <description>Faire construire à Gardanne : PLUi du Pays d'Aix, risques, permis au service urbanisme, raccordements, taxes. Étapes et délais, du terrain aux clés.</description>
+    </item>
+    <item>
+      <title>Lotissement ou terrain isolé : avantages et inconvénients</title>
+      <link>https://clos-des-cypres.fr/blog/lotissement-ou-terrain-isole-avantages-inconvenients/</link>
+      <guid isPermaLink="true">https://clos-des-cypres.fr/blog/lotissement-ou-terrain-isole-avantages-inconvenients/</guid>
+      <pubDate>Mon, 14 Dec 2026 08:00:00 GMT</pubDate>
+      <category>Acheter un terrain</category>
+      <description>Lotissement ou terrain isolé (en diffus) : bornage, viabilisation, règlement, rétractation, stabilité des règles. Les vraies différences avant d'acheter.</description>
+    </item>
+    <item>
+      <title>Terrain piscinable : ce qu'il faut vérifier avant d'acheter</title>
+      <link>https://clos-des-cypres.fr/blog/terrain-piscinable-verifier-avant-achat/</link>
+      <guid isPermaLink="true">https://clos-des-cypres.fr/blog/terrain-piscinable-verifier-avant-achat/</guid>
+      <pubDate>Mon, 14 Dec 2026 08:00:00 GMT</pubDate>
+      <category>Acheter un terrain</category>
+      <description>Terrain piscinable : PLU, pleine terre, reculs, sol argileux, zone inondable, accès, eau et vidange. La liste à vérifier avant d'acheter un terrain.</description>
+    </item>
     <item>
       <title>Abri de jardin et annexe : déclaration ou permis ?</title>
       <link>https://clos-des-cypres.fr/blog/abri-de-jardin-annexe-declaration-permis-surface/</link>
@@ -135,38 +167,6 @@
       <pubDate>Wed, 14 Oct 2026 08:00:00 GMT</pubDate>
       <category>Acheter un terrain</category>
       <description>Débroussaillement obligatoire en Provence : qui débroussaille, sur 50 ou 100 m, chez les voisins, et ce que change la vente d'un terrain à bâtir.</description>
-    </item>
-    <item>
-      <title>Financer l'achat d'un terrain à bâtir : prêt, apport, PTZ</title>
-      <link>https://clos-des-cypres.fr/blog/financer-achat-terrain-a-batir-pret/</link>
-      <guid isPermaLink="true">https://clos-des-cypres.fr/blog/financer-achat-terrain-a-batir-pret/</guid>
-      <pubDate>Wed, 14 Oct 2026 08:00:00 GMT</pubDate>
-      <category>Financer son projet</category>
-      <description>Financer l'achat d'un terrain à bâtir : prêt terrain seul ou global, apport, déblocage des fonds, PTZ, Action Logement, condition suspensive (règles 2026).</description>
-    </item>
-    <item>
-      <title>Promesse de vente terrain lotissement : jusqu'à l'acte</title>
-      <link>https://clos-des-cypres.fr/blog/promesse-de-vente-terrain-lotissement/</link>
-      <guid isPermaLink="true">https://clos-des-cypres.fr/blog/promesse-de-vente-terrain-lotissement/</guid>
-      <pubDate>Wed, 14 Oct 2026 08:00:00 GMT</pubDate>
-      <category>Acheter un terrain</category>
-      <description>Promesse de vente terrain lotissement : promesse ou compromis, indemnité d'immobilisation, rétractation, conditions suspensives, puis acte chez le notaire.</description>
-    </item>
-    <item>
-      <title>Règlement de lotissement, cahier des charges, PLUi : guide</title>
-      <link>https://clos-des-cypres.fr/blog/reglement-lotissement-cahier-des-charges/</link>
-      <guid isPermaLink="true">https://clos-des-cypres.fr/blog/reglement-lotissement-cahier-des-charges/</guid>
-      <pubDate>Wed, 14 Oct 2026 08:00:00 GMT</pubDate>
-      <category>Acheter un terrain</category>
-      <description>Règlement de lotissement, cahier des charges, PLUi : ce que chacun impose, ce qu'il devient après dix ans et ce qu'il faut lire avant de signer.</description>
-    </item>
-    <item>
-      <title>Certificat d'urbanisme : à quoi sert-il avant d'acheter ?</title>
-      <link>https://clos-des-cypres.fr/blog/certificat-d-urbanisme-terrain-a-batir/</link>
-      <guid isPermaLink="true">https://clos-des-cypres.fr/blog/certificat-d-urbanisme-terrain-a-batir/</guid>
-      <pubDate>Fri, 09 Oct 2026 08:00:00 GMT</pubDate>
-      <category>Acheter un terrain</category>
-      <description>Certificat d'urbanisme : CUa ou CUb, Cerfa, demande en ligne, délais et validité de 18 mois. Ce qu'il garantit avant d'acheter un terrain à bâtir.</description>
     </item>
   </channel>
 </rss>

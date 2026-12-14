@@ -75,7 +75,7 @@ Un mur de soutènement sur un terrain en pente est un cas à part : voir [constr
 
 ## Dans un lotissement : lire le règlement avant de choisir sa clôture
 
-Dans un lotissement, le règlement fixe souvent des règles propres : hauteur et type de clôture, plantations, aspect. Il s'ajoute au PLUi et peut être plus strict, jamais plus souple. Avant de commander une clôture ou une haie, demandez le règlement et le cahier des charges : [règlement de lotissement et cahier des charges, ce qu'ils imposent](/blog/reglement-lotissement-cahier-des-charges/).
+Dans un lotissement, le règlement fixe souvent des règles propres : hauteur et type de clôture, plantations, aspect. Il s'ajoute au PLUi et peut être plus strict, jamais plus souple. Avant de commander une clôture ou une haie, demandez le règlement et le cahier des charges : [règlement de lotissement et cahier des charges, ce qu'ils imposent](/blog/reglement-lotissement-cahier-des-charges/). Hauteur, mur bahut et portail à Gardanne : voir [clôture à Gardanne : hauteur, PLUi et déclaration préalable](/blog/cloture-gardanne-regles-plui-declaration-prealable/).
 
 Pour un terrain du Clos des Cyprès, ces documents se consultent lors de notre échange.
 
