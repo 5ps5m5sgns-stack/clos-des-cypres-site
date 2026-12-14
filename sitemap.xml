@@ -15,10 +15,22 @@
   <url>
     <loc>https://clos-des-cypres.fr/lots</loc>
     <lastmod>2026-11-25</lastmod>
+    <image:image>
+      <image:loc>https://clos-des-cypres.fr/images-optimized/apercu-lotissement-3d-v2.webp</image:loc>
+      <image:title>Vue 3D du lotissement : huit parcelles autour d'une voie en impasse et de sa placette, avec des maisons figurées à titre indicatif</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://clos-des-cypres.fr/assets-optimized/DJI_0080.webp</image:loc>
+      <image:title>Photo drone du terrain du Clos des Cyprès à Biver, bordé d'un bois de pins, avec le hameau à gauche et des collines à l'horizon, mai 2026</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://clos-des-cypres.fr/terrain-a-batir-gardanne</loc>
     <lastmod>2026-11-25</lastmod>
+    <image:image>
+      <image:loc>https://clos-des-cypres.fr/images-optimized/hero-aerial-villas-golden-hour.webp</image:loc>
+      <image:title>Visualisation aérienne illustrative, non contractuelle, du lotissement Le Clos des Cyprès à Biver : maisons à toits de tuiles et piscines en lisière de bois</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://clos-des-cypres.fr/terrain-a-batir-aix-en-provence</loc>
@@ -67,6 +79,74 @@
     <image:image>
       <image:loc>https://clos-des-cypres.fr/images-optimized/vue-zenithale-lotissement.webp</image:loc>
       <image:title>Vue d'ambiance non contractuelle : le Clos des Cyprès imaginé, à la verticale</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://clos-des-cypres.fr/assets-optimized/DJI_0066.webp</image:loc>
+      <image:title>Photo aérienne du terrain à bâtir du Clos des Cyprès, à Biver : prairie, voie, village et montagne Sainte-Victoire à l'horizon</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://clos-des-cypres.fr/assets-optimized/DJI_0072.webp</image:loc>
+      <image:title>Photo aérienne de la prairie, d'une haie de conifères et du village de Biver, avec la Sainte-Victoire qui se devine au loin</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://clos-des-cypres.fr/assets-optimized/DJI_0047.webp</image:loc>
+      <image:title>Photo aérienne de la prairie entourée de pins, avec des collines boisées et un sommet rocheux à l'horizon</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://clos-des-cypres.fr/assets-optimized/DJI_0078.webp</image:loc>
+      <image:title>Photo aérienne de la prairie en bordure du village de Biver, d'un bois de pins et de collines rocheuses à l'horizon</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://clos-des-cypres.fr/assets-optimized/DJI_0065.webp</image:loc>
+      <image:title>Photo aérienne de la prairie, d'une haie de conifères et d'une voie, avec le village de Biver et la montagne Sainte-Victoire à l'horizon</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://clos-des-cypres.fr/assets-optimized/DJI_0080.webp</image:loc>
+      <image:title>Photo aérienne de la prairie bordée d'un bois de pins, avec le hameau de Biver à gauche et des collines à l'horizon</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://clos-des-cypres.fr/assets-optimized/DJI_0073.webp</image:loc>
+      <image:title>Photo aérienne d'une haie de conifères et de pins au premier plan, avec la prairie, la voie et le quartier de Biver derrière</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://clos-des-cypres.fr/assets-optimized/DJI_0051.webp</image:loc>
+      <image:title>Photo aérienne du terrain à bâtir du Clos des Cyprès, à Biver : prairie, village et pinède, avec les collines au loin</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://clos-des-cypres.fr/assets-optimized/DJI_0070.webp</image:loc>
+      <image:title>Photo aérienne du terrain à bâtir du Clos des Cyprès, à Biver : prairie bordée d'une haie dense, village et montagne au loin</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://clos-des-cypres.fr/assets-optimized/DJI_0043.webp</image:loc>
+      <image:title>Photo aérienne du terrain à bâtir du Clos des Cyprès, à Biver : prairie, clôture et voie d'accès, vues de près</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://clos-des-cypres.fr/assets-optimized/DJI_0044.webp</image:loc>
+      <image:title>Photo aérienne du terrain à bâtir du Clos des Cyprès, à Biver : prairie, haie et maisons voisines, vues depuis la voie</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://clos-des-cypres.fr/assets-optimized/DJI_0046.webp</image:loc>
+      <image:title>Photo aérienne du terrain à bâtir du Clos des Cyprès, à Biver : prairie bordée de haies, avec le quartier voisin</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://clos-des-cypres.fr/assets-optimized/DJI_0061.webp</image:loc>
+      <image:title>Photo aérienne du terrain à bâtir du Clos des Cyprès, à Biver : voie d'accès bordée de haies, vue à basse altitude</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://clos-des-cypres.fr/assets-optimized/DJI_0062.webp</image:loc>
+      <image:title>Photo aérienne du terrain à bâtir du Clos des Cyprès, à Biver : voie goudronnée le long de la prairie, vue à basse altitude</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://clos-des-cypres.fr/assets-optimized/DJI_0054.webp</image:loc>
+      <image:title>Photo aérienne du terrain à bâtir du Clos des Cyprès, à Biver : vue à la verticale de la prairie, de ses haies et de la voie</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://clos-des-cypres.fr/assets-optimized/DJI_0056.webp</image:loc>
+      <image:title>Photo aérienne du terrain à bâtir du Clos des Cyprès, à Biver : vue à la verticale de la prairie, de la voie et des maisons voisines</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://clos-des-cypres.fr/assets-optimized/DJI_0050.webp</image:loc>
+      <image:title>Photo aérienne du terrain à bâtir de Biver, du village et d'un bois de pins, avec des collines rocheuses à l'horizon</image:title>
     </image:image>
   </url>
   <url>
