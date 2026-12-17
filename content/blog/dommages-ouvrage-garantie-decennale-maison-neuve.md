@@ -108,7 +108,7 @@ Avec un architecte ou un maître d'œuvre qui coordonne des entreprises, il n'y 
 :::cta Choisir son terrain avant de choisir son constructeur
 Les huit terrains du Clos des Cyprès sont libres de constructeur : vous choisissez qui construit, et comment. Le plan, la disponibilité et le prix des lots vous sont communiqués lors de notre échange.
 
-- [Appelez-nous au 06 09 20 45 90](tel:+33609204590)
+- [Appelez-nous au 06 20 53 43 92](tel:+33620534392)
 - [Voir les huit lots](/lots)
 - [Envoyez-nous un message](/contact)
 :::

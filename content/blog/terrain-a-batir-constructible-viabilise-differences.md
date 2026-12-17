@@ -84,7 +84,7 @@ Un troisième sens, plus exigeant, sert en cas d'expropriation : le code de l'ex
 :::cta Un terrain à bâtir viabilisé à Biver ?
 Huit terrains libres de constructeur, proposés par l'aménageur PONTHIEU DH à Biver. Le plan, la disponibilité et le prix des lots vous sont communiqués lors de notre échange.
 
-- [Appelez-nous au 06 09 20 45 90](tel:+33609204590)
+- [Appelez-nous au 06 20 53 43 92](tel:+33620534392)
 - [Voir les huit lots](/lots)
 - [Envoyez-nous un message](/contact)
 :::
@@ -168,7 +168,7 @@ Le droit ne pose pas de délai général : en 2017, le Gouvernement a indiqué n
 Oui, si le PLU ou le PLUi le reclasse en zone agricole ou naturelle. Sans certificat d'urbanisme valide ni autorisation définitive, il n'y a pas de droits acquis, et en principe pas d'indemnité. Prévoyez une condition suspensive de permis dans la promesse.
 
 ### Les terrains du Clos des Cyprès sont-ils viabilisés ?
-Oui : les lots seront livrés viabilisés et bornés, proposés par l'aménageur PONTHIEU DH. Les réseaux sont amenés en limite de chaque lot ; le branchement de la maison est en général à la charge de l'acquéreur. Appelez-nous au [06 09 20 45 90](tel:+33609204590) ou [envoyez-nous un message](/contact).
+Oui : les lots seront livrés viabilisés et bornés, proposés par l'aménageur PONTHIEU DH. Les réseaux sont amenés en limite de chaque lot ; le branchement de la maison est en général à la charge de l'acquéreur. Appelez-nous au [06 20 53 43 92](tel:+33620534392) ou [envoyez-nous un message](/contact).
 :::
 
 :::source Sources

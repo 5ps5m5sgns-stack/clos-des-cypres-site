@@ -88,7 +88,7 @@ Le contrat prévoit des pénalités de retard de livraison, d'**au moins 1/3 000
 :::cta Un projet de terrain à Biver ?
 Les huit terrains du Clos des Cyprès sont libres de constructeur. Le plan, la disponibilité et le prix vous sont communiqués lors de notre échange.
 - [Voir les huit lots](/lots)
-- [Appelez-nous au 06 09 20 45 90](tel:+33609204590)
+- [Appelez-nous au 06 20 53 43 92](tel:+33620534392)
 - [Nous contacter](/contact)
 :::
 

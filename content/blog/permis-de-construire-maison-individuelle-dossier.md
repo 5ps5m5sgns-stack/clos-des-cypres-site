@@ -72,7 +72,7 @@ Gardez la preuve du dépôt. En cas de dépôt électronique, c'est l'accusé de
 :::cta Un terrain pour votre projet de maison à Biver ?
 Huit terrains à bâtir libres de constructeur, de 500 à 1 133 m², livrés viabilisés et bornés. Le plan, la disponibilité et le prix des lots vous sont communiqués lors de notre échange avec l'aménageur.
 
-- [Appelez-nous au 06 09 20 45 90](tel:+33609204590)
+- [Appelez-nous au 06 20 53 43 92](tel:+33620534392)
 - [Voir les huit lots](/lots)
 - [Envoyez-nous un message](/contact)
 :::

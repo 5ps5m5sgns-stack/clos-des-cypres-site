@@ -140,7 +140,7 @@ Tableau : De la promesse à l'acte authentique d'un lot, étape par étape
 :::cta Un projet de terrain à Biver ?
 Huit lots libres de constructeur, de 500 à 1 133 m², à Biver (Gardanne). Le plan, la disponibilité, le prix et les termes de l'avant-contrat vous sont présentés lors de notre échange avec l'aménageur PONTHIEU DH ; le notaire en vérifie la portée juridique.
 
-- [Appelez-nous au 06 09 20 45 90](tel:+33609204590)
+- [Appelez-nous au 06 20 53 43 92](tel:+33620534392)
 - [Voir les huit lots](/lots)
 - [Envoyez-nous un message](/contact)
 :::

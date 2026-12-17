@@ -82,7 +82,7 @@ Pour un terrain du Clos des Cyprès, ces documents se consultent lors de notre �
 :::cta Un projet de terrain à Biver ?
 Les huit terrains du Clos des Cyprès sont libres de constructeur. Le plan, la disponibilité et le prix vous sont communiqués lors de notre échange.
 - [Voir les huit lots](/lots)
-- [Appelez-nous au 06 09 20 45 90](tel:+33609204590)
+- [Appelez-nous au 06 20 53 43 92](tel:+33620534392)
 - [Nous contacter](/contact)
 :::
 

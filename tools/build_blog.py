@@ -60,8 +60,8 @@ SITE_NAME = "Le Clos des Cyprès"
 FEED_TITLE = "Blog du Clos des Cyprès"
 AUTHOR_DISPLAY = "L'équipe du Clos des Cyprès"    # nom affiché (jamais de personne inventée)
 AUTHOR_LD_NAME = "Le Clos des Cyprès"             # auteur dans le JSON-LD : l'Organization
-PHONE_DISPLAY = "06 09 20 45 90"
-PHONE_TEL = "+33609204590"
+PHONE_DISPLAY = "06 20 53 43 92"
+PHONE_TEL = "+33620534392"
 
 PAGE_SIZE = 40            # articles par page d'index
 FEED_SIZE = 20            # articles dans le flux RSS
@@ -96,7 +96,7 @@ INDEX_INTRO = ("Des guides pratiques pour acheter un terrain en lotissement, con
 # Texte d'accueil de l'index (Markdown, même moteur que les articles : liens, encadré). Il porte les deux appels
 # exigés (D55) : « Appelez-nous au … » (tel:) et « Envoyez-nous un message » (/contact), les liens vers les pages
 # commerciales (une ancre par cible) et le parcours de lecture. Un seul lien par ancre et par cible.
-INDEX_BODY_MD = """Une question, un projet ? [Appelez-nous au 06 09 20 45 90](tel:+33609204590) ou [envoyez-nous un message](/contact#contact-form). Les huit [terrains libres de constructeur](/lots) du Clos des Cyprès sont à Biver.
+INDEX_BODY_MD = """Une question, un projet ? [Appelez-nous au 06 20 53 43 92](tel:+33620534392) ou [envoyez-nous un message](/contact#contact-form). Les huit [terrains libres de constructeur](/lots) du Clos des Cyprès sont à Biver.
 
 :::callout Par où commencer ?
 1. [Terrain à bâtir, constructible, viabilisé : les différences](/blog/terrain-a-batir-constructible-viabilise-differences/)
@@ -125,7 +125,7 @@ BLOG_HERO_DECOR = (
 INDEX_CTA_MD = """:::cta Un projet de terrain à Biver ?
 Huit terrains à bâtir libres de constructeur, à Biver. Le prix vous est communiqué lors de notre échange.
 
-- [Appelez-nous au 06 09 20 45 90](tel:+33609204590)
+- [Appelez-nous au 06 20 53 43 92](tel:+33620534392)
 - [Envoyez-nous un message](/contact#contact-form)
 - [Voir les huit lots](/lots)
 :::
@@ -133,7 +133,7 @@ Huit terrains à bâtir libres de constructeur, à Biver. Le prix vous est commu
 
 # Bloc d'appel à l'action final (ajouté automatiquement sous chaque article)
 CTA_FINAL_TITLE = "Un projet de terrain à Biver, pour construire votre maison ?"
-CTA_FINAL_TEXT = ("Huit terrains à bâtir libres de constructeur, à Biver (Gardanne). Appelez-nous au 06 09 20 45 90 "
+CTA_FINAL_TEXT = ("Huit terrains à bâtir libres de constructeur, à Biver (Gardanne). Appelez-nous au 06 20 53 43 92 "
                   "ou envoyez-nous un message : le prix vous est communiqué lors de notre échange.")
 # Libellé du bouton vers la page « /terrain-a-batir-gardanne » : varié d'un article à l'autre (pas cinq liens
 # identiques vers la même page), mais toujours DESCRIPTIF (ancre qui dit ce qu'on trouve : terrain, Gardanne), jamais

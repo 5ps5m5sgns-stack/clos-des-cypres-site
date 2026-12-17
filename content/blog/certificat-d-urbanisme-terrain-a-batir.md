@@ -87,7 +87,7 @@ Oui, de plus en plus souvent. Depuis le 1er janvier 2022, toute commune doit pou
 Les huit terrains du Clos des Cyprès sont libres de constructeur. Le plan, la disponibilité et le prix vous sont communiqués lors de notre échange.
 
 - [Voir les huit lots](/lots)
-- [Appelez-nous au 06 09 20 45 90](tel:+33609204590)
+- [Appelez-nous au 06 20 53 43 92](tel:+33620534392)
 - [Nous contacter](/contact)
 :::
 
@@ -151,7 +151,7 @@ Interrogez donc l'aménageur : il peut indiquer quels documents sont disponibles
 - Le règlement ajoute-t-il des règles à celles du PLUi : implantation, aspect, clôtures ?
 - Comment obtenir un CU pour mon lot, et à quel moment déposer le permis de construire ?
 
-Au Clos des Cyprès, huit [terrains libres de constructeur](/lots) à Biver, le plan, la disponibilité et le prix des lots sont communiqués lors de notre échange : appelez-nous au [06 09 20 45 90](tel:+33609204590) ou [envoyez-nous un message](/contact) pour poser vos questions sur les documents disponibles. Les étapes d'un achat en lotissement sont décrites dans le [guide pour acheter un terrain en lotissement à Gardanne](/blog/guide-acheter-terrain-lotissement-gardanne-biver/).
+Au Clos des Cyprès, huit [terrains libres de constructeur](/lots) à Biver, le plan, la disponibilité et le prix des lots sont communiqués lors de notre échange : appelez-nous au [06 20 53 43 92](tel:+33620534392) ou [envoyez-nous un message](/contact) pour poser vos questions sur les documents disponibles. Les étapes d'un achat en lotissement sont décrites dans le [guide pour acheter un terrain en lotissement à Gardanne](/blog/guide-acheter-terrain-lotissement-gardanne-biver/).
 
 ## Questions fréquentes
 

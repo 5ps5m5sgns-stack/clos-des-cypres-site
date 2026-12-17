@@ -130,7 +130,7 @@ Le plan, la disponibilité et le prix des lots vous sont communiqués lors de no
 :::cta Une question sur les limites d'un lot ?
 Parlons-en : le plan, la disponibilité et le prix des lots vous sont communiqués lors de notre échange avec l'aménageur.
 
-- [Appelez-nous au 06 09 20 45 90](tel:+33609204590)
+- [Appelez-nous au 06 20 53 43 92](tel:+33620534392)
 - [Voir les huit lots](/lots)
 - [Envoyez-nous un message](/contact)
 :::

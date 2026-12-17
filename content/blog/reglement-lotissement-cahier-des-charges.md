@@ -122,7 +122,7 @@ Faites lister dans la promesse les documents annexés, puis relire l'ensemble pa
 :::cta Un projet de terrain à Biver ?
 Une question sur le règlement ou le calendrier ? Le plan, la disponibilité et le prix des lots vous sont communiqués lors de notre échange avec l'aménageur PONTHIEU DH.
 
-- [Appelez-nous au 06 09 20 45 90](tel:+33609204590)
+- [Appelez-nous au 06 20 53 43 92](tel:+33620534392)
 - [Voir les huit lots](/lots)
 - [Envoyez-nous un message](/contact)
 :::

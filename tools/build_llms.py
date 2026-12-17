@@ -17,7 +17,7 @@ RESUME = (
     "Lotissement de huit terrains à bâtir, de 500 à 1 133 m², libres de constructeur, avenue du Pilon du Roy, à Biver "
     "(commune de Gardanne, 13120, Bouches-du-Rhône), à environ 25 minutes d'Aix-en-Provence et 30 minutes de Marseille en voiture. "
     "Permis d'aménager n° PA 013 041 22 K0001 délivré ; livraison des terrains viabilisés prévue en mars 2027. "
-    "Le plan, la disponibilité et le prix des lots sont communiqués lors d'un échange (06 09 20 45 90, ventes@ponthieu.fr) : "
+    "Le plan, la disponibilité et le prix des lots sont communiqués lors d'un échange (06 20 53 43 92, ventes@ponthieu.fr) : "
     "le site ne publie pas les prix. Aménageur : PONTHIEU DH (SIREN 440 312 791), Aix-en-Provence. "
     "Les guides du blog donnent des informations générales, avec leurs sources officielles. "
     "Dernière mise à jour : {DATE_FR}."

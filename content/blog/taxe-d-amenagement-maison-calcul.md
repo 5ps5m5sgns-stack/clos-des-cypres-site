@@ -100,7 +100,7 @@ Pour savoir ce que la mairie de Gardanne et la Métropole ont décidé pour les 
 :::cta Préparer le budget complet de votre maison à Biver
 Taxe d'aménagement, raccordements, assurances : tout se prévoit avant l'achat. Le plan, la disponibilité et le prix des lots du Clos des Cyprès vous sont communiqués lors de notre échange avec l'aménageur.
 
-- [Appelez-nous au 06 09 20 45 90](tel:+33609204590)
+- [Appelez-nous au 06 20 53 43 92](tel:+33620534392)
 - [Voir les huit lots](/lots)
 - [Envoyez-nous un message](/contact)
 :::

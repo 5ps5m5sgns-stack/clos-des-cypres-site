@@ -27,7 +27,7 @@
 #   SPF_EXPECT texte qui doit figurer dans le SPF de NEW         (défaut include:mx.ovh.com)
 #   EMAIL_OK   adresse qui doit être affichée                    (défaut ventes@ponthieu.fr : l'adresse UNIQUE du site, D48 bis)
 #   EMAIL_OLD  adresse qui ne doit plus apparaître               (défaut cypres@ponthieu.fr)
-#   WA_EXPECT  numéro du lien WhatsApp (wa.me/NUMERO)            (défaut 33609204590 : le numéro affiché, D48)
+#   WA_EXPECT  numéro du lien WhatsApp (wa.me/NUMERO)            (défaut 33620534392 : le numéro affiché, D48)
 #   EXPECT_URLS nombre d'URLs attendu dans sitemap.xml           (défaut 18 : 9 pages + 3 pages d'atterrissage + /blog/ + 5 articles)
 #   OLDWORD    ancien nom de marque cherché dans les pages       (défaut zinnias)
 #   PDF_PATH   chemin d'une plaquette PDF encore déployée        (défaut : vide ; la plaquette n'est plus déployée,
@@ -58,7 +58,7 @@
 #      og:url identique ; aucune trace de OLD dans canonical, og:*, twitter:*, JSON-LD ;
 #      aucun noindex sur les pages indexables ; e-mail affiché (ventes@ponthieu.fr) ; ancien e-mail absent ;
 #      aucune trace de « ownimmobilier », « jessica@ » ni de l'ancien numéro WhatsApp 33630073601 ;
-#      liens WhatsApp = wa.me/33609204590 sur chaque page ; lien tel:+33609204590 sur chaque page ;
+#      liens WhatsApp = wa.me/33620534392 sur chaque page ; lien tel:+33620534392 sur chaque page ;
 #      mention résiduelle de l'ancien nom.
 #   D. robots.txt (ligne Sitemap: de NEW, pas de Disallow: /) et sitemap.xml (XML valide avec xmllint,
 #      URLs toutes sur NEW, toutes en 200 sans redirection, images comprises ; EXPECT_URLS URLs (18) dont les 3 pages
@@ -102,7 +102,7 @@ MX_EXPECT=${MX_EXPECT:-ovh.net}
 SPF_EXPECT=${SPF_EXPECT:-include:mx.ovh.com}
 EMAIL_OK=${EMAIL_OK:-ventes@ponthieu.fr}
 EMAIL_OLD=${EMAIL_OLD:-cypres@ponthieu.fr}
-WA_EXPECT=${WA_EXPECT:-33609204590}
+WA_EXPECT=${WA_EXPECT:-33620534392}
 EXPECT_URLS=${EXPECT_URLS:-18}
 OLDWORD=${OLDWORD:-zinnias}
 PDF_PATH=${PDF_PATH-}
@@ -415,7 +415,7 @@ while read -r _idx _p; do
     "") WA_BAD="$WA_BAD $_p(aucun lien)" ;;
     *)  WA_BAD="$WA_BAD $_p($_wa)" ;;
   esac
-  grep -q -F 'href="tel:+33609204590"' "$_f" || TEL_BAD="$TEL_BAD $_p"
+  grep -q -F 'href="tel:+33620534392"' "$_f" || TEL_BAD="$TEL_BAD $_p"
   _cnt=$(lc <"$_f" | sed 's/plaquette-clos-des-[a-z]*\.pdf//g' | grep -o -i "$OLDWORD" | wc -l | tr -d ' ')
   [ "$_cnt" -gt 0 ] && OLDWORD_BAD="$OLDWORD_BAD $_p($_cnt)"
   if grep -q -i -F "$EMAIL_OK" "$_f"; then
@@ -439,8 +439,8 @@ if [ -n "$FORBID_BAD" ]; then row FAIL "aucune trace de ownimmobilier / jessica@
 else row PASS "aucune trace de ownimmobilier / jessica@ / 33630073601" "absents des $_np pages contrôlées"; fi
 if [ -n "$WA_BAD" ]; then row FAIL "WhatsApp : wa.me/$WA_EXPECT sur chaque page" "écart sur :$WA_BAD"
 else row PASS "WhatsApp : wa.me/$WA_EXPECT sur chaque page" "bulle WhatsApp présente et unique numéro sur les $_np pages"; fi
-if [ -n "$TEL_BAD" ]; then row FAIL "lien tel:+33609204590 sur chaque page" "absent de :$TEL_BAD"
-else row PASS "lien tel:+33609204590 sur chaque page" "présent sur les $_np pages"; fi
+if [ -n "$TEL_BAD" ]; then row FAIL "lien tel:+33620534392 sur chaque page" "absent de :$TEL_BAD"
+else row PASS "lien tel:+33620534392 sur chaque page" "présent sur les $_np pages"; fi
 if [ -n "$OLDWORD_BAD" ]; then row WARN "ancien nom « $OLDWORD » (hors nom du PDF)" "occurrences :$OLDWORD_BAD"
 else row PASS "ancien nom « $OLDWORD » (hors nom du PDF)" "aucune mention résiduelle"; fi
 

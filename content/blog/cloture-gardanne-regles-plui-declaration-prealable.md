@@ -103,7 +103,7 @@ Au Clos des Cyprès, à Biver, les documents du lotissement vous sont présenté
 :::cta Un terrain à bâtir à Biver ?
 Les huit lots du Clos des Cyprès, de 500 à 1 133 m², sont proposés par l'aménageur PONTHIEU DH. Le plan, la disponibilité et le prix vous sont communiqués lors de notre échange.
 
-- [Appelez-nous au 06 09 20 45 90](tel:+33609204590)
+- [Appelez-nous au 06 20 53 43 92](tel:+33620534392)
 - [Le terrain à bâtir à Gardanne](/terrain-a-batir-gardanne)
 - [Envoyez-nous un message](/contact)
 :::

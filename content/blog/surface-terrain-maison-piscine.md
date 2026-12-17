@@ -157,7 +157,7 @@ Cela dépend du PLU et, en lotissement, de son règlement. Le PLUi du Pays d'Aix
 Pour le Service-Public, une piscine constitue de l'emprise au sol, mais chaque PLU peut préciser sa définition. Le PLUi du Pays d'Aix, dans la version consultée, exclut le bassin des piscines non couvertes de l'emprise au sol, mais compte les terrasses de plus de 0,60 m de haut. Vérifiez le lexique du règlement et la zone de votre terrain.
 
 ### Peut-on construire une piscine dans un lotissement ?
-Le règlement de lotissement et le cahier des charges s'ajoutent au PLU et peuvent encadrer l'implantation et l'aspect des constructions. Lisez-les avant de signer. Pour les huit terrains du Clos des Cyprès, de 500 à 1 133 m², les règles de chaque lot vous sont présentées lors de notre échange : [appelez-nous au 06 09 20 45 90](tel:+33609204590) ou [écrivez-nous](/contact).
+Le règlement de lotissement et le cahier des charges s'ajoutent au PLU et peuvent encadrer l'implantation et l'aspect des constructions. Lisez-les avant de signer. Pour les huit terrains du Clos des Cyprès, de 500 à 1 133 m², les règles de chaque lot vous sont présentées lors de notre échange : [appelez-nous au 06 20 53 43 92](tel:+33620534392) ou [écrivez-nous](/contact).
 
 ### Quelle surface de terrain pour construire une maison de 100 m² ?
 Une maison de 100 m² de surface de plancher n'occupe pas 100 m² au sol : la surface de plancher se mesure au nu intérieur, sans garage ni épaisseur des murs, alors que l'emprise au sol les inclut. Avec un étage, l'emprise est plus petite qu'en plain-pied. Au terrain s'ajoutent les reculs, le stationnement et la pleine terre de la zone.

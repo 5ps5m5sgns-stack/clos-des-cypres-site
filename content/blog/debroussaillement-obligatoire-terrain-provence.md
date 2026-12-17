@@ -146,7 +146,7 @@ Le dossier global se trouve dans le [guide pour acheter un terrain en lotissemen
 :::cta Une question sur le débroussaillement d'un lot ?
 Renseignez-vous auprès de l'aménageur : le plan, la disponibilité et le prix des huit lots, ainsi que les pièces de chaque lot, vous sont communiqués lors de notre échange.
 
-- [Appelez-nous au 06 09 20 45 90](tel:+33609204590)
+- [Appelez-nous au 06 20 53 43 92](tel:+33620534392)
 - [Voir les huit lots](/lots)
 - [Envoyez-nous un message](/contact)
 :::

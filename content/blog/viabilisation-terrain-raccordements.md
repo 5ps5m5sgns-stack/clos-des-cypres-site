@@ -159,7 +159,7 @@ Quel que soit le programme :
 - PFAC, taxe d'aménagement : qui les règle, et à quel moment ?
 - Calendrier : à quelle date les réseaux sont-ils livrés, et sous quelles réserves ?
 
-Au Clos des Cyprès, ces points sont présentés lors de notre échange, avec le plan, la disponibilité et le prix. Appelez-nous au [06 09 20 45 90](tel:+33609204590) ou [envoyez-nous un message](/contact).
+Au Clos des Cyprès, ces points sont présentés lors de notre échange, avec le plan, la disponibilité et le prix. Appelez-nous au [06 20 53 43 92](tel:+33620534392) ou [envoyez-nous un message](/contact).
 
 ## Questions fréquentes
 
@@ -186,7 +186,7 @@ La demande se fait en ligne, avec le permis, le plan, la puissance souhaitée et
 Là où la fibre est déployée, Orange ne raccorde plus les bâtiments neufs à son réseau cuivre. Contactez l'opérateur d'infrastructure de la zone (site « Ma connexion internet » de l'Arcep) dès le permis, au plus tard six mois avant la livraison, puis abonnez-vous chez l'opérateur commercial de votre choix.
 
 ### Les terrains du Clos des Cyprès sont-ils viabilisés ?
-Le programme prévoit des terrains livrés viabilisés, voirie et réseaux amenés en limite de chaque lot (eaux usées, eaux pluviales, eau potable, électricité, téléphone), livraison prévue en mars 2027 sous réserve de l'avancement du chantier. Détail sur la page [le lotissement](/lots) ou au [06 09 20 45 90](tel:+33609204590).
+Le programme prévoit des terrains livrés viabilisés, voirie et réseaux amenés en limite de chaque lot (eaux usées, eaux pluviales, eau potable, électricité, téléphone), livraison prévue en mars 2027 sous réserve de l'avancement du chantier. Détail sur la page [le lotissement](/lots) ou au [06 20 53 43 92](tel:+33620534392).
 :::
 
 :::source Sources

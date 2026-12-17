@@ -79,7 +79,7 @@ Le permis d'aménager et, s'il y a lieu, le cahier des charges doivent vous êtr
 :::cta Un terrain libre de constructeur à Biver ?
 Le Clos des Cyprès réunit huit terrains à bâtir de 500 à 1 133 m², proposés par l'aménageur PONTHIEU DH. Le plan, la disponibilité et le prix vous sont communiqués lors de notre échange.
 
-- [Appelez-nous au 06 09 20 45 90](tel:+33609204590)
+- [Appelez-nous au 06 20 53 43 92](tel:+33620534392)
 - [Voir les huit lots](/lots)
 - [Envoyez-nous un message](/contact)
 :::
@@ -133,7 +133,7 @@ L'offre packagée n'est pas un défaut en soi : elle simplifie la démarche. Ell
 
 ## Comment acheter un terrain libre de constructeur à vendre à Biver ?
 
-À Biver (13120 Gardanne), le Clos des Cyprès réunit huit terrains à bâtir libres de constructeur, de 500 à 1 133 m², livrés viabilisés et proposés par l'aménageur PONTHIEU DH. Vous y choisissez votre architecte et votre constructeur. Le plan, la disponibilité et le prix vous sont communiqués lors de notre échange : [appelez-nous au 06 09 20 45 90](tel:+33609204590) ou [envoyez-nous un message](/contact).
+À Biver (13120 Gardanne), le Clos des Cyprès réunit huit terrains à bâtir libres de constructeur, de 500 à 1 133 m², livrés viabilisés et proposés par l'aménageur PONTHIEU DH. Vous y choisissez votre architecte et votre constructeur. Le plan, la disponibilité et le prix vous sont communiqués lors de notre échange : [appelez-nous au 06 20 53 43 92](tel:+33620534392) ou [envoyez-nous un message](/contact).
 
 L'achat d'un lot suit quatre étapes :
 
@@ -166,7 +166,7 @@ Une personne physique qui construit pour elle-même peut se passer d'architecte 
 Il s'impose lorsqu'un constructeur prend en charge la construction complète ou réalise au moins le gros œuvre, la mise hors d'eau et la mise hors d'air (Service-Public, page vérifiée le 10/07/2026). Que le constructeur fournisse le plan (CCH, art. L. 231-1) ou que vous l'apportiez (art. L. 232-1), le contrat est écrit et encadré. Si vous coordonnez vous-même les artisans, le CCMI ne s'applique pas. Votre notaire confirmera le régime de votre projet.
 
 ### Les terrains du Clos des Cyprès sont-ils libres de constructeur ?
-Oui : vous choisissez librement votre architecte et votre constructeur, dans le respect du PLUi et des documents du lotissement, qui vous sont présentés lors de notre échange. Appelez-nous au [06 09 20 45 90](tel:+33609204590) ou [envoyez-nous un message](/contact).
+Oui : vous choisissez librement votre architecte et votre constructeur, dans le respect du PLUi et des documents du lotissement, qui vous sont présentés lors de notre échange. Appelez-nous au [06 20 53 43 92](tel:+33620534392) ou [envoyez-nous un message](/contact).
 :::
 
 :::source

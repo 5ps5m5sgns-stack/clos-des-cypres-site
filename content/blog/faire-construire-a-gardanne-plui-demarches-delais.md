@@ -78,7 +78,7 @@ Le dossier de permis d'une maison individuelle comprend les pièces PCMI1 à PCM
 Les huit terrains du Clos des Cyprès, de 500 à 1 133 m², sont libres de constructeur : vous choisissez votre architecte ou votre constructeur. Le plan, la disponibilité et le prix vous sont communiqués lors de notre échange.
 
 - [Voir les huit lots](/lots)
-- [Appelez-nous au 06 09 20 45 90](tel:+33609204590)
+- [Appelez-nous au 06 20 53 43 92](tel:+33620534392)
 - [Envoyez-nous un message](/contact)
 :::
 

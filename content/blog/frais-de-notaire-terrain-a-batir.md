@@ -172,7 +172,7 @@ La loi ne désigne pas de payeur unique à la vente. Pour un lot de lotissement,
 Oui : l'intervention d'un notaire est indispensable pour l'achat d'un terrain à bâtir. Vous pouvez choisir le vôtre, et le vendeur le sien. Le montant total des frais reste le même ; il est alors partagé entre les deux notaires. Le notaire vérifie le bien, l'urbanisme et les droits de préemption avant la signature.
 
 ### Quels frais de notaire pour un lot du Clos des Cyprès ?
-Le prix, les modalités et le régime fiscal de chaque lot sont communiqués lors de notre échange, puis confirmés par le notaire. Aucun montant n'est publié ici. Pour échanger sur l'un des huit lots, [appelez-nous au 06 09 20 45 90](tel:+33609204590) ou [envoyez-nous un message](/contact).
+Le prix, les modalités et le régime fiscal de chaque lot sont communiqués lors de notre échange, puis confirmés par le notaire. Aucun montant n'est publié ici. Pour échanger sur l'un des huit lots, [appelez-nous au 06 20 53 43 92](tel:+33620534392) ou [envoyez-nous un message](/contact).
 :::
 
 :::source

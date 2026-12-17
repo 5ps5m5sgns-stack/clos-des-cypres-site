@@ -90,7 +90,7 @@ Tableau : Quel contrat selon votre priorité
 :::cta Choisir son terrain, puis son constructeur ou son architecte
 Huit terrains à bâtir libres de constructeur à Biver, de 500 à 1 133 m². Le plan, la disponibilité et le prix des lots vous sont communiqués lors de notre échange avec l'aménageur.
 
-- [Appelez-nous au 06 09 20 45 90](tel:+33609204590)
+- [Appelez-nous au 06 20 53 43 92](tel:+33620534392)
 - [Voir les huit lots](/lots)
 - [Envoyez-nous un message](/contact)
 :::

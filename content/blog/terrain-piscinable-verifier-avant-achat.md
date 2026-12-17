@@ -67,7 +67,7 @@ En secteur de feu de forêt, l'eau de la piscine ne remplace pas la défense inc
 Les huit lots du Clos des Cyprès, de 500 à 1 133 m², sont libres de constructeur et livrés viabilisés. Les documents du lotissement et l'état des risques vous sont présentés lors de notre échange.
 
 - [Voir les huit lots](/lots)
-- [Appelez-nous au 06 09 20 45 90](tel:+33609204590)
+- [Appelez-nous au 06 20 53 43 92](tel:+33620534392)
 - [Envoyez-nous un message](/contact)
 :::
 

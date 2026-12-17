@@ -71,7 +71,7 @@ Sous permis d'aménager, l'indemnité d'immobilisation est plafonnée à 5 % du 
 Le Clos des Cyprès réunit huit terrains de 500 à 1 133 m², sous permis d'aménager, livrés viabilisés. Le plan, la disponibilité et le prix vous sont communiqués lors de notre échange.
 
 - [Voir les huit lots](/lots)
-- [Appelez-nous au 06 09 20 45 90](tel:+33609204590)
+- [Appelez-nous au 06 20 53 43 92](tel:+33620534392)
 - [Envoyez-nous un message](/contact)
 :::
 

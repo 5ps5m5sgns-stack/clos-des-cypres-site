@@ -691,11 +691,11 @@
           window.location.href = "/merci";
         } else {
           if (btn) { btn.textContent = original; btn.disabled = false; }
-          showError("Une erreur est survenue lors de l'envoi. Merci de réessayer ou de nous appeler au 06 09 20 45 90.");
+          showError("Une erreur est survenue lors de l'envoi. Merci de réessayer ou de nous appeler au 06 20 53 43 92.");
         }
       } catch (err) {
         if (btn) { btn.textContent = original; btn.disabled = false; }
-        showError("Connexion impossible. Merci de réessayer ou de nous appeler au 06 09 20 45 90.");
+        showError("Connexion impossible. Merci de réessayer ou de nous appeler au 06 20 53 43 92.");
       }
     });
   }

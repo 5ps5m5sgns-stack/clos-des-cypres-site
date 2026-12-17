@@ -81,7 +81,7 @@ Gardanne exonère en partie (taux de 40 %) les surfaces de résidence principale
 Le Clos des Cyprès réunit huit terrains à bâtir libres de constructeur, de 500 à 1 133 m², à Biver (13120 Gardanne), proposés par l'aménageur PONTHIEU DH. Le plan, la disponibilité et le prix vous sont communiqués lors de notre échange.
 
 - [Voir les huit lots](/lots)
-- [Appelez-nous au 06 09 20 45 90](tel:+33609204590)
+- [Appelez-nous au 06 20 53 43 92](tel:+33620534392)
 - [Envoyez-nous un message](/contact)
 :::
 
@@ -164,7 +164,7 @@ Multipliez la surface taxable par 892 € (valeur 2026 hors Île-de-France) et p
 Aucune règle officielle lue ne fixe un minimum. Les banques demandent le plus souvent au moins 10 % du prix du bien, pour couvrir notaire, garantie et dossier (notaires de France, 20/06/2025). Chaque banque décide : faites simuler votre projet avant la promesse de vente.
 
 ### Quel est le prix d'un terrain constructible à Aix-en-Provence ?
-Nous n'en donnons pas : il dépend de la situation, de la surface, de la constructibilité, de la viabilisation, du sol et du vendeur. Les ventes passées se consultent dans les valeurs foncières (DVF). Pour un lot du Clos des Cyprès, le prix est communiqué lors de notre échange : [appelez-nous au 06 09 20 45 90](tel:+33609204590) ou [envoyez-nous un message](/contact).
+Nous n'en donnons pas : il dépend de la situation, de la surface, de la constructibilité, de la viabilisation, du sol et du vendeur. Les ventes passées se consultent dans les valeurs foncières (DVF). Pour un lot du Clos des Cyprès, le prix est communiqué lors de notre échange : [appelez-nous au 06 20 53 43 92](tel:+33620534392) ou [envoyez-nous un message](/contact).
 
 ### Le PTZ est-il possible en 2026 pour construire une maison ?
 Selon Service-Public (page vérifiée le 15/09/2026), une maison individuelle neuve est éligible pour les offres émises depuis avril 2025, dans toutes les zones, sous conditions : résidence principale, pas de propriété de la résidence principale depuis 2 ans, plafonds de ressources et de coût. Seule la banque peut accorder le prêt.

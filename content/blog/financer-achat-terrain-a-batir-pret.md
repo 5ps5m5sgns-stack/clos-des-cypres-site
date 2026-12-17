@@ -83,7 +83,7 @@ Pour le Clos des Cyprès, l'acte authentique est prévu à la livraison des lots
 :::cta Un projet de maison à Biver ?
 Le Clos des Cyprès réunit huit terrains libres de constructeur, livrés viabilisés. Le plan, la disponibilité et le prix vous sont communiqués lors de notre échange.
 
-- [Appelez-nous au 06 09 20 45 90](tel:+33609204590)
+- [Appelez-nous au 06 20 53 43 92](tel:+33620534392)
 - [Voir les huit lots](/lots)
 - [Envoyez-nous un message](/contact)
 :::
