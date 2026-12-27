@@ -3,6 +3,7 @@ title: Taxe foncière d'une maison neuve : exonération, déclaration
 description: Taxe foncière d'une maison neuve : exonération de 2 ans sur les parts communale et intercommunale, déclaration sous 90 jours, TEOM, DAACT.
 slug: taxe-fonciere-maison-neuve-exoneration-declaration-90-jours
 date: 2026-11-11
+updated: 2026-12-27
 category: construire-en-provence
 tags: taxe foncière, maison neuve, exonération de deux ans, déclaration foncière, achèvement des travaux, H1, TEOM, DAACT
 keyword: taxe foncière d'une maison neuve
@@ -37,6 +38,18 @@ Les collectivités ont une marge de manœuvre. Par délibération, une commune o
 - la limiter aux logements **non financés par des prêts aidés de l'État**.
 
 Le taux applicable à votre maison dépend donc de la commune. Renseignez-vous auprès du service des impôts fonciers ou de la mairie : pour Biver, commune de Gardanne, ces renseignements se prennent auprès d'eux.
+
+### Existe-t-il une exonération de taxe foncière de 5 ans pour une construction neuve ?
+
+Oui, mais seulement si la commune ou l'intercommunalité l'a votée, et si le logement dépasse un niveau de performance énergétique et environnementale fixé par décret. Elle dure cinq ans et porte sur 50 % à 100 % de la part de la collectivité qui l'a décidée (code général des impôts, art. 1383-0 B bis).
+
+Trois points à connaître, selon le Bulletin officiel des finances publiques (version du 15/04/2026) :
+
+- **le niveau exigé** s'apprécie à la date de dépôt du permis de construire : demandez-le à votre constructeur ou à votre architecte avant de déposer ;
+- **le cumul** avec l'exonération de deux ans peut porter la durée totale à sept ans, selon les délibérations locales ;
+- **la démarche** est à votre charge : une déclaration sur papier libre au service des impôts, avec une note technique du maître d'œuvre, avant le 1er janvier de la première année d'exonération.
+
+Nous n'avons pas vérifié si Gardanne ou la Métropole ont voté cette exonération : posez la question au service des impôts fonciers.
 
 ## Quand une maison est-elle « achevée » ?
 
@@ -99,5 +112,6 @@ Oui : une commune ou un EPCI peut la supprimer, ou la réduire à un taux de 40 
 :::
 
 :::source Sources
+- Bulletin officiel des finances publiques, [BOI-IF-TFB-10-180-10](https://bofip.impots.gouv.fr/bofip/2677-PGP.html/identifiant%3DBOI-IF-TFB-10-180-10-20260415) (version du 15/04/2026), consulté le 27/12/2026 : exonération des logements neufs à haute performance énergétique et environnementale.
 - impots.gouv.fr, consultés le 11/11/2026 : [J'ai fait construire une maison. Est-ce que je peux être exonéré de la taxe foncière ?](https://www.impots.gouv.fr/particulier/questions/jai-fait-construire-une-maison-puis-je-beneficier-dune-exoneration-de-la-0) (page modifiée le 17/07/2026) ; [Je fais construire un logement, que dois-je déclarer ?](https://www.impots.gouv.fr/particulier/questions/je-fais-construire-un-logement-que-dois-je-declarer-et-sur-quel-formulaire) (page modifiée le 29/01/2026).
 :::

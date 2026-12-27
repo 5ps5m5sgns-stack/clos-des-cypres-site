@@ -95,7 +95,9 @@ Le **géomètre-expert** est le professionnel du bornage : l'Ordre des géomètr
 
 Le plan est conservé dans les archives du géomètre-expert et souvent annexé aux actes de vente. Le notaire peut faire publier le procès-verbal au service de publicité foncière (ce n'est pas obligatoire) : le bornage devient alors opposable à tous, y compris aux futurs héritiers et acheteurs. Le portail [Géofoncier](https://www.geofoncier.fr), de l'Ordre des géomètres-experts, offre un outil de recherche sur les interventions des géomètres-experts.
 
-## Qui paie le bornage d'un terrain ?
+## Qui paie le bornage d'un terrain lors d'une vente ?
+
+Pour un lot de lotissement, le vendeur : il doit livrer un terrain déjà délimité par un bornage. Pour un terrain isolé, aucun texte que nous avons lu ne désigne de payeur : le vendeur et l'acheteur se mettent d'accord, puis l'écrivent dans la promesse.
 
 Entre voisins, le code civil pose le principe : « le bornage se fait à frais communs » (art. 646).
 
@@ -143,7 +145,9 @@ Ne la remplacez pas vous-même. Le plan de bornage indique l'emplacement des bor
 - **Si le bornage est définitif**, un nouveau bornage par un juge n'est pas possible : on repart du procès-verbal et du plan.
 - **Si vous ne la voyez pas**, vérifiez qu'elle n'est pas recouverte par la terre ou la végétation.
 
-## Comment vérifier le bornage avant d'acheter un terrain ?
+## Comment savoir si un terrain est borné ?
+
+Demandez au vendeur ou au notaire le plan de bornage et le procès-verbal signé, puis cherchez les bornes sur place. Des bornes visibles ou un plan cadastral ne suffisent pas : la preuve est le procès-verbal signé par les voisins, ou un jugement.
 
 Avant la promesse de vente :
 
@@ -162,8 +166,8 @@ Complétez par les [contrôles à faire avant d'acheter à Biver](/blog/verifier
 ### Le bornage d'un terrain à bâtir est-il obligatoire à la vente ?
 Pas systématiquement. L'acte doit mentionner si le descriptif résulte d'un bornage, sous peine de nullité (art. L. 115-4 et L. 115-5 du code de l'urbanisme). Pour un lot de lotissement, le descriptif doit résulter d'un bornage.
 
-### Qui paie le bornage d'un terrain ?
-Entre voisins, à frais communs, en général à parts égales (code civil, art. 646). En bornage judiciaire, le juge répartit. Pour un lot de lotissement, le vendeur doit livrer un lot délimité par un acte de bornage.
+### Qui paie le bornage entre voisins ?
+Les deux propriétaires, à frais communs, en général à parts égales (code civil, art. 646). En bornage judiciaire, le juge répartit les frais.
 
 ### Quelle différence entre bornage et cadastre ?
 Le bornage fixe la limite exacte et la matérialise par des bornes. Le cadastre donne une idée de la configuration du terrain sans garantir ses limites réelles (Service-Public).

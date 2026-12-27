@@ -1,6 +1,6 @@
 ---
-title: Terrain à bâtir, constructible, viabilisé : les différences
-description: Terrain à bâtir, constructible, viabilisé : trois sens différents. Comment savoir si un terrain est constructible (PLU, zone U ou AU) et viabilisé.
+title: Terrain à bâtir, constructible, viabilisé : quelle différence ?
+description: Terrain à bâtir, constructible, viabilisé : un terrain constructible n'a pas toujours l'eau ni l'électricité. Le tableau des différences et où vérifier.
 slug: terrain-a-batir-constructible-viabilise-differences
 date: 2026-10-06
 updated: 2026-11-11

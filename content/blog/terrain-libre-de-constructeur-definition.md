@@ -28,7 +28,7 @@ Un **terrain libre de constructeur** est un terrain à bâtir que vous achetez s
 
 ## Qu'est-ce qu'un terrain libre de constructeur ?
 
-Acheter un terrain libre de constructeur, c'est acheter le terrain seul, sans clause ni offre qui vous lie à une entreprise précise. Vous comparez plusieurs constructeurs, faites appel à un architecte ou pilotez vous-même les entreprises. On lit aussi « terrain libre constructeur » ou « sans constructeur imposé » : c'est la même idée.
+Un terrain libre de constructeur est un terrain à bâtir vendu seul, sans clause ni offre qui vous lie à une entreprise précise. Vous choisissez donc qui construit : un constructeur, un architecte ou des artisans que vous pilotez vous-même. On lit aussi « terrain libre constructeur » ou « sans constructeur imposé » : c'est la même idée.
 
 Que veut dire cette expression en droit ? Rien de précis : elle n'apparaît ni dans le Code de l'urbanisme ni dans le Code de la construction et de l'habitation (CCH), dans leurs versions consolidées vérifiées le 05/10/2026. C'est un terme d'usage, dont la portée dépend de la promesse de vente et des documents du lotissement.
 
@@ -53,7 +53,7 @@ Aucune règle ne permet d'affirmer qu'un terrain libre est moins cher : le prix 
 **Les avantages d'un terrain libre**
 
 - Comparer plusieurs projets et plusieurs devis pour une même maison.
-- Adapter la maison à la parcelle : orientation, pente, vues et accès se prennent en compte dès la conception, dans le respect des règles d'implantation.
+- Adapter la maison à la parcelle : [orientation face au soleil et au mistral](/blog/orienter-maison-provence-mistral-soleil/), pente, vues et accès se prennent en compte dès la conception, dans le respect des règles d'implantation.
 - Choisir ce que vous déléguez : conception, coordination, sécurité contractuelle.
 
 **Ses limites**

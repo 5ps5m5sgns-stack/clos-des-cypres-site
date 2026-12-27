@@ -85,8 +85,8 @@ CATEGORIES = {
 }
 
 # Page d'index du blog (texte éditorial STABLE : aucune date, aucun prix, aucun chiffre qui change)
-INDEX_TITLE = "Construire sa maison : le blog"                  # + « | Le Clos des Cyprès »
-INDEX_H1 = "Le blog : acheter un terrain à bâtir à Biver"
+INDEX_TITLE = "Acheter et construire à Gardanne : le blog"      # + « | Le Clos des Cyprès »
+INDEX_H1 = "Acheter un terrain et construire à Gardanne : le blog"
 INDEX_DESCRIPTION = ("Guides pratiques pour acheter un terrain à bâtir et construire sa maison en Provence, "
                      "près de Biver : démarches, règles, budget et financement.")
 # Chapô sur fond sombre (texte brut, sans lien : les appels cliquables sont juste dessous)

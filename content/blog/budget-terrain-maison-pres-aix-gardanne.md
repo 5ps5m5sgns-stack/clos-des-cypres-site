@@ -3,7 +3,7 @@ title: Budget pour construire une maison près d'Aix-en-Provence
 description: Budget pour construire une maison près d'Aix-en-Provence : postes, qui paie et quand, taxe d'aménagement, mise de fonds, financement et PTZ 2026.
 slug: budget-terrain-maison-pres-aix-gardanne
 date: 2026-10-05
-updated: 2026-10-09
+updated: 2026-12-27
 category: financer-son-projet
 tags: budget, financement, taxe d'aménagement, PTZ, CCMI, terrain à bâtir
 keyword: budget pour construire une maison près d'Aix-en-Provence
@@ -75,7 +75,7 @@ Une **piscine** est taxée 251 € par m² de bassin, aux mêmes taux : pour 32 
 
 La taxe n'est pas due à l'acte : vous déclarez les travaux terminés sur impots.gouv.fr dans les 90 jours après leur achèvement. Sous 1 500 €, le paiement est unique ; au-delà, il est divisé en deux parts égales, à 90 jours puis 6 mois (projets de moins de 3 000 m² de surface de plancher). Le [simulateur des taxes d'urbanisme](https://www.impots.gouv.fr/simulateur-des-taxes-urbanisme) de l'État ajoute la taxe d'archéologie préventive ; son résultat est indicatif.
 
-Gardanne exonère en partie (taux de 40 %) les surfaces de résidence principale financées par un PTZ, dans la limite de 50 % de la surface (art. 1635 quater E du code général des impôts) : à confirmer en mairie.
+Si vous financez votre résidence principale avec un PTZ, Gardanne exonère de la part communale 40 % des surfaces situées au-delà des 100 premiers mètres carrés, hors annexes (art. 1635 quater E du code général des impôts) : à confirmer en mairie. Exemple dans [le calcul de la taxe d'aménagement](/blog/taxe-d-amenagement-maison-calcul/).
 
 :::cta Comparer ce budget à un terrain précis ?
 Le Clos des Cyprès réunit huit terrains à bâtir libres de constructeur, de 500 à 1 133 m², à Biver (13120 Gardanne), proposés par l'aménageur PONTHIEU DH. Le plan, la disponibilité et le prix vous sont communiqués lors de notre échange.
@@ -181,6 +181,7 @@ Service-Public la présente comme obligatoire, avant le début des travaux. Les 
 - Financement, Service-Public, consulté le 09/10/2026 : [prêt à taux zéro](https://www.service-public.gouv.fr/particuliers/vosdroits/F10871) (vérifié le 15/09/2026) ; [PTZ étendu au neuf](https://www.service-public.gouv.fr/particuliers/actualites/A17337) (07/03/2025) ; [crédit immobilier](https://www.service-public.gouv.fr/particuliers/vosdroits/F16123) (vérifié le 05/04/2024).
 - Construction, Service-Public, consulté le 09/10/2026 : [CCMI](https://www.service-public.gouv.fr/particuliers/vosdroits/F34554) (vérifié le 10/07/2026) ; [garantie de livraison](https://www.service-public.gouv.fr/particuliers/vosdroits/F34253) (12/12/2025) ; [dommages-ouvrage](https://www.service-public.gouv.fr/particuliers/vosdroits/F2032) (17/09/2026) ; [débroussaillement](https://www.service-public.gouv.fr/particuliers/vosdroits/F33298) (07/01/2025).
 - Notaires de France, consulté le 09/10/2026 : [Faire construire sa maison](https://www.notaires.fr/fr/immobilier-fiscalite/achat-et-vente-cas-particuliers/faire-construire-sa-maison) (13/03/2026) ; [Optimiser son apport personnel](https://www.immobilier.notaires.fr/fr/articles/conseils-et-actualites/achat-vente/optimiser-son-apport-personnel-pour-bien-acheter-en-2025) (20/06/2025).
+- Bulletin officiel des finances publiques, [BOI-IF-TU-10-20-40](https://bofip.impots.gouv.fr/bofip/13979-PGP.html/identifiant=BOI-IF-TU-10-20-40-20251231) (exonération des logements financés par un PTZ, version du 31/12/2025), consulté le 27/12/2026.
 - Légifrance, consulté le 09/10/2026 : [code général des impôts, art. 1635 quater E](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000045913744/2023-01-01) ; [code de la construction et de l'habitation, art. L. 132-4 à L. 132-9](https://www.legifrance.gouv.fr/codes/section_lc/LEGITEXT000006074096/LEGISCTA000041565555/).
 - Valeurs foncières, consulté le 09/10/2026 : [Demandes de valeurs foncières](https://www.data.gouv.fr/fr/datasets/demandes-de-valeurs-foncieres/), DGFiP, data.gouv.fr (mise à jour du 07/04/2026) ; [explorateur DVF](https://www.data.gouv.fr/posts/le-nouvel-explorateur-des-donnees-de-valeur-fonciere), data.gouv.fr (20/11/2023).
 - [Géoportail de l'urbanisme](https://www.geoportail-urbanisme.gouv.fr/) et [Géorisques](https://www.georisques.gouv.fr/), services de l'État, consultés le 09/10/2026.

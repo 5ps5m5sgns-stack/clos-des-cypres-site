@@ -3,7 +3,7 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://clos-des-cypres.fr/</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <image:image>
       <image:loc>https://clos-des-cypres.fr/images-optimized/hero-aerial-villas-golden-hour.webp</image:loc>
     </image:image>
@@ -14,7 +14,7 @@
   </url>
   <url>
     <loc>https://clos-des-cypres.fr/lots</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <image:image>
       <image:loc>https://clos-des-cypres.fr/images-optimized/apercu-lotissement-3d-v2.webp</image:loc>
       <image:title>Vue 3D du lotissement : huit parcelles autour d'une voie en impasse et de sa placette, avec des maisons figurées à titre indicatif</image:title>
@@ -26,7 +26,7 @@
   </url>
   <url>
     <loc>https://clos-des-cypres.fr/terrain-a-batir-gardanne</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <image:image>
       <image:loc>https://clos-des-cypres.fr/images-optimized/hero-aerial-villas-golden-hour.webp</image:loc>
       <image:title>Visualisation aérienne illustrative, non contractuelle, du lotissement Le Clos des Cyprès à Biver : maisons à toits de tuiles et piscines en lisière de bois</image:title>
@@ -163,7 +163,51 @@
   </url>
   <url>
     <loc>https://clos-des-cypres.fr/blog/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-27</lastmod>
+  </url>
+  <url>
+    <loc>https://clos-des-cypres.fr/blog/orienter-maison-provence-mistral-soleil/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <image:image>
+      <image:loc>https://clos-des-cypres.fr/images-optimized/blog/orienter-maison-provence-mistral-soleil/couverture.avif</image:loc>
+      <image:title>Mas de pierre entouré de cyprès et de haies, au milieu d'un champ de lavande et devant un bois de pins</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://clos-des-cypres.fr/images-optimized/blog/construire-sa-maison-etapes-du-terrain-aux-cles/facades-tuiles-volets-provence.avif</image:loc>
+      <image:title>Façades à tuiles de terre cuite et volets bleu-vert sous un ciel clair, vues en contre-plongée</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://clos-des-cypres.fr/blog/permis-de-construire-lotissement-avant-livraison/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <image:image>
+      <image:loc>https://clos-des-cypres.fr/images-optimized/blog/permis-de-construire-lotissement-avant-livraison/couverture.avif</image:loc>
+      <image:title>Terrain en lotissement en cours d'aménagement : sol nu, voie de chantier et premières maisons devant une colline boisée</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://clos-des-cypres.fr/images-optimized/blog/viabilisation-terrain-raccordements/voirie-lotissement-bordures-coffrets.avif</image:loc>
+      <image:title>Rue de lotissement avec bordures neuves, murets en parpaings en cours de montage et balises de chantier, devant des maisons à toit de tuiles</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://clos-des-cypres.fr/blog/lotissement-ou-terrain-isole-avantages-inconvenients/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <image:image>
+      <image:loc>https://clos-des-cypres.fr/images-optimized/blog/lotissement-ou-terrain-isole-avantages-inconvenients/couverture.avif</image:loc>
+      <image:title>Groupe de maisons récentes aux toits de tuiles au pied d'une colline boisée surmontée d'un moulin, entouré de champs, avec des montagnes enneigées au loin</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://clos-des-cypres.fr/images-optimized/blog/lotissement-ou-terrain-isole-avantages-inconvenients/panneau-nom-lotissement.avif</image:loc>
+      <image:title>Panneau blanc à l'ancienne portant l'inscription « Lotissement de la Broue », devant une haie</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://clos-des-cypres.fr/blog/terrain-piscinable-verifier-avant-achat/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <image:image>
+      <image:loc>https://clos-des-cypres.fr/images-optimized/blog/terrain-piscinable-verifier-avant-achat/couverture.avif</image:loc>
+      <image:title>Bassin de piscine enterrée à l'eau turquoise, bordé d'une margelle et d'une plage en pierre claire, avec un escalier arrondi</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://clos-des-cypres.fr/blog/cloture-gardanne-regles-plui-declaration-prealable/</loc>
@@ -186,23 +230,19 @@
     </image:image>
   </url>
   <url>
-    <loc>https://clos-des-cypres.fr/blog/lotissement-ou-terrain-isole-avantages-inconvenients/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <loc>https://clos-des-cypres.fr/blog/fenetre-limite-propriete-distances-vues-voisin/</loc>
+    <lastmod>2026-12-27</lastmod>
     <image:image>
-      <image:loc>https://clos-des-cypres.fr/images-optimized/blog/lotissement-ou-terrain-isole-avantages-inconvenients/couverture.avif</image:loc>
-      <image:title>Groupe de maisons récentes aux toits de tuiles au pied d'une colline boisée surmontée d'un moulin, entouré de champs, avec des montagnes enneigées au loin</image:title>
-    </image:image>
-    <image:image>
-      <image:loc>https://clos-des-cypres.fr/images-optimized/blog/lotissement-ou-terrain-isole-avantages-inconvenients/panneau-nom-lotissement.avif</image:loc>
-      <image:title>Panneau blanc à l'ancienne portant l'inscription « Lotissement de la Broue », devant une haie</image:title>
+      <image:loc>https://clos-des-cypres.fr/images-optimized/blog/fenetre-limite-propriete-distances-vues-voisin/couverture.avif</image:loc>
+      <image:title>Façade en pierre d'une maison de Saignon, dans le Vaucluse : porte en bois, fenêtre aux volets verts fermés et banc de pierre</image:title>
     </image:image>
   </url>
   <url>
-    <loc>https://clos-des-cypres.fr/blog/terrain-piscinable-verifier-avant-achat/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <loc>https://clos-des-cypres.fr/blog/taxe-fonciere-maison-neuve-exoneration-declaration-90-jours/</loc>
+    <lastmod>2026-12-27</lastmod>
     <image:image>
-      <image:loc>https://clos-des-cypres.fr/images-optimized/blog/terrain-piscinable-verifier-avant-achat/couverture.avif</image:loc>
-      <image:title>Bassin de piscine enterrée à l'eau turquoise, bordé d'une margelle et d'une plage en pierre claire, avec un escalier arrondi</image:title>
+      <image:loc>https://clos-des-cypres.fr/images-optimized/villa-nuit-piscine-illuminee-1024.avif</image:loc>
+      <image:title>Visualisation illustrative d'une maison provençale à étage, de nuit : piscine éclairée, terrasse, oliviers et cyprès</image:title>
     </image:image>
   </url>
   <url>
@@ -227,14 +267,6 @@
     <image:image>
       <image:loc>https://clos-des-cypres.fr/images-optimized/blog/ecoles-gardanne-biver-liste-officielle/couverture.avif</image:loc>
       <image:title>Avenue des Écoles à Gardanne : un olivier, un lagerstroemia en fleurs, un bassin à jets d'eau et un bâtiment en pierre ocre</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://clos-des-cypres.fr/blog/fenetre-limite-propriete-distances-vues-voisin/</loc>
-    <lastmod>2026-11-11</lastmod>
-    <image:image>
-      <image:loc>https://clos-des-cypres.fr/images-optimized/blog/fenetre-limite-propriete-distances-vues-voisin/couverture.avif</image:loc>
-      <image:title>Façade en pierre d'une maison de Saignon, dans le Vaucluse : porte en bois, fenêtre aux volets verts fermés et banc de pierre</image:title>
     </image:image>
   </url>
   <url>
@@ -278,11 +310,23 @@
     </image:image>
   </url>
   <url>
-    <loc>https://clos-des-cypres.fr/blog/taxe-fonciere-maison-neuve-exoneration-declaration-90-jours/</loc>
-    <lastmod>2026-11-11</lastmod>
+    <loc>https://clos-des-cypres.fr/blog/permis-de-construire-maison-individuelle-dossier/</loc>
+    <lastmod>2026-12-27</lastmod>
     <image:image>
-      <image:loc>https://clos-des-cypres.fr/images-optimized/villa-nuit-piscine-illuminee-1024.avif</image:loc>
-      <image:title>Visualisation illustrative d'une maison provençale à étage, de nuit : piscine éclairée, terrasse, oliviers et cyprès</image:title>
+      <image:loc>https://clos-des-cypres.fr/images-optimized/blog/permis-de-construire-maison-individuelle-dossier/couverture.avif</image:loc>
+      <image:title>Panneau rectangulaire d'affichage d'un permis de construire, fixé sur une clôture de pré, avec des vaches et un paysage de collines derrière</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://clos-des-cypres.fr/images-optimized/blog/permis-de-construire-maison-individuelle-dossier/panneau-chantier-pavillons-permis.avif</image:loc>
+      <image:title>Grand panneau de chantier blanc fixé devant des pavillons neufs à toits de tuiles rouges, derrière une clôture grillagée</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://clos-des-cypres.fr/blog/taxe-d-amenagement-maison-calcul/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <image:image>
+      <image:loc>https://clos-des-cypres.fr/images-optimized/aerial-lotissement-collines-gardanne-1024.avif</image:loc>
+      <image:title>Photographie aérienne du Clos des Cyprès à Biver, avant les travaux : prairie bordée de pins et de haies, avec le village et les collines boisées autour</image:title>
     </image:image>
   </url>
   <url>
@@ -302,18 +346,6 @@
     </image:image>
   </url>
   <url>
-    <loc>https://clos-des-cypres.fr/blog/permis-de-construire-maison-individuelle-dossier/</loc>
-    <lastmod>2026-10-29</lastmod>
-    <image:image>
-      <image:loc>https://clos-des-cypres.fr/images-optimized/blog/permis-de-construire-maison-individuelle-dossier/couverture.avif</image:loc>
-      <image:title>Panneau rectangulaire d'affichage d'un permis de construire, fixé sur une clôture de pré, avec des vaches et un paysage de collines derrière</image:title>
-    </image:image>
-    <image:image>
-      <image:loc>https://clos-des-cypres.fr/images-optimized/blog/permis-de-construire-maison-individuelle-dossier/panneau-chantier-pavillons-permis.avif</image:loc>
-      <image:title>Grand panneau de chantier blanc fixé devant des pavillons neufs à toits de tuiles rouges, derrière une clôture grillagée</image:title>
-    </image:image>
-  </url>
-  <url>
     <loc>https://clos-des-cypres.fr/blog/re2020-maison-individuelle-ce-qui-change/</loc>
     <lastmod>2026-10-29</lastmod>
     <image:image>
@@ -322,11 +354,23 @@
     </image:image>
   </url>
   <url>
-    <loc>https://clos-des-cypres.fr/blog/taxe-d-amenagement-maison-calcul/</loc>
-    <lastmod>2026-10-29</lastmod>
+    <loc>https://clos-des-cypres.fr/blog/reglement-lotissement-cahier-des-charges/</loc>
+    <lastmod>2026-12-27</lastmod>
     <image:image>
-      <image:loc>https://clos-des-cypres.fr/images-optimized/aerial-lotissement-collines-gardanne-1024.avif</image:loc>
-      <image:title>Photographie aérienne du Clos des Cyprès à Biver, avant les travaux : prairie bordée de pins et de haies, avec le village et les collines boisées autour</image:title>
+      <image:loc>https://clos-des-cypres.fr/images-optimized/blog/reglement-lotissement-cahier-des-charges/couverture.avif</image:loc>
+      <image:title>Vue aérienne d'un grand champ labouré en bordure d'un bourg, avec des maisons à toits de tuiles, des haies et des bosquets, à l'emplacement d'un futur lotissement</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://clos-des-cypres.fr/images-optimized/blog/reglement-lotissement-cahier-des-charges/plan-ancien-lotissement-parcelles-rues.avif</image:loc>
+      <image:title>Plan ancien sur papier rose d'un lotissement en parcelles alignées le long de rues, avec la Marne au nord et le titre « Plan du parc de Charentonneau »</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://clos-des-cypres.fr/images-optimized/blog/reglement-lotissement-cahier-des-charges/plaques-lotissement-haie-grillage.avif</image:loc>
+      <image:title>Deux panneaux verts « Lotissement les Ormes » et « Lotissement Chaponod » fixés sur un mât, devant une haie et un grillage</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://clos-des-cypres.fr/images-optimized/blog/reglement-lotissement-cahier-des-charges/lotissement-en-construction-vue-aerienne.avif</image:loc>
+      <image:title>Vue aérienne d'un quartier en construction au bord d'une baie, avec maisons à toits d'ardoise, petits immeubles blancs et une grue de chantier</image:title>
     </image:image>
   </url>
   <url>
@@ -406,23 +450,27 @@
     </image:image>
   </url>
   <url>
-    <loc>https://clos-des-cypres.fr/blog/reglement-lotissement-cahier-des-charges/</loc>
-    <lastmod>2026-10-14</lastmod>
+    <loc>https://clos-des-cypres.fr/blog/frais-de-notaire-terrain-a-batir/</loc>
+    <lastmod>2026-12-27</lastmod>
     <image:image>
-      <image:loc>https://clos-des-cypres.fr/images-optimized/blog/reglement-lotissement-cahier-des-charges/couverture.avif</image:loc>
-      <image:title>Vue aérienne d'un grand champ labouré en bordure d'un bourg, avec des maisons à toits de tuiles, des haies et des bosquets, à l'emplacement d'un futur lotissement</image:title>
+      <image:loc>https://clos-des-cypres.fr/images-optimized/blog/frais-de-notaire-terrain-a-batir/couverture.avif</image:loc>
+      <image:title>Un stylo plume posé sur un contrat imprimé, près des lignes de signature, sous une lumière chaude</image:title>
     </image:image>
     <image:image>
-      <image:loc>https://clos-des-cypres.fr/images-optimized/blog/reglement-lotissement-cahier-des-charges/plan-ancien-lotissement-parcelles-rues.avif</image:loc>
-      <image:title>Plan ancien sur papier rose d'un lotissement en parcelles alignées le long de rues, avec la Marne au nord et le titre « Plan du parc de Charentonneau »</image:title>
+      <image:loc>https://clos-des-cypres.fr/images-optimized/blog/frais-de-notaire-terrain-a-batir/cachets-cire-sceau.avif</image:loc>
+      <image:title>Deux enveloppes fermées par des cachets de cire rouge et verte, avec un sceau à manche de bois et une bougie allumée</image:title>
     </image:image>
     <image:image>
-      <image:loc>https://clos-des-cypres.fr/images-optimized/blog/reglement-lotissement-cahier-des-charges/plaques-lotissement-haie-grillage.avif</image:loc>
-      <image:title>Deux panneaux verts « Lotissement les Ormes » et « Lotissement Chaponod » fixés sur un mât, devant une haie et un grillage</image:title>
+      <image:loc>https://clos-des-cypres.fr/images-optimized/blog/frais-de-notaire-terrain-a-batir/calculatrice-touches.avif</image:loc>
+      <image:title>Gros plan sur les touches d'une calculatrice de bureau grise : chiffres, opérations et touche pourcentage</image:title>
     </image:image>
     <image:image>
-      <image:loc>https://clos-des-cypres.fr/images-optimized/blog/reglement-lotissement-cahier-des-charges/lotissement-en-construction-vue-aerienne.avif</image:loc>
-      <image:title>Vue aérienne d'un quartier en construction au bord d'une baie, avec maisons à toits d'ardoise, petits immeubles blancs et une grue de chantier</image:title>
+      <image:loc>https://clos-des-cypres.fr/images-optimized/blog/frais-de-notaire-terrain-a-batir/mas-cypres-champ-provence.avif</image:loc>
+      <image:title>Un mas en pierre au bord d'un champ de céréales, avec un alignement de cyprès à gauche et un ciel bleu</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://clos-des-cypres.fr/images-optimized/blog/frais-de-notaire-terrain-a-batir/cle-porte-porte-cle-maison.avif</image:loc>
+      <image:title>Une clé dans une serrure blanche, avec un porte-clés en forme de petite maison</image:title>
     </image:image>
   </url>
   <url>
@@ -467,30 +515,6 @@
     <image:image>
       <image:loc>https://clos-des-cypres.fr/images-optimized/blog/etude-de-sol-terrain-a-batir/semelle-filante-armatures-tranchee.avif</image:loc>
       <image:title>Cage d'armatures en acier posée sur des cales de brique au fond d'une tranchée creusée dans un sol de terre ocre et de graviers</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://clos-des-cypres.fr/blog/frais-de-notaire-terrain-a-batir/</loc>
-    <lastmod>2026-10-09</lastmod>
-    <image:image>
-      <image:loc>https://clos-des-cypres.fr/images-optimized/blog/frais-de-notaire-terrain-a-batir/couverture.avif</image:loc>
-      <image:title>Un stylo plume posé sur un contrat imprimé, près des lignes de signature, sous une lumière chaude</image:title>
-    </image:image>
-    <image:image>
-      <image:loc>https://clos-des-cypres.fr/images-optimized/blog/frais-de-notaire-terrain-a-batir/cachets-cire-sceau.avif</image:loc>
-      <image:title>Deux enveloppes fermées par des cachets de cire rouge et verte, avec un sceau à manche de bois et une bougie allumée</image:title>
-    </image:image>
-    <image:image>
-      <image:loc>https://clos-des-cypres.fr/images-optimized/blog/frais-de-notaire-terrain-a-batir/calculatrice-touches.avif</image:loc>
-      <image:title>Gros plan sur les touches d'une calculatrice de bureau grise : chiffres, opérations et touche pourcentage</image:title>
-    </image:image>
-    <image:image>
-      <image:loc>https://clos-des-cypres.fr/images-optimized/blog/frais-de-notaire-terrain-a-batir/mas-cypres-champ-provence.avif</image:loc>
-      <image:title>Un mas en pierre au bord d'un champ de céréales, avec un alignement de cyprès à gauche et un ciel bleu</image:title>
-    </image:image>
-    <image:image>
-      <image:loc>https://clos-des-cypres.fr/images-optimized/blog/frais-de-notaire-terrain-a-batir/cle-porte-porte-cle-maison.avif</image:loc>
-      <image:title>Une clé dans une serrure blanche, avec un porte-clés en forme de petite maison</image:title>
     </image:image>
   </url>
   <url>
@@ -542,6 +566,30 @@
     </image:image>
   </url>
   <url>
+    <loc>https://clos-des-cypres.fr/blog/surface-terrain-maison-piscine/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <image:image>
+      <image:loc>https://clos-des-cypres.fr/images-optimized/blog/surface-terrain-maison-piscine/couverture.avif</image:loc>
+      <image:title>Pelouse entre deux cyprès, avec un long bassin rectangulaire et un pavillon de jardin à portes-fenêtres cintrées</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://clos-des-cypres.fr/images-optimized/blog/surface-terrain-maison-piscine/plan-villa-nice-rez-de-chaussee.avif</image:loc>
+      <image:title>Plan ancien d'un rez-de-chaussée de villa, avec cotes et esquisse des allées du jardin</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://clos-des-cypres.fr/images-optimized/blog/surface-terrain-maison-piscine/terrasse-couverte-piscine-bouches-du-rhone.avif</image:loc>
+      <image:title>Maison à toit de tuiles et galerie à trois arcs, devant le bord dallé d'une piscine</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://clos-des-cypres.fr/images-optimized/blog/surface-terrain-maison-piscine/piscine-vue-aerienne-plage-dallee.avif</image:loc>
+      <image:title>Vue de dessus d'une piscine rectangulaire à escalier d'angle, entourée d'une plage dallée et de gazon</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://clos-des-cypres.fr/images-optimized/blog/surface-terrain-maison-piscine/bassin-ferraillage-beton-projete-chantier.avif</image:loc>
+      <image:title>Fouille d'un bassin, avec armature d'acier en grillage et paroi de béton projeté</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://clos-des-cypres.fr/blog/terrain-a-batir-constructible-viabilise-differences/</loc>
     <lastmod>2026-11-11</lastmod>
     <image:image>
@@ -590,32 +638,28 @@
     </image:image>
   </url>
   <url>
-    <loc>https://clos-des-cypres.fr/blog/surface-terrain-maison-piscine/</loc>
-    <lastmod>2026-10-09</lastmod>
+    <loc>https://clos-des-cypres.fr/blog/budget-terrain-maison-pres-aix-gardanne/</loc>
+    <lastmod>2026-12-27</lastmod>
     <image:image>
-      <image:loc>https://clos-des-cypres.fr/images-optimized/blog/surface-terrain-maison-piscine/couverture.avif</image:loc>
-      <image:title>Pelouse entre deux cyprès, avec un long bassin rectangulaire et un pavillon de jardin à portes-fenêtres cintrées</image:title>
+      <image:loc>https://clos-des-cypres.fr/images-optimized/blog/budget-terrain-maison-pres-aix-gardanne/couverture.avif</image:loc>
+      <image:title>Vue aérienne par drone d'une prairie et du hameau de Biver, entouré de collines boisées, avec la montagne Sainte-Victoire à l'horizon</image:title>
     </image:image>
     <image:image>
-      <image:loc>https://clos-des-cypres.fr/images-optimized/blog/surface-terrain-maison-piscine/plan-villa-nice-rez-de-chaussee.avif</image:loc>
-      <image:title>Plan ancien d'un rez-de-chaussée de villa, avec cotes et esquisse des allées du jardin</image:title>
+      <image:loc>https://clos-des-cypres.fr/images-optimized/blog/budget-terrain-maison-pres-aix-gardanne/maison-en-construction-murs-toiture.avif</image:loc>
+      <image:title>Maison individuelle à étage en construction : murs en blocs gris, toiture sombre à fenêtres de toit et menuiseries en bois, au bord d'une rue de village</image:title>
     </image:image>
     <image:image>
-      <image:loc>https://clos-des-cypres.fr/images-optimized/blog/surface-terrain-maison-piscine/terrasse-couverte-piscine-bouches-du-rhone.avif</image:loc>
-      <image:title>Maison à toit de tuiles et galerie à trois arcs, devant le bord dallé d'une piscine</image:title>
+      <image:loc>https://clos-des-cypres.fr/images-optimized/blog/budget-terrain-maison-pres-aix-gardanne/acces-pave-maison-en-chantier.avif</image:loc>
+      <image:title>Allée en pavés de granit en cours de pose entre un trottoir et un chantier, avec une brouette verte au fond</image:title>
     </image:image>
     <image:image>
-      <image:loc>https://clos-des-cypres.fr/images-optimized/blog/surface-terrain-maison-piscine/piscine-vue-aerienne-plage-dallee.avif</image:loc>
-      <image:title>Vue de dessus d'une piscine rectangulaire à escalier d'angle, entourée d'une plage dallée et de gazon</image:title>
-    </image:image>
-    <image:image>
-      <image:loc>https://clos-des-cypres.fr/images-optimized/blog/surface-terrain-maison-piscine/bassin-ferraillage-beton-projete-chantier.avif</image:loc>
-      <image:title>Fouille d'un bassin, avec armature d'acier en grillage et paroi de béton projeté</image:title>
+      <image:loc>https://clos-des-cypres.fr/images-optimized/blog/budget-terrain-maison-pres-aix-gardanne/mas-provencal-vigne-pins.avif</image:loc>
+      <image:title>Mas de pierre entouré de pins et de vignes sous un ciel bleu</image:title>
     </image:image>
   </url>
   <url>
     <loc>https://clos-des-cypres.fr/blog/guide-acheter-terrain-lotissement-gardanne-biver/</loc>
-    <lastmod>2026-11-11</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <image:image>
       <image:loc>https://clos-des-cypres.fr/images-optimized/blog/guide-acheter-terrain-lotissement-gardanne-biver/couverture.avif</image:loc>
       <image:title>Vue aérienne par drone d'une prairie en bordure d'un quartier résidentiel de jardins et de piscines, au pied d'un bois de pins, avec des collines boisées à l'horizon, à Biver</image:title>
@@ -635,26 +679,6 @@
     <image:image>
       <image:loc>https://clos-des-cypres.fr/images-optimized/blog/guide-acheter-terrain-lotissement-gardanne-biver/lotissement-vue-aerienne-voie-jardins.avif</image:loc>
       <image:title>Vue aérienne par drone d'un lotissement : voie de desserte sinueuse, maisons aux toits de tuiles entourées de jardins et de haies, colline boisée au fond</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://clos-des-cypres.fr/blog/budget-terrain-maison-pres-aix-gardanne/</loc>
-    <lastmod>2026-10-09</lastmod>
-    <image:image>
-      <image:loc>https://clos-des-cypres.fr/images-optimized/blog/budget-terrain-maison-pres-aix-gardanne/couverture.avif</image:loc>
-      <image:title>Vue aérienne par drone d'une prairie et du hameau de Biver, entouré de collines boisées, avec la montagne Sainte-Victoire à l'horizon</image:title>
-    </image:image>
-    <image:image>
-      <image:loc>https://clos-des-cypres.fr/images-optimized/blog/budget-terrain-maison-pres-aix-gardanne/maison-en-construction-murs-toiture.avif</image:loc>
-      <image:title>Maison individuelle à étage en construction : murs en blocs gris, toiture sombre à fenêtres de toit et menuiseries en bois, au bord d'une rue de village</image:title>
-    </image:image>
-    <image:image>
-      <image:loc>https://clos-des-cypres.fr/images-optimized/blog/budget-terrain-maison-pres-aix-gardanne/acces-pave-maison-en-chantier.avif</image:loc>
-      <image:title>Allée en pavés de granit en cours de pose entre un trottoir et un chantier, avec une brouette verte au fond</image:title>
-    </image:image>
-    <image:image>
-      <image:loc>https://clos-des-cypres.fr/images-optimized/blog/budget-terrain-maison-pres-aix-gardanne/mas-provencal-vigne-pins.avif</image:loc>
-      <image:title>Mas de pierre entouré de pins et de vignes sous un ciel bleu</image:title>
     </image:image>
   </url>
   <url>

@@ -3,6 +3,7 @@ title: Frais de notaire d'un terrain à bâtir en 2026 : le détail
 description: Frais de notaire d'un terrain à bâtir en 2026 : composition, taux selon la TVA du vendeur, qui paie quoi (bornage inclus) et quand les régler.
 slug: frais-de-notaire-terrain-a-batir
 date: 2026-10-09
+updated: 2026-12-27
 category: financer-son-projet
 tags: frais de notaire, terrain à bâtir, droits de mutation, TVA, bornage, budget
 keyword: frais de notaire d'un terrain à bâtir
@@ -157,7 +158,7 @@ Ils comprennent les droits de mutation (ou taxe de publicité foncière), la con
 Quand un professionnel vend le terrain en facturant la TVA sur le prix total, les droits de mutation tombent à 0,715 % au lieu du taux plein. Notaires de France situe alors les frais d'acquisition entre 2 et 3 % du prix, contre 7 à 8 % à taux plein. La TVA de 20 % est comprise dans le prix de vente. Les émoluments du notaire, eux, ne baissent pas.
 
 ### Quel est le taux des frais de notaire d'un terrain constructible en 2026 ?
-Au taux plein, les droits atteignent 6,3185 % dans les Bouches-du-Rhône, dont le taux départemental est passé à 5 % pour les actes passés jusqu'au 31 mars 2028. Le taux réduit est de 0,715 %. La contribution de sécurité immobilière de 0,10 % s'ajoute, ainsi que les émoluments. Le barème de ces derniers est celui en vigueur depuis le 1er janvier 2021 selon Service-Public.fr.
+Au taux plein, les droits atteignent 6,3185 % dans les Bouches-du-Rhône, dont le taux départemental est passé à 5 % pour les actes passés jusqu'au 31 mars 2028. Le taux réduit est de 0,715 %. La contribution de sécurité immobilière de 0,10 % s'ajoute, ainsi que les émoluments. Leur barème est fixé par un arrêté du 25 février 2026, applicable aux actes signés du 1er mars 2026 au 29 février 2028 (Service-Public).
 
 ### Les frais de notaire d'un terrain nu sont-ils différents ?
 Pas s'il est constructible : un terrain nu constructible est un terrain à bâtir au sens fiscal, quelle que soit l'intention de l'acheteur. Un terrain nu non constructible, par exemple agricole, n'entre pas dans le régime de TVA des terrains à bâtir. Dans les deux cas, le notaire chiffre les frais d'après l'historique du terrain et la qualité du vendeur.
@@ -178,6 +179,7 @@ Le prix, les modalités et le régime fiscal de chaque lot sont communiqués lor
 :::source
 - Notaires de France, consulté le 09/10/2026 : [Frais d'acquisition](https://www.notaires.fr/fr/immobilier-fiscalite/financement/les-frais-dacquisition) (mis à jour le 11/02/2026) ; [Droits de mutation, frais d'acquisition ou « frais de notaire »](https://www.notaires.fr/fr/droits-de-mutation-frais-d%E2%80%99acte-de-vente-ou-%C2%AB-frais-de-notaire-%C2%BB) (05/12/2025) ; [Frais de notaire réduits dans le neuf](https://www.notaires.fr/fr/immobilier-fiscalite/financement/acquerir-en-frais-de-notaire-reduits) (25/11/2025) ; [TVA immobilière et vente d'un bien immobilier](https://www.notaires.fr/fr/immobilier-fiscalite/fiscalite-et-gestion-du-patrimoine/tva-immobiliere) (24/03/2026) ; [Les différentes modalités de paiement chez le notaire](https://www.notaires.fr/fr/article/les-differentes-modalites-de-paiement-chez-le-notaire) (10/06/2026).
 - Service-Public.fr, consulté le 09/10/2026 : [Frais de notaire](https://www.service-public.gouv.fr/particuliers/vosdroits/F17701) (vérifié le 05/08/2026) ; [Acte de vente d'un terrain situé dans un lotissement](https://www.service-public.gouv.fr/particuliers/vosdroits/F12702) (vérifié le 08/10/2026) ; [Bornage de terrains](https://www.service-public.gouv.fr/particuliers/vosdroits/F3037) (vérifié le 12/09/2025).
+- Service-Public, [tarifs réglementés des notaires](https://www.service-public.gouv.fr/particuliers/actualites/A18834) (arrêté du 25/02/2026), consulté le 27/12/2026.
 - [Achat d'un immeuble à bâtir](https://www.impots.gouv.fr/particulier/achat-dun-immeuble-batir), impots.gouv.fr, modifié le 07/01/2026, consulté le 09/10/2026.
 - Bulletin officiel des finances publiques, consulté le 09/10/2026 : [BOI-ENR-DMTOI-10-20](https://bofip.impots.gouv.fr/doctrine/BOI-ENR-DMTOI-10-20) (droits de mutation, version en vigueur du 17/06/2026) ; [BOI-TVA-IMM-10-10-10-20](https://bofip.impots.gouv.fr/doctrine/BOI-TVA-IMM-10-10-10-20) (définition du terrain à bâtir).
 - Légifrance, consulté le 09/10/2026 : [article L115-4 du code de l'urbanisme](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000031210397) (mention du bornage) ; [articles L132-4 à L132-9 du code de la construction et de l'habitation](https://www.legifrance.gouv.fr/codes/section_lc/LEGITEXT000006074096/LEGISCTA000041565555/) (étude géotechnique fournie par le vendeur).

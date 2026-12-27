@@ -62,7 +62,7 @@ Pour un projet de plus de 150 m² de surface de plancher, les plans doivent êtr
 
 ## Permis de construire d'une maison : quels délais d'instruction ?
 
-Un permis de construire est obligatoire pour construire un bâtiment de plus de 20 m². Pour une maison individuelle, le délai d'instruction de droit commun est de **deux mois** (article R. 423-23 du code de l'urbanisme). Les pièces à fournir sont détaillées dans [le dossier de permis de construire d'une maison](/blog/permis-de-construire-maison-individuelle-dossier/).
+Un permis de construire est obligatoire pour construire un bâtiment de plus de 20 m². Pour une maison individuelle, le délai d'instruction de droit commun est de **deux mois** (article R. 423-23 du code de l'urbanisme). Les pièces à fournir sont détaillées dans [le dossier de permis de construire d'une maison](/blog/permis-de-construire-maison-individuelle-dossier/). Si votre terrain est à Gardanne ou à Biver, [les démarches et les délais pour y faire construire](/blog/faire-construire-a-gardanne-plui-demarches-delais/) indiquent où déposer la demande.
 
 Tableau : Délai d'instruction d'un permis de construire pour une maison individuelle
 

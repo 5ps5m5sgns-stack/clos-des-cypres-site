@@ -81,7 +81,7 @@ Pour une maison individuelle, l'attestation d'achèvement peut être établie pa
 
 Deux éléments du terrain agissent sur les indicateurs, par l'intermédiaire de la conception :
 
-- **L'orientation et les ouvertures.** La place des grandes vitres, l'exposition au soleil d'été et les protections solaires pèsent sur le Bbio et sur le confort d'été.
+- **L'orientation et les ouvertures.** La place des grandes vitres, l'exposition au soleil d'été et les protections solaires pèsent sur le Bbio et sur le confort d'été. Les repères locaux, mistral compris, sont dans [orienter sa maison en Provence](/blog/orienter-maison-provence-mistral-soleil/).
 - **La forme de la maison.** Une maison compacte a moins de surfaces de déperdition qu'une maison très découpée ; la pente du terrain, vue dans [construire sur un terrain en pente](/blog/construire-sur-terrain-en-pente-restanques-provence/), change aussi l'implantation.
 
 Un terrain **libre de constructeur** vous laisse choisir un constructeur ou un architecte capable de bien traiter ces points : voir [terrain libre de constructeur : sens, avantages et limites](/blog/terrain-libre-de-constructeur-definition/). Pour le Clos des Cyprès, le plan des lots vous est communiqué lors de notre échange.

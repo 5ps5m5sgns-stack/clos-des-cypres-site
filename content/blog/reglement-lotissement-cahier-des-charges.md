@@ -3,6 +3,7 @@ title: Règlement de lotissement, cahier des charges, PLUi : guide
 description: Règlement de lotissement, cahier des charges, PLUi : ce que chacun impose, ce qu'il devient après dix ans et ce qu'il faut lire avant de signer.
 slug: reglement-lotissement-cahier-des-charges
 date: 2026-10-14
+updated: 2026-12-27
 category: acheter-un-terrain
 tags: règlement de lotissement, cahier des charges, PLUi, colotis, ASL, lotissement
 keyword: règlement de lotissement
@@ -51,7 +52,7 @@ C'est un document **facultatif** : le lotisseur n'est pas tenu d'en prévoir un 
 
 Le lotisseur doit vous communiquer le permis d'aménager et, s'il y a lieu, le cahier des charges avant la signature, puis les remettre à la promesse ou à l'acte (art. L. 442-7).
 
-Une garantie protège l'acheteur : pendant cinq ans à compter de l'achèvement des travaux d'aménagement, le permis de construire ne peut être refusé sur le fondement de dispositions d'urbanisme nouvelles intervenues depuis le permis d'aménager, sauf modification des documents du lotissement (art. L. 442-14). Le [certificat d'urbanisme](/blog/certificat-d-urbanisme-terrain-a-batir/) précise les règles applicables à votre lot.
+Une garantie protège l'acheteur : dès la délivrance du permis d'aménager et jusqu'à cinq ans après l'achèvement des travaux d'aménagement, le permis de construire ne peut être refusé sur le fondement de dispositions d'urbanisme nouvelles intervenues depuis le permis d'aménager, sauf modification des documents du lotissement (art. L. 442-14 ; Conseil d'État, 21 octobre 2026). Le [certificat d'urbanisme](/blog/certificat-d-urbanisme-terrain-a-batir/) précise les règles applicables à votre lot.
 
 ![Plan ancien sur papier rose d'un lotissement en parcelles alignées le long de rues, avec la Marne au nord et le titre « Plan du parc de Charentonneau »](/images-optimized/blog/reglement-lotissement-cahier-des-charges/plan-ancien-lotissement-parcelles-rues.avif "Illustration : plan ancien de vente en détail d'un lotissement à Charentonneau (Maisons-Alfort, Val-de-Marne). Ce n'est pas le plan du Clos des Cyprès. § Plan : E. Garciot, domaine public, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Plan_du_parc_de_Charentonneau_indiquant_le_lotissement_pour_la_vente_en_d%C3%A9tail_-_dress%C3%A9_par_E._Garciot..._-_btv1b53006841d_%281_of_2%29.jpg), recadré"){1200x900}
 
@@ -179,4 +180,5 @@ Une ASL n'existe que si elle a été constituée, par accord unanime des propri�
 - Étude Fourez, notaires, consultée le 14/10/2026 : [Cahier des charges et règlement de lotissement : les différences](https://fourez.notaires.fr/informations-et-conseils/lotissement-ne-confondez-plus-cahier-des-charges-et-reglement-de-lotissement/1440) et [Sanctions pour non-respect du cahier des charges](https://fourez.notaires.fr/informations-et-conseils/travaux-en-lotissement-quels-risques-en-cas-de-non-respect-du-cahier-des-charges/1442).
 - Cabinet Landot Avocats, consulté le 14/10/2026 : [La possibilité de demander le maintien de l'application des règles propres à un lotissement est définitivement morte et enterrée](https://blog.landot-avocats.net/2017/09/08/la-possibilite-de-demander-le-maintien-de-lapplication-des-regles-propres-a-un-lotissement-est-definitivement-morte-et-enterree/) (08/09/2017).
 - Géoportail de l'urbanisme, consulté le 14/10/2026 : [portail national des documents d'urbanisme](https://www.geoportail-urbanisme.gouv.fr/). Ville de Gardanne, consultée le 14/10/2026 : [Plan local d'urbanisme intercommunal du Pays d'Aix](https://www.ville-gardanne.fr/vivre-a-gardanne/urbanisme/plan-local-durbanisme/).
+- Conseil d'État, [décision n° 509019 du 21 octobre 2026](https://www.conseil-etat.fr/fr/arianeweb/CE/decision/2026-10-21/509019), consultée le 27/12/2026 : point de départ de la protection de l'article L. 442-14.
 :::

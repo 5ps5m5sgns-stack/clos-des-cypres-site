@@ -72,7 +72,7 @@ Biver fait partie de la commune de Gardanne : toutes les demandes vont à la mai
 
 Le dossier de permis d'une maison individuelle comprend les pièces PCMI1 à PCMI8 et l'attestation RE2020 ; au-delà de 150 m² de surface de plancher, le projet doit être établi par un architecte. La liste complète est dans [le dossier de permis de construire d'une maison](/blog/permis-de-construire-maison-individuelle-dossier/).
 
-**Dans un lotissement**, le permis d'un lot peut être accordé à l'achèvement des travaux d'aménagement, ou plus tôt si le lotisseur a obtenu l'autorisation de vendre avant travaux et certifie l'achèvement des équipements du lot (code de l'urbanisme, art. R. 442-18). Au Clos des Cyprès, la livraison des lots viabilisés est prévue en mars 2027 ; le calendrier du permis se précise avec l'aménageur et le notaire.
+**Dans un lotissement**, le permis d'un lot peut être accordé à l'achèvement des travaux d'aménagement, ou plus tôt si le lotisseur a obtenu l'autorisation de vendre avant travaux et certifie l'achèvement des équipements du lot (code de l'urbanisme, art. R. 442-18). Le détail est dans [le permis de construire en lotissement avant la livraison](/blog/permis-de-construire-lotissement-avant-livraison/). Au Clos des Cyprès, la livraison des lots viabilisés est prévue en mars 2027 ; le calendrier du permis se précise avec l'aménageur et le notaire.
 
 :::cta Faire construire à Biver ?
 Les huit terrains du Clos des Cyprès, de 500 à 1 133 m², sont libres de constructeur : vous choisissez votre architecte ou votre constructeur. Le plan, la disponibilité et le prix vous sont communiqués lors de notre échange.

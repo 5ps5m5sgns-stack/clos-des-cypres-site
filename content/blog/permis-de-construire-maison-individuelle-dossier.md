@@ -3,6 +3,7 @@ title: Dossier de permis de construire d'une maison : les pièces
 description: Dossier de permis de construire d'une maison individuelle : formulaire PCMI, plans, notice, photos, attestation RE2020, dépôt et récépissé (règles 2026).
 slug: permis-de-construire-maison-individuelle-dossier
 date: 2026-10-29
+updated: 2026-12-27
 category: construire-en-provence
 tags: permis de construire, PCMI, dossier de permis, plan de masse, notice descriptive, attestation RE2020, dépôt en mairie
 keyword: dossier de permis de construire
@@ -81,7 +82,7 @@ Huit terrains à bâtir libres de constructeur, de 500 à 1 133 m², livrés via
 
 **Le délai d'instruction** est de deux mois à compter du dépôt d'un dossier complet, et de trois mois dans un secteur protégé (Service-Public). Si des pièces manquent, la mairie dispose d'un mois pour vous les demander et vous avez trois mois pour les fournir. Un dossier complet dès le premier jour évite cette perte de temps. Le détail des majorations de délai est dans [les étapes du terrain aux clés](/blog/construire-sa-maison-etapes-du-terrain-aux-cles/).
 
-**Le silence de la mairie.** À la fin du délai d'instruction, le permis est tacite, sauf cas particuliers où le silence vaut refus. Le silence sur un recours gracieux ou hiérarchique vaut rejet (Service-Public).
+**Le silence de la mairie.** À la fin du délai d'instruction, le permis est tacite, sauf cas particuliers où le silence vaut refus. En cas de refus, un recours gracieux se dépose dans le mois ; le silence pendant deux mois vaut rejet (Service-Public).
 
 ## Après la décision : affichage, recours des tiers et validité du permis
 
@@ -102,11 +103,16 @@ Tableau : Les règles qui suivent l'accord d'un permis de construire
 
 ## Permis de construire dans un lotissement : ce qui s'ajoute
 
-Dans un lotissement, le projet doit respecter le plan local d'urbanisme intercommunal et, pendant sa durée d'application, le règlement et le cahier des charges du lotissement. Lisez-les avant de dessiner : [règlement et cahier des charges d'un lotissement](/blog/reglement-lotissement-cahier-des-charges/). Le permis d'aménager du Clos des Cyprès (PA 013 041 22 K0001) est délivré ; la livraison des lots est prévue en mars 2027, sous réserve de l'avancement du chantier. Pour les étapes d'achat, voir [acheter un terrain en lotissement à Gardanne](/blog/guide-acheter-terrain-lotissement-gardanne-biver/).
+Dans un lotissement, le projet doit respecter le plan local d'urbanisme intercommunal et, pendant sa durée d'application, le règlement et le cahier des charges du lotissement. Lisez-les avant de dessiner : [règlement et cahier des charges d'un lotissement](/blog/reglement-lotissement-cahier-des-charges/). Le permis d'aménager du Clos des Cyprès (PA 013 041 22 K0001) est délivré ; la livraison des lots est prévue en mars 2027, sous réserve de l'avancement du chantier. La date à laquelle la mairie peut accorder le permis dépend aussi de l'avancement du lotissement : voir [le permis de construire en lotissement avant la livraison du terrain](/blog/permis-de-construire-lotissement-avant-livraison/). Pour les étapes d'achat, voir [acheter un terrain en lotissement à Gardanne](/blog/guide-acheter-terrain-lotissement-gardanne-biver/).
 
 ## Dossier incomplet ou refusé : que faire ?
 
-Une demande de pièces de la mairie doit être traitée vite : vous avez trois mois pour y répondre (Service-Public). Si le permis est refusé, le refus indique ses motifs : on peut déposer un nouveau dossier corrigé, ou contester la décision. Le silence de l'administration sur un recours gracieux vaut rejet. Pour un point précis de votre dossier, rapprochez-vous du service urbanisme de la mairie ou d'un architecte.
+Une demande de pièces de la mairie doit être traitée vite : vous avez trois mois pour y répondre (Service-Public). Si le permis est refusé, le refus indique ses motifs : on peut déposer un nouveau dossier corrigé, ou contester la décision. Les délais sont courts (Service-Public, art. L. 600-12-2 du code de l'urbanisme) :
+
+- **recours gracieux** auprès du maire : **un mois** à partir de la notification du refus ; sans réponse pendant deux mois, il est rejeté ;
+- **recours devant le tribunal administratif** : deux mois à partir de la notification du refus. Depuis la loi du 26 novembre 2025, le recours gracieux **ne prolonge plus** ce délai : n'attendez pas la réponse du maire pour prendre conseil.
+
+Pour un point précis de votre dossier, rapprochez-vous du service urbanisme de la mairie ou d'un architecte. À Gardanne, ses coordonnées et le dépôt en ligne sont dans [faire construire à Gardanne : PLUi, démarches et délais](/blog/faire-construire-a-gardanne-plui-demarches-delais/).
 
 ## Questions fréquentes
 
@@ -132,6 +138,7 @@ Un tiers peut former un recours pendant deux mois à partir du premier jour d'un
 
 :::source Sources
 - Service-Public, consulté le 29/10/2026 : [Permis de construire pour une maison individuelle](https://www.service-public.gouv.fr/particuliers/vosdroits/F1986) (vérifié le 13/02/2026) ; [Demande de permis de construire pour une maison individuelle (PCMI)](https://www.service-public.gouv.fr/particuliers/vosdroits/R11637) ; [Déclaration d'achèvement et de conformité des travaux (DAACT)](https://www.service-public.gouv.fr/particuliers/vosdroits/F1997) ; [Attestations RE2020 et RT 2012](https://www.service-public.gouv.fr/particuliers/vosdroits/R46960).
+- Recours gracieux : [permis de construire](https://www.service-public.gouv.fr/particuliers/vosdroits/F1986), Service-Public, relu le 27/12/2026 ; [simplification du droit de l'urbanisme et du logement](https://www.anil.org/aj-simplification-drot-urbanisme-et-logement/) (loi n° 2025-1129 du 26 novembre 2025), ANIL, consulté le 27/12/2026.
 - [Notice explicative des demandes de permis de construire (Cerfa n° 51434)](https://www.formulaires.service-public.gouv.fr/gf/getNotice.do?cerfaNotice=51434&cerfaFormulaire=16700), consultée le 29/10/2026 : liste des pièces PCMI1 à PCMI8 et articles du code de l'urbanisme cités.
 - Légifrance, consulté le 29/10/2026 : [arrêté du 9 décembre 2021 relatif aux attestations de respect des exigences de performance énergétique et environnementale](https://www.legifrance.gouv.fr/loda/id/JORFTEXT000044501420).
 :::

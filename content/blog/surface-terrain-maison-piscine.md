@@ -1,9 +1,9 @@
 ---
-title: Quelle surface de terrain pour une maison avec piscine ?
-description: Surface de terrain pour une maison avec piscine : pas de minimum légal. Calcul pas à pas (emprise au sol, reculs, pleine terre), autorisation, taxe.
+title: Quelle surface de terrain pour une maison avec piscine ? Calcul
+description: Surface de terrain pour une maison avec piscine : exemple chiffré sur 500 m², reculs, pleine terre et distance aux voisins. Aucun minimum légal.
 slug: surface-terrain-maison-piscine
 date: 2026-10-06
-updated: 2026-10-09
+updated: 2026-12-27
 category: acheter-un-terrain
 tags: surface de terrain, piscine, emprise au sol, PLUi, déclaration préalable, taxe d'aménagement
 keyword: surface de terrain pour une maison avec piscine
@@ -73,7 +73,7 @@ L'emprise au sol est « la projection verticale du volume de la construction, to
 - **stationnement** : une place par tranche entamée de 60 m² de surface de plancher créée, deux places au minimum par logement ;
 - **eaux et réseaux** : toute surface nouvellement imperméabilisée de 50 m² ou plus se compense (rétention de 10 m³ pour 100 m²) et le raccordement au réseau public d'assainissement est obligatoire.
 
-Le PLUi évolue : une révision allégée est en enquête publique jusqu'au 22/10/2026. Lisez la version en vigueur le jour de votre dépôt.
+Le PLUi évolue : l'enquête publique sur la révision allégée n° 1 s'est tenue du 21/09 au 22/10/2026, et la Métropole annonce une présentation à son conseil au premier trimestre 2027. L'enquête publique d'une modification n° 2 est envisagée au printemps 2027 (Métropole, page consultée le 27/12/2026). Lisez la version en vigueur le jour de votre dépôt.
 
 ### L'emprise au sol d'une piscine compte-t-elle dans le PLU ?
 
@@ -92,11 +92,11 @@ Tableau : Autorisation d'urbanisme pour une piscine enterrée, hors secteur prot
 
 | Surface du bassin | Sans couverture, ou couverture jusqu'à 1,80 m de haut | Couverture de plus de 1,80 m de haut |
 |:------------------|:-------------------------------------------------------|:--------------------------------------|
-| Jusqu'à 10 m² | Aucune formalité | Aucune formalité |
+| Jusqu'à 10 m² | Aucune formalité | Déclaration préalable, pour la couverture |
 | De plus de 10 m² à 100 m² | Déclaration préalable | Permis de construire |
 | Plus de 100 m² | Permis de construire | Permis de construire |
 
-En secteur protégé (site patrimonial remarquable, abords de monuments historiques, site classé ou en instance de classement), un bassin de 10 m² au plus demande une déclaration préalable ; la mairie vous dit si votre terrain y est. Ces seuils viennent des articles R. 421-2 et R. 421-9 du code de l'urbanisme et de la fiche du [Service-Public](https://www.service-public.gouv.fr/particuliers/vosdroits/F31404), vérifiée le 31/01/2025. Concrètement :
+En secteur protégé (site patrimonial remarquable, abords de monuments historiques, site classé ou en instance de classement), un bassin de 10 m² au plus demande une déclaration préalable ; la mairie vous dit si votre terrain y est. Ces seuils viennent des articles R. 421-2 et R. 421-9 du code de l'urbanisme et de la fiche du [Service-Public](https://www.service-public.gouv.fr/particuliers/vosdroits/F31404), vérifiée le 11/12/2026. Concrètement :
 
 - **déclaration préalable pour une piscine de 10 m²** : un bassin de 10 m² pile n'en demande pas, un bassin de 11 m² oui ; celui de 32 m² de notre exemple en demande une ;
 - **permis de construire pour une piscine de plus de 100 m²**, ou dès qu'une couverture dépasse 1,80 m sur un bassin de plus de 10 m² ; pour l'annexe d'une maison individuelle, le formulaire est le PCMI ;
@@ -164,12 +164,13 @@ Une maison de 100 m² de surface de plancher n'occupe pas 100 m² au sol : la su
 :::
 
 :::source Sources
-- [Installation ou construction d'une piscine privative](https://www.service-public.gouv.fr/particuliers/vosdroits/F31404), Service-Public, vérifiée le 31/01/2025, consultée le 09/10/2026.
+- [Installation ou construction d'une piscine privative](https://www.service-public.gouv.fr/particuliers/vosdroits/F31404), Service-Public, vérifiée le 11/12/2026, consultée le 27/12/2026.
 - [Taxe d'aménagement : quels montants en 2026 ?](https://www.service-public.gouv.fr/particuliers/actualites/A15416), Service-Public, publié le 07/01/2026, consulté le 09/10/2026.
 - [Surface de plancher, emprise au sol et surface taxable](https://www.service-public.gouv.fr/particuliers/vosdroits/F2868), Service-Public, vérifiée le 06/11/2026, consultée le 09/10/2026 puis relue le 11/11/2026.
 - [Terrain en lotissement](https://www.service-public.gouv.fr/particuliers/vosdroits/F34339), Service-Public, vérifiée le 30/04/2025, consultée le 09/10/2026.
 - Code de l'urbanisme, Légifrance, consulté le 09/10/2026 : [R. 420-1](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000028678466) (emprise au sol), [R. 421-2](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000034355439) et [R. 421-9](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000037799137) (piscines), [R. 151-39](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000031720561), [R. 151-43](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000031720549), [L. 442-7](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006815996).
 - Règlement écrit du PLUi du Pays d'Aix, Métropole Aix-Marseille-Provence, modification n°1 approuvée le 15/12/2025, consulté le 09/10/2026 : [partie A, dispositions communes](https://plui.ampmetropole.fr/assets/documents/PLUi_CT2_4_1A_REGLEMENT_dispo_communes.pdf), [partie B, zones générales](https://plui.ampmetropole.fr/assets/documents/PLUi_CT2_4_1B_REGLEMENT_dispo_zones_generales.pdf) et [avis d'enquête publique de la révision allégée n°1](https://ampmetropole.fr/wp-content/uploads/2026/08/AVIS_ENQUETE_PUBLIQUE.pdf).
+- [PLUi du Pays d'Aix : procédures en cours](https://ampmetropole.fr/missions/amenagement-du-territoire-et-urbanisme/planification-et-urbanisme/pays-daix/), Métropole Aix-Marseille-Provence, consulté le 27/12/2026.
 - [PLUi à Gardanne](https://www.ville-gardanne.fr/vivre-a-gardanne/urbanisme/plan-local-durbanisme/), mairie de Gardanne, et [Géoportail de l'urbanisme](https://www.geoportail-urbanisme.gouv.fr/), IGN et ministère de l'Aménagement du territoire, consultés le 09/10/2026.
 - [Réponse du ministère du Logement à une question écrite sur le COS et la taille minimale des terrains](https://www.senat.fr/questions/base/2015/qSEQ150817658.html), Sénat, publiée le 07/01/2016, consultée le 09/10/2026.
 - [Fiche technique 13 : lexique national d'urbanisme](https://outil2amenagement.cerema.fr/sites/outils2am/files/fichiers/2024/02/fiche_technique_lexique_national_de_l_urba_-27_juin_2017_cle17f2cd.pdf), Cerema, consultée le 09/10/2026.

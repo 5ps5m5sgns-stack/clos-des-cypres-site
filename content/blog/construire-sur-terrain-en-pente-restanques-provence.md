@@ -64,7 +64,7 @@ Le plan, la disponibilité et le prix des lots vous sont communiqués lors de no
 
 ## Quelles solutions pour construire une maison sur un terrain en pente ?
 
-La construction s'adapte à la pente, et non l'inverse. Terrassement, implantation et maison se pensent ensemble, faîtage de préférence parallèle aux courbes de niveau (CAUE 13). Quatre solutions reviennent.
+La construction s'adapte à la pente, et non l'inverse. Terrassement, implantation et maison se pensent ensemble, faîtage de préférence parallèle aux courbes de niveau (CAUE 13). Le sens de la pente compte aussi pour [l'orientation de la maison face au soleil et au mistral](/blog/orienter-maison-provence-mistral-soleil/). Quatre solutions reviennent.
 
 - **Plain-pied sur terrasses.** Plate-forme, ou succession de restanques séparées par des murs bas ou des talus plantés. Le CAUE 13 préfère les murs en pierres ou enduits aux enrochements massifs, qui « dénotent dans le paysage », et cite des talus de pente 2 pour 1 (25 à 30°), plus faciles à entretenir.
 - **Demi-niveaux.** Les pièces s'étagent le long de la pente, avec des vues variées ; garage, cellier et buanderie se logent contre la pente, côté non éclairé.

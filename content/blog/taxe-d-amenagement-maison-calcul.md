@@ -3,6 +3,7 @@ title: Taxe d'aménagement d'une maison neuve : calcul et paiement
 description: Taxe d'aménagement d'une maison neuve : formule, valeur de 892 € par m² en 2026, abattement, taux à Gardanne, exemples chiffrés, déclaration et paiement.
 slug: taxe-d-amenagement-maison-calcul
 date: 2026-10-29
+updated: 2026-12-27
 category: financer-son-projet
 tags: taxe d'aménagement, taxe foncière, maison neuve, abattement, surface taxable, déclaration, Gardanne
 keyword: taxe d'aménagement
@@ -41,7 +42,7 @@ Tableau : Les valeurs à connaître pour 2026, hors Île-de-France
 | Taux communal | De 1 % à 5 %, jusqu'à 20 % dans certains secteurs |
 | Taux départemental | 2,5 % au maximum |
 
-**La surface taxable n'est pas la surface habitable.** Elle compte les surfaces de plancher closes et couvertes dont la hauteur sous plafond dépasse 1,80 m, sur tous les niveaux (code général des impôts, art. 1635 quater E). Un garage fermé, un étage sous toiture aménagé ou une véranda fermée entrent donc dans le calcul. Les annexes comme le garage ou l'abri de jardin bénéficient de l'abattement avec la résidence principale, dans la limite des 100 premiers m² au total.
+**La surface taxable n'est pas la surface habitable.** Elle compte les surfaces de plancher closes et couvertes dont la hauteur sous plafond dépasse 1,80 m, sur tous les niveaux (code général des impôts, art. 1635 quater H). Un garage fermé, un étage sous toiture aménagé ou une véranda fermée entrent donc dans le calcul. Les annexes comme le garage ou l'abri de jardin bénéficient de l'abattement avec la résidence principale, dans la limite des 100 premiers m² au total.
 
 ## Quel est le taux de la taxe d'aménagement à Gardanne ?
 
@@ -69,7 +70,7 @@ Service-Public distingue deux familles.
 - **Exonérations de plein droit** : les constructions de 5 m² ou moins, la reconstruction à l'identique d'un bâtiment détruit ou démoli depuis moins de dix ans, les exploitations agricoles, certains logements sociaux, les services publics. Dans certaines zones (opérations d'intérêt national, projets urbains partenariaux, zones d'aménagement concerté), seule la part communale ou intercommunale est exonérée.
 - **Exonérations facultatives**, qui dépendent de la décision de la collectivité : parmi elles, les **logements financés par un prêt à taux zéro**, certains abris de jardin de 20 m² ou moins, les monuments historiques, etc.
 
-Pour savoir si l'exonération des logements financés par un PTZ s'applique à Gardanne, demandez à la mairie : nous n'avons pas trouvé cette information publiée de façon claire. Pour le PTZ lui-même, voir [financer l'achat d'un terrain à bâtir](/blog/financer-achat-terrain-a-batir-pret/).
+**À Gardanne, une résidence principale financée par un PTZ bénéficie d'une exonération partielle** de la part communale : les délibérations publiées indiquent 40 %, avec effet au 1er janvier 2026. Ce pourcentage porte sur une surface, pas sur la taxe entière. Selon la doctrine fiscale, il s'applique aux mètres carrés situés au-delà des 100 premiers, déjà réduits de moitié par l'abattement ; les annexes et le stationnement en sont exclus. Exemple pour 120 m² sans annexe : 40 % des 20 m² au-delà de 100, soit 8 m² exonérés, et environ 357 € de moins (8 × 892 € × 5 %). Faites confirmer ce calcul en mairie ou par le service des impôts. Pour le PTZ lui-même, voir [financer l'achat d'un terrain à bâtir](/blog/financer-achat-terrain-a-batir-pret/).
 
 ## Quand et comment déclarer, puis payer la taxe d'aménagement ?
 
@@ -130,6 +131,6 @@ Elle peut l'être pendant deux ans pour la part communale et intercommunale, sau
 :::source Sources
 - Service-Public, consulté le 29/10/2026 : [Taxe d'aménagement](https://www.service-public.gouv.fr/particuliers/vosdroits/F23263) (vérifié le 01/01/2026).
 - Administration fiscale, consultée le 29/10/2026 : [J'ai fait construire une maison : puis-je bénéficier d'une exonération de taxe foncière ?](https://www.impots.gouv.fr/particulier/questions/jai-fait-construire-une-maison-puis-je-beneficier-dune-exoneration-de-la-0) ; [Je fais construire un logement : que dois-je déclarer ?](https://www.impots.gouv.fr/particulier/questions/je-fais-construire-un-logement-que-dois-je-declarer-et-sur-quel-formulaire) ; [simulateur des taxes d'urbanisme](https://www.impots.gouv.fr/simulateur-des-taxes-urbanisme).
-- Légifrance, consulté le 29/10/2026 : [code général des impôts, art. 1635 quater E](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000045913744/2023-01-01) (assiette de la taxe).
-- [Délibérations de taxe d'aménagement](https://data.economie.gouv.fr/explore/dataset/delta_deliberation_tam_17_01_23/), data.economie.gouv.fr, consulté le 29/10/2026 : Gardanne, part communale 5 % (date d'effet 01/01/2026) ; Bouches-du-Rhône, part départementale 1,55 % (date d'effet 01/01/2022).
+- Bulletin officiel des finances publiques, consulté le 27/12/2026 : [BOI-IF-TU-10-30-10](https://bofip.impots.gouv.fr/bofip/14042-PGP.html/identifiant=BOI-IF-TU-10-30-10-20260826) (assiette de la taxe, art. 1635 quater H du code général des impôts, version du 26/08/2026) ; [BOI-IF-TU-10-20-40](https://bofip.impots.gouv.fr/bofip/13979-PGP.html/identifiant=BOI-IF-TU-10-20-40-20251231) (exonérations facultatives, art. 1635 quater E, version du 31/12/2025).
+- [Délibérations de taxe d'aménagement](https://data.economie.gouv.fr/explore/dataset/delta_deliberation_tam_17_01_23/), data.economie.gouv.fr, consulté le 27/12/2026 : Gardanne, part communale 5 % et exonération de 40 % des logements financés par un PTZ (date d'effet 01/01/2026) ; Bouches-du-Rhône, part départementale 1,55 % (date d'effet 01/01/2022).
 :::

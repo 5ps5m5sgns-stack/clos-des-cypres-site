@@ -1,8 +1,9 @@
 ---
-title: Fenêtre en limite de propriété : distances du code civil
-description: Fenêtre en limite de propriété : 1,90 m en vue droite, 0,60 m en vue oblique (code civil, art. 678 et 679). Mesure, balcon, terrasse, jour de souffrance.
+title: Fenêtre en limite de propriété : 1,90 m ou 0,60 m ?
+description: Fenêtre en limite de propriété : 1,90 m de recul en vue droite, 0,60 m en vue oblique. Hauteur, verre opaque, mur mitoyen : ce que permet le code civil.
 slug: fenetre-limite-propriete-distances-vues-voisin
 date: 2026-11-11
+updated: 2026-12-27
 category: construire-en-provence
 tags: vues, fenêtre, balcon, terrasse, limite de propriété, voisin, servitude de vue, jour de souffrance, code civil
 keyword: fenêtre en limite de propriété
@@ -29,9 +30,9 @@ Ces règles concernent toute parcelle en lotissement, comme les huit [terrains d
 - Un permis de construire est délivré sous réserve du droit des tiers : il ne dispense pas du code civil (code de l'urbanisme, art. A. 424-8).
 :::
 
-## Fenêtre en limite de propriété : quelle distance respecter ?
+## Fenêtre en limite de propriété : que dit le code civil sur la distance ?
 
-Le code civil distingue deux sortes de vues sur le terrain du voisin. Une **vue droite** permet de regarder chez lui sans se tourner. Une **vue oblique**, ou « par côté », oblige à se pencher ou à tourner la tête.
+Le code civil impose 1,90 m entre une fenêtre et la limite du voisin si la vue est droite (art. 678), et 0,60 m si elle est oblique (art. 679). Plus près, seule une ouverture sans vue est admise. Une **vue droite** permet de regarder chez lui sans se tourner. Une **vue oblique**, ou « par côté », oblige à se pencher ou à tourner la tête.
 
 Tableau : Distances de vue entre une ouverture et la limite du voisin (code civil)
 
@@ -66,6 +67,18 @@ Un mur construit sur la limite peut recevoir de la lumière sans créer de vue, 
 
 Un jour de souffrance éclaire la pièce, mais ne permet ni de voir ni d'ouvrir sur le voisin. Une fenêtre ouvrante, ou un jour placé trop bas, redevient une vue soumise aux distances.
 
+### Quelle hauteur pour une fenêtre en limite de propriété ?
+
+Au moins **2,60 m** au-dessus du plancher au rez-de-chaussée, et **1,90 m** aux étages. Cette hauteur ne vaut que pour un jour de souffrance, donc un châssis fixe : placer plus haut une fenêtre qui s'ouvre ne dispense pas des distances de vue.
+
+La hauteur se compte depuis le plancher de la pièce à éclairer, pas depuis le terrain. La dimension du jour, elle, n'est pas réglementée (Service-Public).
+
+### Une fenêtre opaque est-elle autorisée en limite de propriété ?
+
+Oui, si elle laisse passer la lumière sans permettre de voir ni de s'ouvrir : châssis fixe, verre translucide, treillis et hauteur du jour de souffrance. Un verre opaque posé sur une fenêtre ouvrante ne suffit pas, puisqu'on peut toujours l'ouvrir.
+
+Service-Public cite aussi la paroi en **briques de verre**, qui éclaire sans donner de vue et n'est pas soumise aux distances. Le PLU et le règlement du lotissement peuvent encadrer son aspect.
+
 ## Mur mitoyen : pas d'ouverture sans accord
 
 Dans un mur **mitoyen**, aucun des deux voisins ne peut percer de fenêtre ou d'ouverture sans le consentement de l'autre (art. 675), même à verre dormant. La mitoyenneté s'établit par les titres de propriété : demandez-les au notaire avant de projeter une ouverture sur une limite.
@@ -94,6 +107,9 @@ Pour les reculs, l'emprise au sol et les règles du PLUi, voir [la surface de te
 ## Questions fréquentes
 
 :::faq
+### Peut-on ouvrir une fenêtre en limite de propriété ?
+Non, pas une fenêtre qui s'ouvre et donne sur le terrain voisin : il faut 1,90 m de recul en vue droite, 0,60 m en vue oblique. Sur la limite, le code civil n'admet qu'un jour à verre fixe, dans un mur non mitoyen. Sur une maison existante, créer une ouverture demande aussi, en général, une déclaration préalable en mairie (Service-Public).
+
 ### Quelle distance minimale entre une fenêtre et la limite du voisin ?
 1,90 m pour une vue droite (fenêtre d'aspect, balcon, saillie semblable) et 0,60 m pour une vue oblique (code civil, art. 678 et 679).
 
@@ -111,6 +127,7 @@ Non pour les règles de droit privé : le permis est délivré sous réserve du 
 :::
 
 :::source Sources
+- Service-Public, [créer une ouverture dans une maison](https://www.service-public.gouv.fr/particuliers/vosdroits/F76) (vérifié le 10/11/2026), consulté le 27/12/2026 : jour de souffrance, briques de verre, autorisation d'urbanisme.
 - Légifrance, consultés le 11/11/2026 : code civil, [art. 678](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006430226) (en vigueur depuis le 03/01/1968) et [art. 679](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006430231) ; art. 675, 676, 677 et 680, au [chapitre II du titre IV du livre II du code civil](https://www.legifrance.gouv.fr/codes/section_lc/LEGITEXT000006070721/LEGISCTA000006136253/2025-12-02).
 - Légifrance : [Cour de cassation, 3e chambre civile, 12 novembre 1975, n° 74-11.848](https://www.legifrance.gouv.fr/juri/id/JURITEXT000006995538) ; [code de l'urbanisme, art. A. 424-8](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000035089087) (en vigueur depuis le 01/07/2017).
 :::

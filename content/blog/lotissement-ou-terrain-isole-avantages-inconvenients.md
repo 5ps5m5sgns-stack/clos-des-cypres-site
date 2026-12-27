@@ -3,6 +3,7 @@ title: Lotissement ou terrain isolé : avantages et inconvénients
 description: Lotissement ou terrain isolé (en diffus) : bornage, viabilisation, règlement, rétractation, stabilité des règles. Les vraies différences avant d'acheter.
 slug: lotissement-ou-terrain-isole-avantages-inconvenients
 date: 2026-12-14
+updated: 2026-12-27
 category: acheter-un-terrain
 tags: lotissement, terrain isolé, terrain en diffus, division parcellaire, permis d'aménager, déclaration préalable, viabilisation, rétractation
 keyword: lotissement ou terrain isolé
@@ -23,7 +24,7 @@ draft: false
 - **Lot sous permis d'aménager** : borné et viabilisé, règlement et cahier des charges remis, dix jours de rétractation (code de l'urbanisme, art. L. 442-8).
 - **Terrain isolé** : peut être vendu sans bornage ni viabilisation ; pas de délai de rétractation pour un terrain à bâtir.
 - **Une division de jardin est un lotissement** : détacher un seul lot à bâtir suffit ; elle relève alors d'une déclaration préalable.
-- **Stabilité des règles** : cinq ans pour un lotissement (art. L. 442-14) ; dix-huit mois avec un certificat d'urbanisme pour un terrain isolé.
+- **Stabilité des règles** : jusqu'à cinq ans après la fin des travaux pour un lotissement (art. L. 442-14) ; dix-huit mois avec un certificat d'urbanisme pour un terrain isolé.
 - **Dans tous les cas** : PLU, état des risques et, en zone argileuse, étude de sol préalable fournie par le vendeur.
 :::
 
@@ -56,7 +57,7 @@ Sous permis d'aménager, l'indemnité d'immobilisation est plafonnée à 5 % du 
 
 - **Un terrain prêt à construire** : sous permis d'aménager, le lot est borné et viabilisé, réseaux amenés en limite de lot. Les travaux sont réalisés par le lotisseur ; il vous reste le branchement de la maison (voir [la viabilisation d'un terrain](/blog/viabilisation-terrain-raccordements/)).
 - **Des règles connues d'avance** : le règlement et le cahier des charges vous sont communiqués avant la signature (art. L. 442-7). Ils fixent l'aspect, les clôtures ou les plantations pour tout le quartier.
-- **Des règles stables** : le permis de construire ne peut être refusé sur le fondement de règles d'urbanisme nouvelles pendant cinq ans, à compter de l'achèvement des travaux sous permis d'aménager, ou de la non-opposition sous déclaration préalable (art. L. 442-14). Ce délai ne repart pas à votre achat.
+- **Des règles stables** : le permis de construire ne peut être refusé sur le fondement de règles d'urbanisme nouvelles. Sous permis d'aménager, cette protection joue dès la délivrance du permis d'aménager et s'arrête cinq ans après l'achèvement des travaux ; sous déclaration préalable, elle dure cinq ans à compter de la non-opposition (art. L. 442-14 ; Conseil d'État, 21 octobre 2026). Ce délai ne repart pas à votre achat.
 - **Une protection à la signature** : dix jours de rétractation et une indemnité plafonnée, sous permis d'aménager.
 
 ![Panneau blanc à l'ancienne portant l'inscription « Lotissement de la Broue », devant une haie](/images-optimized/blog/lotissement-ou-terrain-isole-avantages-inconvenients/panneau-nom-lotissement.avif "Illustration : panneau d'entrée d'un lotissement, à Aiglun. Ce n'est pas le Clos des Cyprès. § Photo : [Benoît Prieur](https://www.wikidata.org/wiki/Q42790984), [CC0](https://creativecommons.org/publicdomain/zero/1.0/deed.en), [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Lotissement_de_la_Broue_%C3%A0_Aiglun.JPG), recadrée"){1200x800}
@@ -65,7 +66,7 @@ Sous permis d'aménager, l'indemnité d'immobilisation est plafonnée à 5 % du 
 
 - **Des contraintes en plus du PLU** : le règlement du lotissement peut être plus strict sur l'aspect ou l'implantation. Il devient caduc dix ans après l'autorisation si un PLU couvre le lotissement ; le cahier des charges, lui, continue de régler les rapports entre colotis (art. L. 442-9). Voir [règlement de lotissement et cahier des charges](/blog/reglement-lotissement-cahier-des-charges/).
 - **Des parties communes à entretenir** : voirie ou espaces verts restés privés sont gérés par les colotis, souvent par une association syndicale, avec des charges réparties selon le cahier des charges.
-- **Un calendrier imposé** : le permis de construire d'un lot ne peut, en principe, être accordé qu'à l'achèvement des travaux d'aménagement (art. R. 442-18).
+- **Un calendrier imposé** : le permis de construire d'un lot ne peut, en principe, être accordé qu'à l'achèvement des travaux d'aménagement (art. R. 442-18) ; les exceptions sont dans [le permis de construire en lotissement avant la livraison](/blog/permis-de-construire-lotissement-avant-livraison/).
 
 :::cta Un lot viabilisé et libre de constructeur à Biver ?
 Le Clos des Cyprès réunit huit terrains de 500 à 1 133 m², sous permis d'aménager, livrés viabilisés. Le plan, la disponibilité et le prix vous sont communiqués lors de notre échange.
@@ -123,4 +124,5 @@ Non. Il devient caduc dix ans après l'autorisation de lotir si le lotissement e
 - Service-Public, consulté le 14/12/2026 : [conditions de vente d'un terrain isolé ou en lotissement](https://www.service-public.gouv.fr/particuliers/vosdroits/F2073) (vérifié le 21/08/2025) ; [autorisation d'urbanisme pour diviser un terrain](https://www.service-public.gouv.fr/particuliers/vosdroits/F37932) (vérifié le 21/07/2026, mise à jour en cours).
 - Code de l'urbanisme, Légifrance : [L. 442-1](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000025019439) [L. 442-14](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000037694107) ; [L. 442-4](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006815993), [L. 442-7](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006815996), [L. 442-8](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000037667953), [L. 442-9](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000052866874), consultés le 09/10/2026 pour nos guides d'achat.
 - [PLUi du Pays d'Aix, règlement écrit, partie B](https://plui.ampmetropole.fr/assets/documents/PLUi_CT2_4_1B_REGLEMENT_dispo_zones_generales.pdf), modification n° 1 approuvée le 15/12/2025, article UD 5.6, consulté le 14/12/2026.
+- Conseil d'État, [décision n° 509019 du 21 octobre 2026](https://www.conseil-etat.fr/fr/arianeweb/CE/decision/2026-10-21/509019), consultée le 27/12/2026 : point de départ de la protection de l'article L. 442-14.
 :::

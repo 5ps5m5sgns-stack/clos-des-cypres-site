@@ -3,7 +3,7 @@ title: Acheter un terrain en lotissement à Gardanne : les étapes
 description: Acheter un terrain en lotissement à Gardanne : documents à recevoir avant de signer, promesse, rétractation de 10 jours, conditions suspensives, délais.
 slug: guide-acheter-terrain-lotissement-gardanne-biver
 date: 2026-10-05
-updated: 2026-11-11
+updated: 2026-12-27
 category: acheter-un-terrain
 tags: terrain en lotissement, promesse de vente, cahier des charges, permis d'aménager, Gardanne, Biver
 keyword: acheter un terrain en lotissement
@@ -30,7 +30,7 @@ Règles en vigueur au 09/10/2026, pour un lotissement sous permis d'aménager. I
 
 ## Comment acheter un terrain en lotissement, étape par étape ?
 
-Dans un lotissement, le vendeur est le lotisseur : il obtient le permis d'aménager, réalise les travaux d'aménagement et vend les lots. Voici la frise des étapes, de la visite au chantier.
+Dans un lotissement, le vendeur est le lotisseur : il obtient le permis d'aménager, réalise les travaux d'aménagement et vend les lots. Si vous hésitez encore avec une parcelle isolée, comparez d'abord [les avantages et les inconvénients d'un lotissement](/blog/lotissement-ou-terrain-isole-avantages-inconvenients/). Voici la frise des étapes, de la visite au chantier.
 
 Tableau : De la visite au chantier, les sept étapes
 
@@ -49,6 +49,8 @@ Trois sujets ont leur propre guide ; voici l'essentiel de chacun.
 - **Frais de notaire** : le prix et les frais se règlent à la signature de l'acte (Service-Public). Détail : [les frais de notaire d'un terrain à bâtir](/blog/frais-de-notaire-terrain-a-batir/).
 - **Certificat d'urbanisme** : gratuit, il renseigne sur les règles et les taxes applicables au terrain, sans valoir autorisation (Service-Public). Détail : [le certificat d'urbanisme](/blog/certificat-d-urbanisme-terrain-a-batir/).
 - **Étude de sol** : en zone d'argiles, une étude géotechnique préalable est annexée à la promesse ou à l'acte (Service-Public). Détail : [l'étude de sol d'un terrain à bâtir](/blog/etude-de-sol-terrain-a-batir/).
+
+Vous prévoyez une piscine ? Contrôlez aussi, avant de signer, [si le terrain est piscinable](/blog/terrain-piscinable-verifier-avant-achat/) : règles, sol, pente et zones à risques.
 
 ![Rue d'un lotissement récent dans le Gard : maisons aux toits de tuiles, trottoirs neufs et jeunes arbres plantés](/images-optimized/blog/guide-acheter-terrain-lotissement-gardanne-biver/rue-lotissement-maisons-neuves-gard.avif "Illustration : une rue de lotissement récent près de Rochefort-du-Gard (Gard), avec voirie et trottoirs posés. § Photo : Vi..Cult..., [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/), [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Lotissement_pr%C3%A8s_de_Rochefort-du-Gard_%28voir_panneau_d%27information%29.JPG), recadrée"){1200x800}
 
@@ -117,7 +119,7 @@ Tableau : Les délais fixés par les textes
 | Validité du permis | Trois ans pour entreprendre les travaux ; périmé s'ils sont interrompus plus d'un an ; prorogeable deux fois un an | Art. R. 424-17 et R. 424-21 |
 | Chantier | Fixé par le contrat ; en CCMI, pénalités de retard d'au moins 1/3 000 du prix par jour | Service-Public |
 
-Le permis de construire d'un lot peut être accordé à l'achèvement des travaux d'aménagement et, dans certains cas, plus tôt, sauf pour une maison sous contrat de construction de maison individuelle (art. R. 442-18). La suite est dans [construire sa maison : les étapes, du terrain aux clés](/blog/construire-sa-maison-etapes-du-terrain-aux-cles/).
+Le permis de construire d'une maison sur un lot peut être accordé à l'achèvement des travaux d'aménagement, ou plus tôt si le lotisseur est autorisé à vendre avant travaux et certifie que les équipements du lot sont achevés (art. R. 442-18). Le calendrier est détaillé dans [le permis de construire en lotissement avant la livraison](/blog/permis-de-construire-lotissement-avant-livraison/). La suite est dans [construire sa maison : les étapes, du terrain aux clés](/blog/construire-sa-maison-etapes-du-terrain-aux-cles/).
 
 ### Peut-on acheter un terrain en lotissement sans construire ?
 
@@ -125,7 +127,7 @@ Oui : parmi les règles du code de l'urbanisme sur les lotissements (art. L. 442
 
 - le cahier des charges ou l'acte de vente peut prévoir une obligation de construire dans un délai : lisez-les avant de signer et faites-le confirmer par le notaire ;
 - vous restez propriétaire, avec les charges du terrain : entretien, cotisations à l'association syndicale s'il y en a une, débroussaillement là où le code forestier l'impose (art. L. 134-6) ;
-- le permis de construire ne peut être refusé sur la base de règles d'urbanisme nouvelles que pendant cinq ans à compter de l'achèvement des travaux d'aménagement (art. L. 442-14) : ce délai ne repart pas à votre achat.
+- la protection contre les règles d'urbanisme nouvelles a une fin : elle joue dès la délivrance du permis d'aménager et s'arrête cinq ans après l'achèvement des travaux (art. L. 442-14 ; Conseil d'État, 21 octobre 2026). Ce délai ne repart pas à votre achat.
 
 ## Droits des colotis, revente, deux lots : ce qu'il faut savoir
 
@@ -182,6 +184,7 @@ En principe, oui : selon Service-Public, le vendeur doit livrer un terrain const
 - Service-Public, consulté le 09/10/2026 : [Promesse de vente d'un terrain isolé à bâtir](https://www.service-public.gouv.fr/particuliers/vosdroits/F2057) (mise à jour le 24/06/2025) ; [Certificat d'urbanisme](https://www.service-public.gouv.fr/particuliers/vosdroits/F1633) (vérifié le 02/07/2025).
 - Service-Public, consulté le 09/10/2026 : [Permis de construire](https://www.service-public.gouv.fr/particuliers/vosdroits/F1986) (vérifié le 13/02/2026) ; [Construire sa maison : quel contrat passer ?](https://www.service-public.gouv.fr/particuliers/vosdroits/F34554).
 - Code de l'urbanisme, Légifrance, consulté le 09/10/2026 : [L. 442-4](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006815993), [L. 442-7](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006815996), [L. 442-8](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000037667953), [L. 442-9](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000052866874), [L. 442-10](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000052866862), [L. 442-14](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000037694107), [L. 332-15](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000054141958), [R. 442-11](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000047280445), [R. 442-12](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006819520), [R. 442-13](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006819794), [R. 442-18](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000025430929), [R. 423-23](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006819920), [R. 424-17](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000031830633), [R. 424-21](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000043940372), [R. 600-2](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006820365).
+- Conseil d'État, [décision n° 509019 du 21 octobre 2026](https://www.conseil-etat.fr/fr/arianeweb/CE/decision/2026-10-21/509019) (art. R. 442-18 et L. 442-14 du code de l'urbanisme), consultée le 27/12/2026.
 - [Code forestier, art. L. 134-6](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000047810678), Légifrance, consulté le 09/10/2026.
 - Chambre des notaires de la Gironde, consulté le 09/10/2026 : [Acquérir un bien dans un lotissement](https://chambre-gironde.notaires.fr/2023/09/29/acquerir-un-bien-dans-un-lotissement/) (29/09/2023) ; [Achat d'un terrain à bâtir dans un lotissement](https://chambre-gironde.notaires.fr/2021/09/27/lachat-dun-terrain-a-batir-dans-un-lotissement/) (27/09/2021) ; [Construire sur un terrain dépendant d'un lotissement](https://chambre-gironde.notaires.fr/2024/01/02/construire-sur-un-terrain-dependant-dun-lotissement/) (02/01/2024).
 - Étude Fourez, notaires, consulté le 09/10/2026 : [Sanctions pour non-respect du cahier des charges du lotissement](https://fourez.notaires.fr/informations-et-conseils/travaux-en-lotissement-quels-risques-en-cas-de-non-respect-du-cahier-des-charges/1442) et [Cahier des charges et règlement de lotissement : les différences](https://fourez.notaires.fr/informations-et-conseils/lotissement-ne-confondez-plus-cahier-des-charges-et-reglement-de-lotissement/1440) (15/01/2026).
