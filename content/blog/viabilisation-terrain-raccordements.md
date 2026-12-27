@@ -15,6 +15,7 @@ og_image: /images-optimized/blog/viabilisation-terrain-raccordements/partage.jpg
 image_credit: Photo : [Daniel VILLAFRUELA..](https://commons.wikimedia.org/wiki/User:Daniel_VILLAFRUELA), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0), [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Calvisson-Viabilisation_de_la_derni%C3%A8re_parcelle-20240329.jpg), recadrée
 related: terrain-a-batir-constructible-viabilise-differences, guide-acheter-terrain-lotissement-gardanne-biver, budget-terrain-maison-pres-aix-gardanne
 draft: false
+format: dossier
 ---
 
 La **viabilisation d'un terrain** consiste à le rendre raccordable à la voirie et aux réseaux : eau potable, assainissement, électricité, téléphone. « Viabilisé » veut dire raccordable, pas raccordé : le branchement de la maison est une étape distincte. En lotissement, l'aménageur réalise les réseaux jusqu'en limite de lot, comme pour les [huit lots du Clos des Cyprès](/lots) à Biver.

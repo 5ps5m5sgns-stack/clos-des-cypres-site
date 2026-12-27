@@ -12,6 +12,7 @@ image_alt: Visualisation aérienne illustrative, non contractuelle : maisons à 
 og_image: /images-optimized/hero-aerial-villas-golden-hour-og-1200x630.jpg
 related: verifier-avant-dacheter-terrain-biver-gardanne, certificat-d-urbanisme-terrain-a-batir, viabilisation-terrain-raccordements
 draft: false
+format: comparatif
 ---
 
 **Terrain à bâtir, constructible, viabilisé** : trois mots que les annonces mêlent sans qu'ils disent la même chose. « Constructible » renvoie aux règles d'urbanisme, « à bâtir » est d'abord une notion fiscale, « viabilisé » parle des réseaux. En lotissement, le lot doit être constructible, viabilisé et borné, comme les huit [terrains à bâtir de Biver](/terrain-a-batir-gardanne) ; ailleurs, chaque point se vérifie.

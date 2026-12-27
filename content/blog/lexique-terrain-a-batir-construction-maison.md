@@ -15,6 +15,8 @@ image_alt: Les terrils de Biver, deux buttes grises en partie couvertes de pins,
 image_caption: Illustration : les terrils de Biver, vus depuis Mimet.
 related: terrain-a-batir-constructible-viabilise-differences, terrain-libre-de-constructeur-definition, guide-acheter-terrain-lotissement-gardanne-biver
 draft: false
+format: repertoire
+ouverture: a
 ---
 
 Ce **lexique du terrain à bâtir** réunit 37 définitions des mots que l'on rencontre en achetant un lot en lotissement et en construisant sa maison : « constructible », « viabilisé », « libre de constructeur », CUa, CCMI, DAACT, décennale, taxe d'aménagement. Chaque définition tient en quelques lignes et renvoie vers l'article qui détaille la règle et cite ses sources officielles.

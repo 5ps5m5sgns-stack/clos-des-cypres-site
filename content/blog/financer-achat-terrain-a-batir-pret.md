@@ -15,6 +15,7 @@ image_alt: Vue aérienne d'un grand champ labouré brun, bordé à gauche de jar
 image_caption: Illustration : vue aérienne d'un terrain destiné à un futur lotissement (Chéméré, Loire-Atlantique). Ce n'est pas le Clos des Cyprès.
 related: budget-terrain-maison-pres-aix-gardanne, promesse-de-vente-terrain-lotissement, frais-de-notaire-terrain-a-batir, construire-sa-maison-etapes-du-terrain-aux-cles, ccmi-contrat-construction-maison-individuelle-paiements-garanties
 draft: false
+format: chiffres
 ---
 
 Pour **financer l'achat d'un terrain à bâtir**, deux montages existent : un prêt « terrain » seul, ou un prêt global qui finance aussi la maison. Dans les deux cas, la banque examine l'apport, le taux d'endettement et, pour la construction, le contrat signé avec le constructeur. Voici les règles officielles au 14/10/2026, sans aucun taux d'intérêt ni prix. Pour les huit [terrains libres de constructeur](/lots) de Biver, à Gardanne, le plan, la disponibilité et le prix sont communiqués lors de l'échange avec l'aménageur PONTHIEU DH.

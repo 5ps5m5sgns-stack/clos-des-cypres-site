@@ -16,6 +16,8 @@ image_alt: Groupe de maisons récentes aux toits de tuiles au pied d'une colline
 image_caption: Illustration : un lotissement au pied du village de Saint-Michel-l'Observatoire, dans les Alpes-de-Haute-Provence. Ce n'est pas le Clos des Cyprès.
 related: guide-acheter-terrain-lotissement-gardanne-biver, promesse-de-vente-terrain-lotissement, viabilisation-terrain-raccordements, reglement-lotissement-cahier-des-charges
 draft: false
+format: comparatif
+ouverture: a
 ---
 
 **Lotissement ou terrain isolé** (on dit aussi « en diffus ») : la différence ne tient pas qu'au paysage. Un lot vendu sous permis d'aménager doit être borné et viabilisé, et l'acheteur dispose de dix jours de rétractation ; un terrain isolé peut être vendu sans être ni borné ni viabilisé, et sans délai de rétractation ([Service-Public](https://www.service-public.gouv.fr/particuliers/vosdroits/F2073)). Ce guide compare les deux, règle par règle. Le Clos des Cyprès, à Biver, est un lotissement : voir [le terrain à bâtir à Gardanne](/terrain-a-batir-gardanne).

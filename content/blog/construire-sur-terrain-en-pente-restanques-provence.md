@@ -14,6 +14,7 @@ image_alt: Vue de drone d'une prairie bordée d'une voie étroite et d'une haie 
 og_image: /images-optimized/blog/construire-sur-terrain-en-pente-restanques-provence/partage.jpg
 related: verifier-avant-dacheter-terrain-biver-gardanne, etude-de-sol-terrain-a-batir, surface-terrain-maison-piscine
 draft: false
+format: recit
 ---
 
 **Construire sur un terrain en pente en Provence** est courant : la pente joue sur l'implantation, les soutènements, l'accès et l'eau, mais le PLUi du Pays d'Aix ne fixe aucune pente maximale. Voici comment lire une restanque, quelles solutions choisir, quelles règles et quelles études prévoir. À Biver, les [huit lots du Clos des Cyprès](/lots) se jugent un par un, plan à l'appui.

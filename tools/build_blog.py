@@ -50,6 +50,7 @@ sys.dont_write_bytecode = True
 
 # Adresse versionnée de blog.css (/v/<empreinte>/blog.css, cache d'un an) : même calcul que tools/version_assets.py.
 from version_assets import asset_url  # noqa: E402  (même dossier tools/)
+import blog_magazine as mag  # noqa: E402  (mise en page « magazine » : formats recit, balade, dossier…)
 
 # =====================================================================================
 # 1. RÉGLAGES (tout ce qui peut changer un jour est ici)
@@ -112,15 +113,6 @@ INDEX_BODY_MD = """Une question, un projet ? [Appelez-nous au 06 20 53 43 92](te
 INDEX_GUIDES_TITLE = "Tous les guides"
 INDEX_FEATURE_LABEL = "À la une"
 INDEX_MORE_LABEL = "Lire le guide"
-# Décor du héros de l'index : cyprès au trait (même dessin que le logo), purement décoratif (aria-hidden)
-BLOG_HERO_DECOR = (
-    '<svg class="blog-hero__trees" viewBox="0 0 520 420" fill="none" stroke="currentColor" stroke-width="1.6" '
-    'stroke-linecap="round" stroke-linejoin="round" focusable="false">'
-    '<path pathLength="1" d="M92 410V330M92 330c-18-22-22-56-22-92 0-30 10-58 22-86 12 28 22 56 22 86 0 36-4 70-22 92z"/>'
-    '<path pathLength="1" d="M236 410V290M236 290c-30-36-38-90-38-140 0-44 14-86 38-126 24 40 38 82 38 126 0 50-8 104-38 140z"/>'
-    '<path pathLength="1" d="M372 410V350M372 350c-14-18-17-44-17-68 0-24 8-46 17-68 9 22 17 44 17 68 0 24-3 50-17 68z"/>'
-    '<path pathLength="1" d="M430 410V312M430 312c-22-26-28-66-28-102 0-32 10-62 28-92 18 30 28 60 28 92 0 36-6 76-28 102z"/>'
-    '<path pathLength="1" d="M10 410h500"/></svg>')
 # Bloc d'appel en bas de l'index (page 1)
 INDEX_CTA_MD = """:::cta Un projet de terrain à Biver ?
 Huit terrains à bâtir libres de constructeur, à Biver. Le prix vous est communiqué lors de notre échange.
@@ -162,8 +154,14 @@ CTA_DEFAULT_BUTTONS = (("Voir les huit lots", "/lots"), ("Envoyez-nous un messag
 COVER_VARIANT_WIDTHS = (640, 1024)
 COVER_SIZES = "(min-width: 62rem) 864px, calc(100vw - 2.5rem)"          # couverture de l'article
 CARD_SIZES = "(min-width: 40rem) 300px, calc(100vw - 2.5rem)"           # vignettes (« À lire aussi »)
-BENTO_SIZES = "(min-width: 64rem) 520px, (min-width: 40rem) 50vw, calc(100vw - 2.5rem)"   # grille de l'index
-FEATURE_SIZES = "(min-width: 64rem) 700px, calc(100vw - 2.5rem)"                       # article à la une
+# Grille de l'index : la largeur de source utile dépend de la place de la carte (motif de 11 sur ordinateur, de 6 sur téléphone).
+# Les formats hauts (4/5, carré) sont découpés dans une photo 16/9 : il faut plus large que la carte.
+BENTO_ORDI = {1: "64vw", 2: "66vw", 6: "64vw", 7: "66vw", 8: "60vw", 9: "250px", 10: "250px", 0: "250px"}
+def bento_sizes(rang):
+    """Attribut sizes de la carte n° rang (à partir de 1) dans la grille de l'index."""
+    return "(min-width: 60rem) %s, (min-width: 40rem) %s, %s" % (
+        BENTO_ORDI.get(rang % 11, "32vw"), "100vw" if rang % 11 == 1 else "50vw", "100vw" if rang % 6 == 1 else "250px")
+FEATURE_SIZES = "(min-width: 60rem) 85vw, 100vw"   # article à la une
 NOTE_INFO = ("Information générale, non contractuelle. Elle ne remplace pas l'avis d'un notaire, "
              "d'un géomètre ou de la mairie.")
 
@@ -176,6 +174,19 @@ HOME_ONLY_CSS_PREFIXES = (".hero", ".scroll-hint", ".reveal", ".fullimg__cap", "
                           ".section-head", ".kicker", ".chapter-title")
 HOME_ONLY_KEYFRAMES = ("heroRise", "heroFade", "scrollPulse")
 
+# Mise en page « magazine » (tools/blog_magazine.py + magazine.css). Le champ `format` d'un article choisit sa mise en page.
+# FORMAT_AUTO : un article sans champ `format` reçoit le format de sa catégorie (tout futur article a la mise en page d'office).
+# À False, un article sans champ reprendrait l'ancienne présentation.
+FORMAT_AUTO = True
+FORMAT_PAR_CATEGORIE = {
+    "acheter-un-terrain": "dossier",
+    "construire-en-provence": "dossier",
+    "vivre-a-gardanne-biver": "balade",
+    "financer-son-projet": "chiffres",
+    "suivi-du-chantier": "recit",
+}
+FORMATS_SERIF = ("recit", "balade", "repertoire")          # texte courant en EB Garamond (préchargée), sinon DM Sans
+
 PLACEHOLDER_MARKERS = ("À RÉDIGER", "À COMPLÉTER", "TODO")
 GENERATOR = "build_blog.py"
 
@@ -184,7 +195,7 @@ MONTHS_FR = ["janvier", "février", "mars", "avril", "mai", "juin", "juillet", "
 
 FM_FIELDS = ("title", "description", "slug", "date", "updated", "category", "tags", "keyword",
              "image", "image_alt", "image_width", "image_height", "og_image", "related", "draft",
-             "image_credit", "image_caption")
+             "image_credit", "image_caption", "format", "ouverture", "cadrage", "photos", "emprunts")
 FM_REQUIRED = ("title", "description", "date", "category", "keyword")
 DIRECTIVES = ("callout", "faq", "cta", "source")
 NBSP = " "
@@ -372,6 +383,12 @@ class Article:
     image_w: int = 0
     image_h: int = 0
     og_image: str = ""
+    format: str = ""              # mise en page « magazine » (vide : ancienne présentation)
+    ouverture: str = ""           # dessin de l'ouverture : a, b ou c (vide : l'outil alterne)
+    emprunts: list = field(default_factory=list)  # photos reprises d'autres articles : (ancre, article, nom)
+    cadrage: str = ""             # object-position de la photo d'ouverture
+    photos: dict = field(default_factory=dict)    # nom de fichier -> (place, position)
+    blocks: list = field(default_factory=list)    # corps, un élément par bloc (pour la mise en page « magazine »)
     related: list = field(default_factory=list)
     draft: bool = False
     lines: dict = field(default_factory=dict)    # clé du front matter -> numéro de ligne
@@ -488,6 +505,24 @@ def load_article(path, root, report):
     a.date = parse_date(a.meta.get("date", ""))
     if "date" in meta and a.date is None:
         report.error(at("date"), "date invalide « %s » (format AAAA-MM-JJ, par exemple 2026-10-12)" % a.meta["date"])
+    a.format = a.meta.get("format", "").strip() or (FORMAT_PAR_CATEGORIE.get(a.category, "dossier") if FORMAT_AUTO else "")
+    if a.format and a.format not in mag.FORMATS:
+        report.error(at("format"), "format « %s » inconnu (admis : %s)" % (a.format, ", ".join(mag.FORMATS)))
+        a.format = ""
+    a.ouverture = a.meta.get("ouverture", "").strip()
+    if a.ouverture and (not a.format or a.ouverture not in mag.OUVERTURES[a.format]):
+        report.error(at("ouverture"), "ouverture « %s » inconnue pour le format « %s »" % (a.ouverture, a.format))
+    try:
+        a.emprunts = mag.lire_emprunts(a.meta.get("emprunts", ""))
+    except ValueError as e:
+        report.error(at("emprunts"), "emprunts : %s" % e)
+    a.cadrage = a.meta.get("cadrage", "").strip()
+    if a.cadrage and not re.match(r"^\d{1,3}% \d{1,3}%$", a.cadrage):
+        report.error(at("cadrage"), "cadrage « %s » : attendu « 50%% 40%% »" % a.cadrage)
+    try:
+        a.photos = mag.lire_photos(a.meta.get("photos", ""))
+    except ValueError as e:
+        report.error(at("photos"), "photos : %s" % e)
     a.updated = parse_date(a.meta["updated"]) if a.meta.get("updated") else a.date
     if a.meta.get("updated") and a.updated is None:
         report.error(at("updated"), "date de mise à jour invalide « %s » (format AAAA-MM-JJ)" % a.meta["updated"])
@@ -550,8 +585,8 @@ class MarkdownRenderer:
     # ---- API ------------------------------------------------------------------------
     def render(self):
         lines = [l.rstrip("\r") for l in self.a.body.split("\n")]
-        out = self.blocks(lines, self.a.body_line, nested=False)
-        return out
+        self.block_list = self.blocks(lines, self.a.body_line, nested=False, as_list=True)
+        return "\n".join(self.block_list)
 
     # ---- blocs ----------------------------------------------------------------------
     def starts_block(self, lines, i):
@@ -560,7 +595,7 @@ class MarkdownRenderer:
                     or line.lstrip().startswith("```") or line.startswith(">") or HR_RE.match(line)
                     or LIST_RE.match(line) or IMAGE_RE.match(line.strip()) or is_table_start(lines, i))
 
-    def blocks(self, lines, start_line, nested):
+    def blocks(self, lines, start_line, nested, as_list=False):
         out, i, n, caption = [], 0, len(lines), None
         while i < n:
             line, ln = lines[i], start_line + i
@@ -613,7 +648,7 @@ class MarkdownRenderer:
             else:
                 out.append("<p>%s</p>" % self.inline(self.join_lines(para), ln))
             i = j
-        return "\n".join(out)
+        return out if as_list else "\n".join(out)
 
     def next_is_table(self, lines, j):
         while j < len(lines) and not lines[j].strip():
@@ -1343,7 +1378,7 @@ class Builder:
         for a in self.articles:
             md = MarkdownRenderer(self, a)
             a.html = md.render()
-            a.toc, a.faq, a.links = md.toc, md.faq, md.links
+            a.toc, a.faq, a.links, a.blocks = md.toc, md.faq, md.links, md.block_list
             text = strip_tags(a.html)
             a.words = len(re.findall(r"[\w'’-]+", text))
             a.minutes = reading_minutes(a.words)
@@ -1502,7 +1537,7 @@ class Builder:
         return {"@context": "https://schema.org", "@graph": self.org_nodes() + [coll, self.breadcrumb(url, trail)]}
 
     # ---------------------------------------------------------------- gabarit de page
-    def head(self, *, title, og_title, description, url, robots, og_type, ld, a=None, extra=""):
+    def head(self, *, title, og_title, description, url, robots, og_type, ld, a=None, extra="", magazine=""):
         t = self.template
         img, iw, ih, ialt = self.og_image_for(a)
         lines = ['<meta charset="UTF-8">',
@@ -1534,15 +1569,20 @@ class Builder:
         items = list(t.head_items)
         k = next((n for n, it in enumerate(items) if it.lower().startswith("<script")), len(items))
         items.insert(k, '<link rel="stylesheet" href="%s">' % asset_url("blog.css", str(self.root)))
+        if magazine:
+            items.insert(k + 1, '<link rel="stylesheet" href="%s">' % asset_url("magazine.css", str(self.root)))
+            if magazine in FORMATS_SERIF:
+                f = next((n for n, it in enumerate(items) if 'as="font"' in it), k)
+                items.insert(f + 1, '<link rel="preload" as="font" type="font/woff2" href="/fonts/eb-garamond-400-normal.woff2" crossorigin>')
         lines += items
         ld_text = json.dumps(ld, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
         lines.append('<script type="application/ld+json">\n%s\n</script>' % ld_text)
         return "\n".join("  " + l for l in lines)
 
-    def shell(self, head, main, aria):
+    def shell(self, head, main, aria, body_class="blog"):
         t = self.template
         return "\n".join([
-            "<!DOCTYPE html>", '<html lang="fr">', "<head>", head, "</head>", '<body class="blog">',
+            "<!DOCTYPE html>", '<html lang="fr">', "<head>", head, "</head>", '<body class="%s">' % body_class,
             "  " + t.skip, "",
             "  " + set_active(t.header, "/blog/", aria).strip(), "",
             "  " + set_active(t.mobile, "/blog/", aria).strip(), "",
@@ -1594,11 +1634,11 @@ class Builder:
             level, a.path_url, nbsp_entities(esc(typo(a.title), quote=False)), level,
             nbsp_entities(esc(typo(a.description), quote=False)))
 
-    def _media(self, a, sizes, cls):
+    def _media(self, a, sizes, cls, charge='loading="lazy"'):
         if not (a.image and a.image_w):
             return '<div class="%s %s--none" aria-hidden="true"></div>\n' % (cls, cls)
-        return ('<div class="%s"><img src="%s"%s alt="" width="%d" height="%d" loading="lazy" decoding="async"></div>\n'
-                % (cls, esc(a.image), self.srcset_attrs(a, sizes), a.image_w, a.image_h))
+        return ('<div class="%s"><img src="%s"%s alt="" width="%d" height="%d" %s decoding="async"></div>\n'
+                % (cls, esc(a.image), self.srcset_attrs(a, sizes), a.image_w, a.image_h, charge))
 
     def bento_card(self, a, i):
         """Carte de la grille irrégulière de l'index : la forme vient du CSS (position dans la liste), pas du HTML."""
@@ -1608,7 +1648,7 @@ class Builder:
                 '<h3 class="bcard__title"><a href="%s">%s</a></h3>\n'
                 '<p class="bcard__excerpt">%s</p>\n'
                 '<span class="bcard__more" aria-hidden="true">%s <em>→</em></span>\n</div>\n</li>') % (
-            i, esc(a.category, False), self._media(a, BENTO_SIZES, "bcard__media"), draft, esc(a.category_label, False),
+            i, esc(a.category, False), self._media(a, bento_sizes(i), "bcard__media"), draft, esc(a.category_label, False),
             a.date.isoformat(), nbsp_entities(fr_date(a.date)), a.minutes, a.path_url,
             nbsp_entities(esc(typo(a.title), quote=False)), nbsp_entities(esc(typo(a.description), quote=False)),
             esc(INDEX_MORE_LABEL, False))
@@ -1621,7 +1661,7 @@ class Builder:
                 '<h2 class="bfeature__title"><a href="%s">%s</a></h2>\n'
                 '<p class="bfeature__excerpt">%s</p>\n'
                 '<span class="bcard__more" aria-hidden="true">%s <em>→</em></span>\n</div>\n</article>') % (
-            esc(a.category, False), self._media(a, FEATURE_SIZES, "bfeature__media"), esc(INDEX_FEATURE_LABEL, False),
+            esc(a.category, False), self._media(a, FEATURE_SIZES, "bfeature__media", 'fetchpriority="high"'), esc(INDEX_FEATURE_LABEL, False),
             draft, esc(a.category_label, False), a.date.isoformat(), nbsp_entities(fr_date(a.date)), a.minutes, a.path_url,
             nbsp_entities(esc(typo(a.title), quote=False)), nbsp_entities(esc(typo(a.description), quote=False)),
             esc(INDEX_MORE_LABEL, False))
@@ -1658,10 +1698,9 @@ class Builder:
                            '<meta property="article:section" content="%s">' % esc(a.category_label)]
                           + ['<meta property="article:tag" content="%s">' % esc(t) for t in a.tags])
         head = self.head(title=title_tag, og_title=a.title, description=a.description, url=a.url, robots=robots, og_type="article",
-                         ld=self.article_ld(a), a=a, extra=extra)
-        cover = ""
+                         ld=self.article_ld(a), a=a, extra=extra, magazine=a.format)
+        cover = cap = ""
         if a.image:
-            cap = ""
             if a.image_caption or a.image_credit:
                 cap = "<figcaption>"
                 if a.image_caption:
@@ -1678,6 +1717,8 @@ class Builder:
             rel_html = ('<section class="post-related" aria-labelledby="related-title">\n<div class="wrap">\n'
                         '<h2 id="related-title">À lire aussi</h2>\n<ul class="post-grid">\n%s\n</ul>\n</div>\n</section>'
                         % "\n".join(self.card(x, 3) for x in related))
+        if a.format:
+            return self.shell(head, self.magazine_main(a, cap, draft, rel_html), "true", "blog blog--mag blog--%s" % a.format)
         toc = self.toc_html(a)
         main = "\n".join([
             '  <main id="contenu" tabindex="-1">', '    <div class="read-progress" aria-hidden="true"></div>',
@@ -1692,6 +1733,49 @@ class Builder:
             self.cta_final(a), '<p class="post-note">%s</p>' % esc(NOTE_INFO, False), "          </div>", "        </div>",
             rel_html, "      </div>", "    </article>", "  </main>"])
         return self.shell(head, main, "true")
+
+    def figure_de(self, slug, nom):
+        """Photo d'un autre article (« nom » du fichier, ou « couverture »), avec son alt, sa légende et son crédit mot pour mot."""
+        src = self.by_slug().get(slug)
+        if not src:
+            return ""
+        if src.image and Path(src.image).stem == nom:
+            cap = "".join('<span class="%s">%s</span>' % (c, self.inline_md(t, src.at(k))) for c, t, k in (
+                ("cap", src.image_caption, "image_caption"), ("credit", src.image_credit, "image_credit")) if t)
+            return ('<figure class="post-figure"><img src="%s"%s alt="%s" width="%d" height="%d" loading="lazy" decoding="async">'
+                    '<figcaption>%s</figcaption></figure>' % (esc(src.image), self.srcset_attrs(src, "(min-width: 60rem) 60vw, 100vw"),
+                                                              esc(src.image_alt), src.image_w, src.image_h, cap))
+        return next((b for b in src.blocks if b.startswith('<figure class="post-figure"') and re.search(r"/%s\.\w+\"" % re.escape(nom), b)), "")
+
+    def magazine_main(self, a, legende, draft, related):
+        """Corps de page d'un article qui a un format « magazine » : mêmes contenus, rangés par tools/blog_magazine.py."""
+        photo = ""
+        if a.image:
+            photo = ('<img src="%s"%s alt="%s" width="%d" height="%d" fetchpriority="high" decoding="async">'
+                     % (esc(a.image), self.srcset_attrs(a, "SIZES"), esc(a.image_alt), a.image_w, a.image_h))
+            photo = photo.replace("%", "%%").replace("SIZES", "%s") if "SIZES" in photo else photo
+        emprunts = {}
+        for ancre, slug, nom in a.emprunts:
+            fig = self.figure_de(slug, nom)
+            if not fig or 'id="%s"' % ancre not in a.html:
+                self.report.error(a.at("emprunts"), "emprunt « %s=%s/%s » : photo ou chapitre introuvable" % (ancre, slug, nom))
+                continue
+            emprunts[ancre] = fig
+        page = mag.Page({
+            "format": a.format, "ouverture": a.ouverture, "emprunts": emprunts, "cadrage": a.cadrage, "photos": a.photos,
+            "fil": self.crumbs([("Accueil", "/"), ("Blog", "/blog/"), (truncate(a.title, 48), a.path_url)]) + draft,
+            "rubrique": esc(a.category_label, False), "titre": nbsp_entities(esc(typo(a.title), quote=False)),
+            "meta": ["Par %s" % nbsp_entities(esc(AUTHOR_DISPLAY, False)),
+                     'Publié le <time datetime="%s">%s</time>' % (a.date.isoformat(), nbsp_entities(fr_date(a.date))),
+                     'Mis à jour le <time datetime="%s">%s</time>' % (a.lastmod.isoformat(), nbsp_entities(fr_date(a.lastmod))),
+                     "%d&nbsp;min de lecture" % a.minutes],
+            "photo": photo, "largeur": a.image_w or 0, "legende": legende, "blocs": a.blocks,
+            "sommaire": [(i, nbsp_entities(esc(typo(t), quote=False))) for i, t in a.toc] if len(a.toc) >= TOC_MIN_H2 else [],
+            "appel": self.cta_final(a), "note": '<p class="post-note">%s</p>' % esc(NOTE_INFO, False), "suite": related})
+        for nom in a.photos:
+            if not re.search(r"/%s\.\w+\"" % re.escape(nom), a.html + "".join(emprunts.values())):
+                self.report.error(a.at("photos"), "photo « %s » introuvable dans le texte de l'article" % nom)
+        return "\n".join(['  <main id="contenu" tabindex="-1">', '    <div class="read-progress" aria-hidden="true"></div>', page.html(), "  </main>"])
 
     def inline_md(self, md, where):
         """Rend une courte ligne de Markdown (légende, crédit photo) ; les liens sont contrôlés comme ceux d'un article."""
@@ -1724,7 +1808,7 @@ class Builder:
         has_draft = any(a.draft for a in self.articles)
         robots = "noindex, nofollow" if has_draft else "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
         head = self.head(title=title, og_title=title, description=INDEX_DESCRIPTION, url=url, robots=robots, og_type="website",
-                         ld=self.index_ld(n, chunk, url))
+                         ld=self.index_ld(n, chunk, url), magazine="une")
         draft = '\n<p class="draft-note">APERÇU : des brouillons sont inclus (noindex).</p>' if has_draft else ""
         intro = '\n          <p class="post-lead">%s</p>' % nbsp_entities(esc(typo(INDEX_INTRO), quote=False)) if n == 1 else \
             '\n          <p class="post-lead">Page %d sur %d</p>' % (n, pages)
@@ -1744,37 +1828,31 @@ class Builder:
         stats = ('<ul class="blog-hero__stats"><li><strong>%d</strong> guides</li>'
                  '<li><strong>Sources</strong> officielles citées</li><li><strong>Dates</strong> de mise à jour indiquées</li></ul>'
                  % len(published)) if n == 1 else ""
-        hero = ['    <header class="post-head blog-hero">',
-                '      <div class="blog-hero__decor" aria-hidden="true">%s<span class="blog-hero__glow blog-hero__glow--a"></span>'
-                '<span class="blog-hero__glow blog-hero__glow--b"></span></div>' % BLOG_HERO_DECOR,
-                '      <div class="wrap post-head__inner blog-hero__inner">',
+        # la « une » : bandeau de titre, article à la une, parcours, tous les guides (mise en page : magazine.css, partie 12)
+        hero = ['    <header class="une__tete">', '      <div class="m-cadre">',
                 "        " + self.crumbs([("Accueil", "/"), ("Blog", "/blog/")]) + draft,
-                '        <p class="label">Blog</p>', "        <h1>%s</h1>%s" % (nbsp_entities(esc(typo(INDEX_H1), quote=False)), intro)]
-        if contact_html:
-            hero.append('        <div class="blog-hero__contact">%s</div>' % contact_html)
-        if stats:
-            hero.append("        " + stats)
-        hero.append("      </div>")
-        if path_html:
-            hero += ['      <div class="wrap blog-hero__path">', path_html, "      </div>"]
-        hero.append("    </header>")
+                '        <p class="m-rubrique">Blog</p>',
+                "        <h1>%s</h1>" % mag.titre_en_deux(nbsp_entities(esc(typo(INDEX_H1), quote=False))),
+                '        <div class="une__chapo">%s' % intro,
+                '          <div class="une__contact">%s\n%s</div>' % (contact_html, stats) if n == 1 else "", "        </div>",
+                "      </div>", "    </header>"]
+        parcours = '      <div class="une__parcours">\n%s\n      </div>' % path_html if path_html else ""
         feat_html, grid_items = "", chunk
         if n == 1 and chunk:
             feat_html = "\n".join(['      <section class="blog-feature" aria-label="%s">' % esc(INDEX_FEATURE_LABEL, False),
-                                   '        <div class="wrap">', self.feature_card(chunk[0]), "        </div>", "      </section>"])
+                                   '        <div class="m-cadre">', self.feature_card(chunk[0]), "        </div>", "      </section>"])
             grid_items = chunk[1:]
         body_bottom = []
         if n == 1:
-            body_bottom = ['      <div class="wrap">', '        <div class="post-main">',
-                           self.render_md_block(INDEX_CTA_MD, "tools/build_blog.py (INDEX_CTA_MD)"), "        </div>", "      </div>"]
+            body_bottom = ['      <div class="une__fin">', self.render_md_block(INDEX_CTA_MD, "tools/build_blog.py (INDEX_CTA_MD)"), "      </div>"]
         k0 = 1 if n == 1 else 0
-        main = "\n".join(['  <main id="contenu" tabindex="-1">'] + hero + ['    <div class="post-body blog-body">'] +
-            ([feat_html] if feat_html else []) + [
+        main = "\n".join(['  <main id="contenu" tabindex="-1" class="une">'] + hero + ['    <div class="une__corps">'] +
+            [x for x in (feat_html, parcours) if x] + [
             '      <section class="post-related blog-all" aria-labelledby="guides-title">', '        <div class="wrap blog-all__wrap">',
             '          <h2 id="guides-title">%s</h2>' % esc(INDEX_GUIDES_TITLE, False),
             '          <ul class="bento">', "\n".join(self.bento_card(a, k0 + k) for k, a in enumerate(grid_items)), "          </ul>",
             pagination, "        </div>", "      </section>"] + body_bottom + ["    </div>", "  </main>"])
-        return self.shell(head, main, "page")
+        return self.shell(head, main, "page", "blog blog--mag blog--une")
 
     @staticmethod
     def pagination(n, pages):
@@ -1916,6 +1994,7 @@ class Builder:
         if self.report.errors:
             return          # on s'arrête là : toutes les erreurs de contenu sont déjà listées
         if listed:
+            mag.attribuer_ouvertures(listed)
             for a in listed:
                 self.outputs["blog/%s/index.html" % a.slug] = self.render_article(a)
             for n in range(1, pages + 1):

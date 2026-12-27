@@ -13,6 +13,8 @@ og_image: /images-optimized/villa-nuit-piscine-illuminee-og-1200x630.jpg
 image_caption: Visualisation illustrative, non contractuelle.
 related: taxe-d-amenagement-maison-calcul, construire-sa-maison-etapes-du-terrain-aux-cles, budget-terrain-maison-pres-aix-gardanne
 draft: false
+format: chiffres
+emprunts: quand-une-maison-est-elle-achevee=budget-terrain-maison-pres-aix-gardanne/acces-pave-maison-en-chantier
 ---
 
 La **taxe foncière d'une maison neuve** n'est pas due, en partie, pendant deux ans : les constructions nouvelles peuvent être exonérées pendant 2 ans après l'achèvement, pour la part de la commune et de l'intercommunalité. Mais l'exonération n'est obtenue que si vous **déclarez la maison dans les 90 jours** qui suivent la fin des travaux (impots.gouv.fr).

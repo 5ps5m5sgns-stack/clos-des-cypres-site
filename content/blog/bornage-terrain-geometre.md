@@ -15,6 +15,7 @@ image_alt: Borne de pierre en granit surmontée d'un anneau de fer, au bord d'un
 image_caption: Illustration : une borne de limite de propriété à Caux (Hérault). Ce n'est pas un terrain du projet.
 related: guide-acheter-terrain-lotissement-gardanne-biver, promesse-de-vente-terrain-lotissement, verifier-avant-dacheter-terrain-biver-gardanne, haie-arbres-cloture-limite-terrain-distances, fenetre-limite-propriete-distances-vues-voisin
 draft: false
+format: dossier
 ---
 
 Faire un **bornage terrain**, c'est fixer la limite exacte entre deux propriétés privées et la matérialiser sur place par des bornes. Il n'est pas obligatoire par principe, mais l'acte de vente d'un terrain destiné à une maison doit dire si le descriptif résulte d'un bornage, et pour un lot de lotissement ce descriptif doit en résulter. Les huit [terrains libres de constructeur](/lots) du Clos des Cyprès, à Biver, sont livrés viabilisés et bornés. Le bornage sert aussi à mesurer les distances de plantation et de vue : voir [haie en limite de propriété](/blog/haie-arbres-cloture-limite-terrain-distances/) et [fenêtre en limite de propriété](/blog/fenetre-limite-propriete-distances-vues-voisin/).

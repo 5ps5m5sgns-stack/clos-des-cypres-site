@@ -15,6 +15,9 @@ image_alt: Grand mas provençal aux murs ocre et aux volets rouges, derrière de
 image_caption: Illustration : un mas près de Rognes (Bouches-du-Rhône). Ce n'est pas une maison du Clos des Cyprès.
 related: terrain-libre-de-constructeur-definition, construire-sa-maison-etapes-du-terrain-aux-cles, dommages-ouvrage-garantie-decennale-maison-neuve, budget-terrain-maison-pres-aix-gardanne, ccmi-contrat-construction-maison-individuelle-paiements-garanties
 draft: false
+format: comparatif
+photos: plan-etage-maison-dessin-architecte-1753=encadree
+emprunts: architecte-ou-maitre-d-oeuvre-quand-et-pourquoi=construire-sa-maison-etapes-du-terrain-aux-cles/plan-etage-maison-dessin-architecte-1753, entreprises-separees-comment-securiser-un-contrat-d-entreprise=terrain-libre-de-constructeur-definition/maison-individuelle-gros-oeuvre-brique
 ---
 
 Pour **construire sa maison**, le choix entre **constructeur ou architecte** revient à choisir un contrat. Avec un constructeur de maisons individuelles, vous signez un CCMI : un prix forfaitaire, un délai et une garantie de livraison. Avec un architecte ou un maître d'œuvre, vous signez un contrat de maîtrise d'œuvre : il conçoit et coordonne, mais ne garantit pas les délais. Avec des entreprises séparées, vous signez un contrat par corps de métier. Les huit [terrains libres de constructeur](/lots) du Clos des Cyprès, à Biver (Gardanne), vous laissent choisir parmi ces options. Le plan, la disponibilité et le prix des lots vous sont communiqués lors de notre échange avec l'aménageur PONTHIEU DH.

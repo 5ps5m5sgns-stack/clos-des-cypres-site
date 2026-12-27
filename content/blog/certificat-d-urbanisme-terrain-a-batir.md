@@ -15,6 +15,7 @@ image_alt: Façade en pierre claire de l'hôtel de ville de Gardanne, surmontée
 image_caption: Illustration : l'hôtel de ville de Gardanne. Les demandes d'urbanisme de la commune, Biver compris, sont traitées par son service urbanisme.
 related: verifier-avant-dacheter-terrain-biver-gardanne, guide-acheter-terrain-lotissement-gardanne-biver, etude-de-sol-terrain-a-batir
 draft: false
+format: comparatif
 ---
 
 Le **certificat d'urbanisme** (CU) est un document gratuit, délivré par la mairie, qui dit quelles règles s'appliquent à un terrain. Le CUa informe ; le CUb indique en plus si votre projet est réalisable. Les deux figent les règles pendant 18 mois, mais aucun ne vaut permis de construire. Pour un terrain à Biver, voyez aussi le [terrain à bâtir à Gardanne](/terrain-a-batir-gardanne).

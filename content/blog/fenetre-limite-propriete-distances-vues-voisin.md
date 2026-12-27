@@ -16,6 +16,9 @@ image_alt: Façade en pierre d'une maison de Saignon, dans le Vaucluse : porte e
 image_caption: Illustration : une façade de Saignon (Vaucluse), avec sa fenêtre aux volets fermés. Ce n'est pas un projet du Clos des Cyprès.
 related: haie-arbres-cloture-limite-terrain-distances, bornage-terrain-geometre, surface-terrain-maison-piscine
 draft: false
+format: comparatif
+photos: plan-etage-maison-dessin-architecte-1753=encadree
+emprunts: avant-de-dessiner-la-maison-la-liste=construire-sa-maison-etapes-du-terrain-aux-cles/plan-etage-maison-dessin-architecte-1753
 ---
 
 Une **fenêtre en limite de propriété** ne s'ouvre pas où l'on veut. Le code civil impose **1,90 m** entre le mur et la limite du voisin pour une vue droite (fenêtre d'aspect, balcon, terrasse), et **0,60 m** pour une vue oblique (articles 678 et 679). Sans cette distance, il reste le « jour de souffrance », une ouverture qui éclaire sans donner de vue.

@@ -14,6 +14,7 @@ image_alt: Vue de drone rapprochée d'une prairie close par un grillage et un mu
 og_image: /images-optimized/blog/verifier-avant-dacheter-terrain-biver-gardanne/partage.jpg
 related: frais-de-notaire-terrain-a-batir, viabilisation-terrain-raccordements, construire-sur-terrain-en-pente-restanques-provence, ecoles-gardanne-biver-liste-officielle
 draft: false
+format: dossier
 ---
 
 Pour savoir si un **terrain constructible à Gardanne** l'est vraiment, lisez le PLUi du Pays d'Aix, qui a remplacé l'ancien PLU communal, puis contrôlez les risques, les réseaux et l'accès. Le zonage ne suffit pas : argiles, risque minier, feu de forêt et servitudes pèsent aussi sur la maison. Voici la check-list locale, avec ses sources officielles. Les huit [terrains à bâtir de Biver](/terrain-a-batir-gardanne) sont présentés à part.

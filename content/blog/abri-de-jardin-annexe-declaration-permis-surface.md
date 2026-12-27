@@ -15,6 +15,8 @@ image_alt: Abri de jardin en bois à double porte vitrée et toit à deux pans, 
 image_caption: Illustration : un abri de jardin en bois dans le Vaucluse. Ce n'est pas un projet du Clos des Cyprès.
 related: surface-terrain-maison-piscine, taxe-d-amenagement-maison-calcul, reglement-lotissement-cahier-des-charges, fenetre-limite-propriete-distances-vues-voisin, piscine-privee-securite-barriere-alarme-couverture-abri
 draft: false
+format: comparatif
+emprunts: piscine-terrasse-serre-mur-les-autres-amenagements-du-jardin=surface-terrain-maison-piscine/terrasse-couverte-piscine-bouches-du-rhone, lotissement-le-reglement-peut-etre-plus-strict=reglement-lotissement-cahier-des-charges/plaques-lotissement-haie-grillage
 ---
 
 Un abri de jardin ou une annexe dont l'**emprise au sol** et la **surface de plancher** ne dépassent pas 5 m² n'exige aucune formalité d'urbanisme. Entre 5 m² et 20 m², il faut une **déclaration préalable**. Au-delà de 20 m², c'est un **permis de construire** (code de l'urbanisme, art. R. 421-1, R. 421-2 et R. 421-9). Dans tous les cas, le PLUi et le règlement du lotissement restent applicables.

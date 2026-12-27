@@ -15,6 +15,8 @@ image_alt: Vieille ville de Gardanne aux toits de tuiles, dominée par un cloche
 image_caption: Gardanne vue de la colline des Frères, en avril 2026.
 related: verifier-avant-dacheter-terrain-biver-gardanne, permis-de-construire-maison-individuelle-dossier, construire-sa-maison-etapes-du-terrain-aux-cles, taxe-d-amenagement-maison-calcul
 draft: false
+format: dossier
+emprunts: quel-plan-d-urbanisme-s-applique-a-gardanne=certificat-d-urbanisme-terrain-a-batir/gardanne-vue-mont-venturi-champ, ou-deposer-son-permis-de-construire-a-gardanne=vivre-a-gardanne-et-biver/hotel-de-ville-gardanne
 ---
 
 Pour **faire construire à Gardanne**, Biver compris, trois interlocuteurs locaux reviennent à chaque étape : le PLUi du Pays d'Aix, qui fixe les règles depuis le 19 décembre 2024, le service urbanisme de la mairie, qui reçoit les demandes, et la Régie des Eaux du Pays d'Aix pour l'eau et l'assainissement. Ce guide suit l'ordre d'un projet, du choix du terrain à la déclaration de fin de travaux. Si vous cherchez encore le terrain, voyez [le terrain à bâtir à Gardanne](/terrain-a-batir-gardanne) du Clos des Cyprès, à Biver.

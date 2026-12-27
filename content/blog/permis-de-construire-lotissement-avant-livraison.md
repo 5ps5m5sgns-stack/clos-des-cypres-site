@@ -15,6 +15,7 @@ image_alt: Terrain en lotissement en cours d'aménagement : sol nu, voie de chan
 image_caption: Illustration : un lotissement en cours d'aménagement à Saze (Gard), en avril 2008. Ce n'est pas le Clos des Cyprès.
 related: permis-de-construire-maison-individuelle-dossier, promesse-de-vente-terrain-lotissement, guide-acheter-terrain-lotissement-gardanne-biver, faire-construire-a-gardanne-plui-demarches-delais
 draft: false
+format: dossier
 ---
 
 Un **permis de construire en lotissement** peut se préparer avant la livraison du terrain, mais la mairie ne peut pas l'accorder à n'importe quel moment. Pour une maison sur un lot issu d'un permis d'aménager, il faut soit que les travaux du lotissement soient achevés, soit que le lotisseur ait l'autorisation de vendre avant travaux et que les équipements de votre lot soient terminés. Voici ce que cela change pour votre calendrier.

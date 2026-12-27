@@ -15,6 +15,9 @@ image_alt: Avenue des Écoles à Gardanne : un olivier, un lagerstroemia en fleu
 image_caption: Illustration : la fontaine de l'avenue des Écoles, à Gardanne.
 related: vivre-a-gardanne-et-biver, verifier-avant-dacheter-terrain-biver-gardanne, guide-acheter-terrain-lotissement-gardanne-biver
 draft: false
+format: balade
+ouverture: b
+emprunts: comment-inscrire-un-enfant-a-l-ecole-publique=vivre-a-gardanne-et-biver/hotel-de-ville-gardanne, avant-d-acheter-les-questions-a-poser=vivre-a-gardanne-et-biver/terrils-hameau-biver
 ---
 
 Les **écoles à Gardanne et Biver** se lisent dans l'annuaire de l'Éducation nationale : la commune compte six écoles maternelles, huit écoles élémentaires (dont une privée), deux collèges et deux lycées. À Biver même, une école maternelle et deux écoles élémentaires se trouvent à environ 400 m du Clos des Cyprès, à vol d'oiseau.

@@ -14,6 +14,7 @@ image_alt: Vue aérienne par drone d'une prairie et du hameau de Biver, entouré
 og_image: /images-optimized/blog/budget-terrain-maison-pres-aix-gardanne/partage.jpg
 related: construire-sa-maison-etapes-du-terrain-aux-cles, frais-de-notaire-terrain-a-batir, guide-acheter-terrain-lotissement-gardanne-biver, taxe-fonciere-maison-neuve-exoneration-declaration-90-jours
 draft: false
+format: chiffres
 ---
 
 Le **budget pour construire une maison près d'Aix-en-Provence** ne se limite pas au terrain et à la maison : frais d'acquisition, étude de sol, taxes, assurances, extérieurs et financement s'y ajoutent. Voici qui paie chaque poste et quand, avec des repères officiels datés et aucun prix de terrain. Pour un [terrain à bâtir à Gardanne](/terrain-a-batir-gardanne), le prix est communiqué lors de notre échange.

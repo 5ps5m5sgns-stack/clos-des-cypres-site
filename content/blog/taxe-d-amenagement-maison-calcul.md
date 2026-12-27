@@ -13,6 +13,8 @@ image_caption: Le terrain du Clos des Cyprès à Biver avant les travaux, vu du 
 og_image: /images-optimized/aerial-lotissement-collines-gardanne-og-1200x630.jpg
 related: budget-terrain-maison-pres-aix-gardanne, frais-de-notaire-terrain-a-batir, surface-terrain-maison-piscine, permis-de-construire-maison-individuelle-dossier, abri-de-jardin-annexe-declaration-permis-surface, piscine-privee-securite-barriere-alarme-couverture-abri, taxe-fonciere-maison-neuve-exoneration-declaration-90-jours
 draft: false
+format: chiffres
+ouverture: a
 ---
 
 La **taxe d'aménagement** se calcule ainsi : surface taxable × valeur forfaitaire × (taux communal + taux départemental). En 2026, hors Île-de-France, la valeur forfaitaire est de **892 € par m²**, avec un abattement de 50 % sur les 100 premiers m² d'une résidence principale. À Gardanne, les taux publiés pour 2026 donnent 6,55 % au total. Cette taxe, due après la construction, n'est pas dans les frais de notaire : elle se prévoit dans le budget. Les huit [terrains libres de constructeur](/lots) du Clos des Cyprès, à Biver, sont à Gardanne ; le plan, la disponibilité et le prix des lots vous sont communiqués lors de notre échange.

@@ -15,6 +15,10 @@ image_alt: Les deux terrils des Molx, cônes de pierres grises aux sommets bois�
 image_caption: Illustration : les deux terrils des Molx, à Gardanne, le 13 août 2001.
 related: vivre-a-gardanne-et-biver, ecoles-gardanne-biver-liste-officielle, verifier-avant-dacheter-terrain-biver-gardanne
 draft: false
+format: recit
+ouverture: a
+cadrage: 27% 50%
+photos: terrils-et-hameau-de-biver=bord-droit, statue-sainte-barbe-biver=encadree
 ---
 
 **L'histoire de Biver** commence avec un puits de mine : en 1891-1892, une société de charbonnages creuse à Gardanne le puits Biver, profond de 275 m. Autour de lui, des alignements de maisonnettes logent les mineurs au début du XXe siècle. Le puits s'arrête en mai 1950, la mine de Gardanne ferme en 2003, et il reste au quartier ses terrils, ses noms de quartiers évocateurs et la statue de sainte Barbe.

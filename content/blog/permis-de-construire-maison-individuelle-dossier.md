@@ -16,6 +16,7 @@ image_alt: Panneau rectangulaire d'affichage d'un permis de construire, fixé su
 image_caption: Illustration : le panneau d'un permis de construire pour une maison individuelle à Réville-aux-Bois (Meuse). Ce n'est pas un projet du Clos des Cyprès.
 related: construire-sa-maison-etapes-du-terrain-aux-cles, certificat-d-urbanisme-terrain-a-batir, re2020-maison-individuelle-ce-qui-change, reglement-lotissement-cahier-des-charges
 draft: false
+format: repertoire
 ---
 
 Le **dossier de permis de construire d'une maison individuelle** se compose d'un formulaire, le PCMI, et de huit pièces : un plan de situation, un plan de masse, un plan en coupe, une notice, un plan des façades et des toitures, un document d'insertion et deux photographies. Une attestation RE2020 s'y ajoute, et un architecte signe les plans au-delà de 150 m² de surface de plancher. Les huit [terrains libres de constructeur](/lots) du Clos des Cyprès, à Biver (Gardanne), sont proposés par l'aménageur PONTHIEU DH : le plan, la disponibilité et le prix des lots vous sont communiqués lors de notre échange.

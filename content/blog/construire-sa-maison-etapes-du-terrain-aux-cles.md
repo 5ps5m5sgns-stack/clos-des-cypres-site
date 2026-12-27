@@ -12,6 +12,8 @@ image_alt: Visualisation illustrative, non contractuelle : maison provençale à
 og_image: /images-optimized/villa-piscine-jardin-provencal-og-1200x630.jpg
 related: terrain-libre-de-constructeur-definition, budget-terrain-maison-pres-aix-gardanne, etude-de-sol-terrain-a-batir, taxe-fonciere-maison-neuve-exoneration-declaration-90-jours
 draft: false
+format: dossier
+photos: plan-etage-maison-dessin-architecte-1753=encadree
 ---
 
 Pour **construire sa maison**, comptez neuf étapes : projet et budget, terrain, faisabilité, choix de qui construit, financement, permis de construire, chantier, réception, puis déclaration d'achèvement. Chacune a ses interlocuteurs, ses documents et ses délais, détaillés ici avec les textes officiels. Si vous cherchez un [terrain à bâtir à Gardanne](/terrain-a-batir-gardanne), le Clos des Cyprès propose huit [terrains libres de constructeur](/lots) à Biver.

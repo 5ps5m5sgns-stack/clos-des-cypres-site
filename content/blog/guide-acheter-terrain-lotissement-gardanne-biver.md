@@ -14,6 +14,7 @@ image_alt: Vue aérienne par drone d'une prairie en bordure d'un quartier résid
 og_image: /images-optimized/blog/guide-acheter-terrain-lotissement-gardanne-biver/partage.jpg
 related: viabilisation-terrain-raccordements, frais-de-notaire-terrain-a-batir, construire-sa-maison-etapes-du-terrain-aux-cles, ecoles-gardanne-biver-liste-officielle
 draft: false
+format: dossier
 ---
 
 Pour **acheter un terrain en lotissement**, on visite le lot, on lit les documents du lotissement, on signe une promesse de vente (dix jours pour se rétracter), puis l'acte chez le notaire, et l'on dépose le permis de construire. Ces étapes valent à Gardanne comme ailleurs, et pour les [huit lots libres de constructeur du Clos des Cyprès](/lots), à Biver, vendus par l'aménageur.

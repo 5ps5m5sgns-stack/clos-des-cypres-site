@@ -15,6 +15,7 @@ image_alt: Sol argileux ocre craquelé en plaques irrégulières par la séchere
 image_caption: Illustration : argile craquelée par la sécheresse (Venezuela). Ce type de sol se rétracte au sec et gonfle à l'humidité.
 related: verifier-avant-dacheter-terrain-biver-gardanne, construire-sur-terrain-en-pente-restanques-provence, construire-sa-maison-etapes-du-terrain-aux-cles
 draft: false
+format: dossier
 ---
 
 L'**étude de sol d'un terrain à bâtir** n'est obligatoire que dans les zones d'exposition moyenne ou forte au retrait-gonflement des argiles. Le vendeur fournit alors une étude préalable (G1) ; le maître d'ouvrage fait ensuite adapter la maison au sol, par une étude de conception (G2) ou par des règles par défaut. À Gardanne, vérifiez l'exposition de chaque terrain, y compris des huit [terrains libres de constructeur](/lots) de Biver.

@@ -14,6 +14,7 @@ image_alt: Vue de drone prise à la verticale d'une prairie close, bordée d'une
 og_image: /images-optimized/blog/terrain-libre-de-constructeur-definition/partage.jpg
 related: construire-sa-maison-etapes-du-terrain-aux-cles, guide-acheter-terrain-lotissement-gardanne-biver, budget-terrain-maison-pres-aix-gardanne, ccmi-contrat-construction-maison-individuelle-paiements-garanties
 draft: false
+format: comparatif
 ---
 
 Un **terrain libre de constructeur** est un terrain à bâtir que vous achetez sans devoir confier la construction à une entreprise désignée par le vendeur : vous choisissez votre architecte ou votre constructeur. L'expression est commerciale, pas juridique, et ne dit rien des règles à respecter. Au Clos des Cyprès, à Biver, [les huit terrains](/lots) sont libres de constructeur. Les mots techniques sont définis dans le [lexique du terrain à bâtir et de la construction](/blog/lexique-terrain-a-batir-construction-maison/).

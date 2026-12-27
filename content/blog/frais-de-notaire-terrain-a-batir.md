@@ -16,6 +16,7 @@ og_image: /images-optimized/blog/frais-de-notaire-terrain-a-batir/partage.jpg
 image_credit: Photo : Blogtrepreneur, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0), [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Legal_Contract_%26_Signature_-_Warm_Tones.jpg), recadrée
 related: budget-terrain-maison-pres-aix-gardanne, guide-acheter-terrain-lotissement-gardanne-biver, viabilisation-terrain-raccordements
 draft: false
+format: chiffres
 ---
 
 Les **frais de notaire d'un terrain à bâtir** sont surtout des impôts, et leur taux dépend du vendeur. Acheté à un particulier, le terrain supporte les droits de mutation au taux plein (6,32 % environ dans les Bouches-du-Rhône). Acheté à un professionnel qui facture la TVA sur le prix total, ces droits tombent à 0,715 %. Pour un [terrain à bâtir à Biver](/terrain-a-batir-gardanne), le notaire confirme le régime avant la promesse.

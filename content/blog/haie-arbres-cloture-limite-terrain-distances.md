@@ -15,6 +15,9 @@ image_alt: Chemin goudronné bordé à gauche et à droite de hautes haies de cy
 image_caption: Illustration : des haies de cyprès et d'ifs bordent un chemin en Camargue. Ce n'est pas un projet du Clos des Cyprès.
 related: reglement-lotissement-cahier-des-charges, bornage-terrain-geometre, debroussaillement-obligatoire-terrain-provence, fenetre-limite-propriete-distances-vues-voisin, piscine-privee-securite-barriere-alarme-couverture-abri
 draft: false
+format: dossier
+cadrage: 24% 50%
+emprunts: un-mur-de-cloture-la-limite-de-2-metres=cloture-gardanne-regles-plui-declaration-prealable/portail-plein-piliers-mur-cloture, haies-et-debroussaillement-en-provence=debroussaillement-obligatoire-terrain-provence/sous-bois-dense-pins-chenes-verts
 ---
 
 Pour une **haie en limite de propriété**, à défaut de règle locale, une plantation de plus de 2 mètres de haut se place à **2 mètres au moins** de la limite du voisin, et une plantation plus basse à **0,50 mètre au moins** (article 671 du code civil). Pour une clôture, la déclaration préalable n'est exigée que dans certains cas, mais un mur de 2 mètres de haut ou plus y est soumis.

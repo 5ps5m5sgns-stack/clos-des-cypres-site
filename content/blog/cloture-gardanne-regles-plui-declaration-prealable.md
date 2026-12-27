@@ -15,6 +15,8 @@ image_alt: Jardin de maison individuelle fermé par un muret bas surmonté d'un 
 image_caption: Illustration : un muret surmonté d'un grillage, devant une maison d'un lotissement des années 1970 à Arles (quartier de Barriol). Ce n'est pas le Clos des Cyprès.
 related: haie-arbres-cloture-limite-terrain-distances, reglement-lotissement-cahier-des-charges, abri-de-jardin-annexe-declaration-permis-surface, faire-construire-a-gardanne-plui-demarches-delais
 draft: false
+format: dossier
+cadrage: 12% 70%
 ---
 
 Pour une **clôture à Gardanne**, Biver compris, le PLUi du Pays d'Aix fixe la hauteur : **2 mètres au plus** au total dans les zones urbaines, et un mur bahut de **1,20 mètre au plus** le long de la rue, surmonté d'un élément ajouré. La déclaration préalable n'est exigée que dans certains cas, mais un mur de 2 mètres ou plus y est toujours soumis. Ces règles valent pour toute parcelle de la commune, y compris les [huit terrains du Clos des Cyprès](/lots), où le règlement du lotissement s'ajoute.

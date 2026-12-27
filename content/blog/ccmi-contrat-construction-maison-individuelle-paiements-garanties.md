@@ -12,6 +12,8 @@ og_image: /images-optimized/coucher-soleil-piscine-cypres-og-1200x630.jpg
 image_caption: Visualisation illustrative, non contractuelle.
 related: architecte-constructeur-maitre-d-oeuvre-quel-contrat, dommages-ouvrage-garantie-decennale-maison-neuve, terrain-libre-de-constructeur-definition
 draft: false
+format: dossier
+emprunts: calendrier-de-paiement-combien-payer-et-quand=construire-sa-maison-etapes-du-terrain-aux-cles/fondations-coffrage-maison-chantier, reception-de-la-maison-reserves-et-5-consignes=dommages-ouvrage-garantie-decennale-maison-neuve/couverture
 ---
 
 Le **CCMI**, ou contrat de construction de maison individuelle, est un contrat écrit par lequel un constructeur s'engage sur un **prix forfaitaire**, un **délai** et une **garantie de livraison**. Il se signe avec le plan, la notice descriptive et la notice d'information. Vous disposez de **10 jours** pour vous rétracter, et les paiements suivent l'avancement du chantier : de 15 % à l'ouverture jusqu'à 95 %, le solde étant dû à la réception.

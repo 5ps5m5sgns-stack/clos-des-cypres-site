@@ -16,6 +16,7 @@ image_credit: Photo : [PJMarriott](https://web.archive.org/web/20161031160407/ht
 og_image: /images-optimized/blog/surface-terrain-maison-piscine/partage.jpg
 related: budget-terrain-maison-pres-aix-gardanne, construire-sur-terrain-en-pente-restanques-provence, terrain-libre-de-constructeur-definition, abri-de-jardin-annexe-declaration-permis-surface, fenetre-limite-propriete-distances-vues-voisin, piscine-privee-securite-barriere-alarme-couverture-abri
 draft: false
+format: chiffres
 ---
 
 Il n'existe pas de **surface de terrain pour une maison avec piscine** valable partout : un PLU ne peut plus fixer de taille minimale de terrain, ce sont l'emprise au sol, les reculs, la pleine terre et le stationnement de la zone qui bornent le projet. Voici la méthode de calcul, puis les autorisations et la taxe. Les huit [terrains du Clos des Cyprès](/lots) vont de 500 à 1 133 m².

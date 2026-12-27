@@ -68,6 +68,11 @@ draft: false
 | `og_image` | non | Image de partage (réseaux sociaux), 1200 × 630 px de préférence, JPG. Sinon `image` est utilisée. |
 | `related` | non | Adresses (`slug`) d'autres articles à proposer en fin de page, séparées par des virgules. Le programme complète automatiquement jusqu'à 3. |
 | `draft` | non | `true` = brouillon, jamais publié. `false` ou absent = publié. |
+| `format` | non | Mise en page « magazine » (`tools/blog_magazine.py` + `magazine.css`) : `recit` (histoire), `balade` (cadre de vie), `dossier` (règles, démarches), `chiffres` (budget, impôts), `comparatif` (deux solutions), `repertoire` (lexique, pièces). Absent = le format vient de la catégorie (`FORMAT_AUTO = True` dans `tools/build_blog.py`). Changer de format ne change pas la date de l'article : ne touchez pas à `updated`. |
+| `cadrage` | non | Point de la photo d'ouverture à garder visible quand elle est recadrée, ex. `27% 50%`. |
+| `photos` | non | Place d'une photo du texte, ex. `statue-sainte-barbe-biver=encadree` (`bord-droit`, `bord-gauche`, `bande`, `encadree`, `arche`, `large`, et `@50% 30%` pour le cadrage). Sans ce champ, les places alternent seules. |
+| `ouverture` | non | Variante de l'ouverture : `a`, `b` ou `c` selon le format. Sans ce champ, l'outil choisit : deux articles voisins sur la page Blog n'ouvrent jamais de la même façon. |
+| `emprunts` | non | Photo déjà publiée dans un autre article, reprise avec sa description, sa légende et son crédit. Voir l'en-tête de `tools/blog_magazine.py` pour la syntaxe. |
 
 Aucun champ « auteur » : tous les articles sont signés **« L'équipe du Clos des Cyprès »**. N'inventez jamais un nom d'auteur.
 

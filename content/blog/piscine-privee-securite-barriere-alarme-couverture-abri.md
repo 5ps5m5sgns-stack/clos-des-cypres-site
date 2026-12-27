@@ -15,6 +15,8 @@ image_alt: Piscine privée enterrée dans un jardin : bassin bleu bordé de marg
 image_caption: Illustration : une piscine privée dans l'Ain. Ce n'est pas un projet du Clos des Cyprès.
 related: surface-terrain-maison-piscine, haie-arbres-cloture-limite-terrain-distances, taxe-d-amenagement-maison-calcul
 draft: false
+format: comparatif
+emprunts: location-saisonniere-le-dispositif-avant-l-arrivee-du-locataire=surface-terrain-maison-piscine/terrasse-couverte-piscine-bouches-du-rhone, piscine-avant-l-achat-du-terrain-ce-qu-il-faut-ajouter-a-la-liste=surface-terrain-maison-piscine/piscine-vue-aerienne-plage-dallee
 ---
 
 La **sécurité d'une piscine privée** est obligatoire : une piscine enterrée et privative doit être équipée d'**un** dispositif de sécurité contre la noyade, à choisir parmi quatre : une barrière de protection, une alarme, une couverture de sécurité ou un abri (code de la construction et de l'habitation, art. L. 134-10). Sans dispositif, l'amende est de 45 000 €.

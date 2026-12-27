@@ -15,6 +15,7 @@ image_alt: Vue sur un lotissement de maisons aux toits de tuiles rouges, au mili
 image_caption: Illustration : un lotissement à Mions (Rhône). Ce n'est pas le Clos des Cyprès.
 related: guide-acheter-terrain-lotissement-gardanne-biver, reglement-lotissement-cahier-des-charges, frais-de-notaire-terrain-a-batir, financer-achat-terrain-a-batir-pret
 draft: false
+format: dossier
 ---
 
 **Promesse de vente terrain lotissement** : une fois le permis d'aménager délivré, le lotisseur ne peut vous proposer qu'une promesse unilatérale de vente (selon Service-Public), et non un compromis. Elle réserve le lot, peut s'accompagner d'une indemnité d'immobilisation limitée à 5 % du prix et consignée, et laisse dix jours pour se rétracter. L'acte authentique suit chez le notaire, en principe une fois les équipements collectifs achevés. Pour les [huit lots libres de constructeur](/lots) du Clos des Cyprès, à Biver, il se signe à la livraison, prévue en mars 2027.

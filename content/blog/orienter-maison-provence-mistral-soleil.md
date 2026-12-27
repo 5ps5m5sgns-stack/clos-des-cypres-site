@@ -15,6 +15,9 @@ image_alt: Mas de pierre entouré de cyprès et de haies, au milieu d'un champ d
 image_caption: Illustration : un mas provençal entouré de cyprès et de haies. Ce n'est pas le Clos des Cyprès.
 related: re2020-maison-individuelle-ce-qui-change, construire-sur-terrain-en-pente-restanques-provence, terrain-libre-de-constructeur-definition, surface-terrain-maison-piscine
 draft: false
+format: balade
+ouverture: b
+emprunts: comment-se-proteger-du-mistral-sans-se-priver-d-air=frais-de-notaire-terrain-a-batir/mas-cypres-champ-provence
 ---
 
 Pour **orienter sa maison en Provence**, le principe tient en une phrase : ouvrir les pièces de vie au sud ou au sud-est, fermer le nord face au mistral et protéger l'ouest du soleil de fin de journée. Le CAUE des Bouches-du-Rhône, qui conseille les particuliers, en donne les repères. Reste à les adapter à la forme de votre terrain, à son accès et aux règles d'implantation.

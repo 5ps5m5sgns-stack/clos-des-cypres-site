@@ -16,6 +16,7 @@ image_alt: Vue aérienne d'un grand champ labouré en bordure d'un bourg, avec d
 image_caption: Illustration : l'emplacement d'un futur lotissement à Chéméré (Loire-Atlantique), vu du ciel. Ce n'est pas le Clos des Cyprès.
 related: promesse-de-vente-terrain-lotissement, verifier-avant-dacheter-terrain-biver-gardanne, construire-sa-maison-etapes-du-terrain-aux-cles, haie-arbres-cloture-limite-terrain-distances, abri-de-jardin-annexe-declaration-permis-surface, fenetre-limite-propriete-distances-vues-voisin
 draft: false
+format: comparatif
 ---
 
 Le **règlement de lotissement** fixe des règles de construction propres à un lotissement : implantation, hauteur, aspect, clôtures, plantations. Il se distingue du **cahier des charges**, un contrat entre les propriétaires de lots (les colotis), et du **PLUi**, le document d'urbanisme de tout le territoire. Les trois s'additionnent : le règlement devient caduc dix ans après l'autorisation du lotissement si un PLU le couvre, le cahier des charges continue de lier les colotis. Ce guide vaut pour tout lotissement, dont les huit [lots libres de constructeur du Clos des Cyprès](/lots), à Biver. Pour les plantations, les clôtures, les fenêtres et les annexes, voir [haie en limite de propriété](/blog/haie-arbres-cloture-limite-terrain-distances/), [les distances de vue](/blog/fenetre-limite-propriete-distances-vues-voisin/) et [abri de jardin et annexe](/blog/abri-de-jardin-annexe-declaration-permis-surface/).

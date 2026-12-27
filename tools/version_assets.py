@@ -39,6 +39,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 ASSETS = (
     "style.min.css",
     "blog.css",
+    "magazine.css",
     "main.min.js",
     "consent.min.js",
     "animations.min.js",

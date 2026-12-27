@@ -16,6 +16,8 @@ image_alt: Bassin de piscine enterrée à l'eau turquoise, bordé d'une margelle
 image_caption: Illustration : une piscine privée dans l'Ain, en 2018. Ce n'est pas le Clos des Cyprès.
 related: surface-terrain-maison-piscine, piscine-privee-securite-barriere-alarme-couverture-abri, construire-sur-terrain-en-pente-restanques-provence, etude-de-sol-terrain-a-batir
 draft: false
+format: dossier
+emprunts: le-sol-et-la-pente-un-bassin-est-un-ouvrage-lourd=surface-terrain-maison-piscine/bassin-ferraillage-beton-projete-chantier, autorisation-securite-taxes-a-prevoir-des-l-achat=surface-terrain-maison-piscine/piscine-vue-aerienne-plage-dallee
 ---
 
 Un **terrain piscinable** est un terrain sur lequel une piscine pourra être autorisée et construite sans mauvaise surprise. L'expression est commerciale : aucun texte ne la définit, et une annonce qui l'emploie ne garantit rien. Cinq points décident : les règles du PLU, la place disponible, le sol, les risques et l'eau. Pour un projet à Biver, la méthode s'applique aux [huit terrains du Clos des Cyprès](/lots) comme à tout autre [terrain à bâtir à Gardanne](/terrain-a-batir-gardanne).
