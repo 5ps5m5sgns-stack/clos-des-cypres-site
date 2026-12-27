@@ -3,6 +3,7 @@ title: Faire construire à Gardanne : PLUi, démarches et délais
 description: Faire construire à Gardanne : PLUi du Pays d'Aix, risques, permis au service urbanisme, raccordements, taxes. Étapes et délais, du terrain aux clés.
 slug: faire-construire-a-gardanne-plui-demarches-delais
 date: 2026-12-14
+updated: 2026-12-27
 category: construire-en-provence
 tags: faire construire à Gardanne, Gardanne, Biver, PLUi du Pays d'Aix, permis de construire, service urbanisme, raccordements, taxe d'aménagement
 keyword: faire construire à Gardanne
@@ -16,7 +17,8 @@ image_caption: Gardanne vue de la colline des Frères, en avril 2026.
 related: verifier-avant-dacheter-terrain-biver-gardanne, permis-de-construire-maison-individuelle-dossier, construire-sa-maison-etapes-du-terrain-aux-cles, taxe-d-amenagement-maison-calcul
 draft: false
 format: dossier
-emprunts: quel-plan-d-urbanisme-s-applique-a-gardanne=certificat-d-urbanisme-terrain-a-batir/gardanne-vue-mont-venturi-champ, ou-deposer-son-permis-de-construire-a-gardanne=vivre-a-gardanne-et-biver/hotel-de-ville-gardanne
+emprunts: quel-plan-d-urbanisme-s-applique-a-gardanne=certificat-d-urbanisme-terrain-a-batir/gardanne-vue-mont-venturi-champ, ou-deposer-son-permis-de-construire-a-gardanne=vivre-a-gardanne-et-biver/hotel-de-ville-gardanne, quels-risques-verifier-avant-de-faire-construire-a-gardanne=etude-de-sol-terrain-a-batir/terre-rouge-sainte-victoire
+photos: terre-rouge-sainte-victoire=pleine@50% 70%
 ---
 
 Pour **faire construire à Gardanne**, Biver compris, trois interlocuteurs locaux reviennent à chaque étape : le PLUi du Pays d'Aix, qui fixe les règles depuis le 19 décembre 2024, le service urbanisme de la mairie, qui reçoit les demandes, et la Régie des Eaux du Pays d'Aix pour l'eau et l'assainissement. Ce guide suit l'ordre d'un projet, du choix du terrain à la déclaration de fin de travaux. Si vous cherchez encore le terrain, voyez [le terrain à bâtir à Gardanne](/terrain-a-batir-gardanne) du Clos des Cyprès, à Biver.
@@ -84,7 +86,7 @@ Les huit terrains du Clos des Cyprès, de 500 à 1 133 m², sont libres de const
 - [Envoyez-nous un message](/contact)
 :::
 
-## Raccordements : qui contacter à Gardanne ?
+## Raccordement eau, électricité, assainissement : qui contacter à Gardanne ?
 
 - **Eau potable et assainissement collectif** : la Régie des Eaux du Pays d'Aix, sous la responsabilité de la Métropole ([ville de Gardanne](https://www.ville-gardanne.fr/ma-mairie/intercommunalite/regie-des-eaux/)). Si le compteur est posé, il reste à souscrire l'abonnement ; sinon, il faut d'abord demander le branchement.
 - **Électricité** : Enedis, pour le raccordement de la maison.
@@ -118,6 +120,12 @@ Deux mois d'instruction pour une maison individuelle à partir d'un dossier comp
 
 ### Faut-il une étude de sol pour construire à Gardanne ?
 La commune est classée en exposition forte ou moyenne au retrait-gonflement des argiles. Le vendeur d'un terrain constructible y fournit une étude préalable (G1). Pour la maison, le constructeur suit une étude de conception (G2) ou des techniques de construction fixées par arrêté (code de la construction et de l'habitation, art. L. 132-7).
+
+### Biver dépend-il de la mairie de Gardanne pour un permis de construire ?
+Oui. Biver fait partie de la commune de Gardanne : certificat d'urbanisme, déclaration préalable et permis de construire se déposent à la mairie de Gardanne, en ligne ou au bâtiment Saint-Roch.
+
+### Qui contacter pour raccorder une maison à l'eau à Gardanne ?
+La Régie des Eaux du Pays d'Aix, pour l'eau potable et l'assainissement collectif. Si le compteur est posé, il reste à souscrire l'abonnement ; sinon, demandez d'abord le branchement. Pour l'électricité, le raccordement se demande à Enedis.
 :::
 
 :::source Sources

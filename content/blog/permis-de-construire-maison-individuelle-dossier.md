@@ -7,16 +7,18 @@ updated: 2026-12-27
 category: construire-en-provence
 tags: permis de construire, PCMI, dossier de permis, plan de masse, notice descriptive, attestation RE2020, dépôt en mairie
 keyword: dossier de permis de construire
-image: /images-optimized/blog/permis-de-construire-maison-individuelle-dossier/couverture.avif
+image: /images-optimized/blog/permis-de-construire-maison-individuelle-dossier/ouverture-plan-de-maison-permis-de-construire.avif
 image_width: 1600
 image_height: 900
-og_image: /images-optimized/blog/permis-de-construire-maison-individuelle-dossier/partage.jpg
-image_credit: Photo : PC RaB, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0), [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:PC_RaB_panneau.JPG), recadrée
-image_alt: Panneau rectangulaire d'affichage d'un permis de construire, fixé sur une clôture de pré, avec des vaches et un paysage de collines derrière
-image_caption: Illustration : le panneau d'un permis de construire pour une maison individuelle à Réville-aux-Bois (Meuse). Ce n'est pas un projet du Clos des Cyprès.
+og_image: /images-optimized/blog/permis-de-construire-maison-individuelle-dossier/partage-plan-de-maison-permis-de-construire.jpg
+image_credit: Photo : [Open Grid Scheduler / Grid Engine](https://www.flickr.com/photos/opengridscheduler/), [CC0](https://creativecommons.org/publicdomain/zero/1.0/), [Flickr](https://www.flickr.com/photos/opengridscheduler/36863097644/), recadrée
+image_alt: Deux plans d'intérieur imprimés posés l'un sur l'autre : on lit une cuisine, une salle de bains et une table ronde dessinées au trait
+image_caption: Illustration : des plans d'intérieur (document étranger, cotes en pieds). Le dossier de permis de construire d'une maison individuelle demande, lui, un plan de masse, un plan en coupe et les façades.
 related: construire-sa-maison-etapes-du-terrain-aux-cles, certificat-d-urbanisme-terrain-a-batir, re2020-maison-individuelle-ce-qui-change, reglement-lotissement-cahier-des-charges
 draft: false
 format: repertoire
+photos: ruelle-facades-voisines-cabries=pleine@45% 50%
+cadrage: 50% 45%
 ---
 
 Le **dossier de permis de construire d'une maison individuelle** se compose d'un formulaire, le PCMI, et de huit pièces : un plan de situation, un plan de masse, un plan en coupe, une notice, un plan des façades et des toitures, un document d'insertion et deux photographies. Une attestation RE2020 s'y ajoute, et un architecte signe les plans au-delà de 150 m² de surface de plancher. Les huit [terrains libres de constructeur](/lots) du Clos des Cyprès, à Biver (Gardanne), sont proposés par l'aménageur PONTHIEU DH : le plan, la disponibilité et le prix des lots vous sont communiqués lors de notre échange.
@@ -98,7 +100,7 @@ Tableau : Les règles qui suivent l'accord d'un permis de construire
 | Retrait par la mairie | Le maire peut retirer un permis délivré illégalement dans les trois mois de la décision (art. L. 424-5) |
 | Validité | Trois ans à compter de la notification, prolongeable deux fois un an si les règles n'ont pas changé, sur demande déposée au moins deux mois avant l'échéance |
 
-![Grand panneau de chantier blanc fixé devant des pavillons neufs à toits de tuiles rouges, derrière une clôture grillagée](/images-optimized/blog/permis-de-construire-maison-individuelle-dossier/panneau-chantier-pavillons-permis.avif "Illustration : le panneau d'un chantier de douze pavillons à Saint-Jean-sur-Veyle (Ain) : numéro du permis, intervenants, mention « chantier interdit au public ». Ce n'est pas le Clos des Cyprès. § Photo : [Chabe01](https://commons.wikimedia.org/wiki/User:Chabe01), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0), [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Lotissement_12_Pavillons_Locatifs_Route_Bief_-_Saint-Jean-sur-Veyle_%28FR01%29_-_2020-11-18_-_1.jpg), recadrée"){1200x800}
+![Ruelle bordée de façades voisines, une porte bleue, un mur ocre et de la vigne vierge, avec un clocher au fond](/images-optimized/blog/permis-de-construire-maison-individuelle-dossier/ruelle-facades-voisines-cabries.avif "Illustration : façades voisines dans le vieux village de Cabriès (Bouches-du-Rhône). Le panneau de permis informe les voisins, qui disposent d'un délai pour contester. § Photo : [René Hourdry](https://commons.wikimedia.org/wiki/User:Renhour48), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0), [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Cabri%C3%A8s_Un_coin_du_vieux_village.jpg), recadrée"){1600x1067}
 
 **La preuve de l'affichage.** Le délai de recours part du premier jour d'une période continue de deux mois d'affichage : en cas de contestation, vous avez intérêt à pouvoir démontrer la date de pose et la continuité de l'affichage. Prenez des photographies datées dès la pose du panneau, puis régulièrement ; vous pouvez aussi faire constater l'affichage par un commissaire de justice.
 

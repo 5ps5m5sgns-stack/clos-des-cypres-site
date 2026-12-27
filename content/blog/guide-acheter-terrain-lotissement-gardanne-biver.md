@@ -15,6 +15,7 @@ og_image: /images-optimized/blog/guide-acheter-terrain-lotissement-gardanne-bive
 related: viabilisation-terrain-raccordements, frais-de-notaire-terrain-a-batir, construire-sa-maison-etapes-du-terrain-aux-cles, ecoles-gardanne-biver-liste-officielle
 draft: false
 format: dossier
+photos: village-calas-cabries-pays-d-aix=pleine@50% 75%
 ---
 
 Pour **acheter un terrain en lotissement**, on visite le lot, on lit les documents du lotissement, on signe une promesse de vente (dix jours pour se rétracter), puis l'acte chez le notaire, et l'on dépose le permis de construire. Ces étapes valent à Gardanne comme ailleurs, et pour les [huit lots libres de constructeur du Clos des Cyprès](/lots), à Biver, vendus par l'aménageur.
@@ -53,7 +54,7 @@ Trois sujets ont leur propre guide ; voici l'essentiel de chacun.
 
 Vous prévoyez une piscine ? Contrôlez aussi, avant de signer, [si le terrain est piscinable](/blog/terrain-piscinable-verifier-avant-achat/) : règles, sol, pente et zones à risques.
 
-![Rue d'un lotissement récent dans le Gard : maisons aux toits de tuiles, trottoirs neufs et jeunes arbres plantés](/images-optimized/blog/guide-acheter-terrain-lotissement-gardanne-biver/rue-lotissement-maisons-neuves-gard.avif "Illustration : une rue de lotissement récent près de Rochefort-du-Gard (Gard), avec voirie et trottoirs posés. § Photo : Vi..Cult..., [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/), [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Lotissement_pr%C3%A8s_de_Rochefort-du-Gard_%28voir_panneau_d%27information%29.JPG), recadrée"){1200x800}
+![Village de Calas aux toits de tuiles, au milieu des pins, avec une chapelle claire sur la colline au premier plan](/images-optimized/blog/guide-acheter-terrain-lotissement-gardanne-biver/village-calas-cabries-pays-d-aix.avif "Illustration : Calas, village de la commune de Cabriès (Bouches-du-Rhône), entre Aix-en-Provence et Marseille. Ce n'est pas le Clos des Cyprès. § Photo : Mathieu BROSSAIS, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0), [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Calas_et_Notre-Dame-de-la-Salette.jpg), recadrée"){1600x1067}
 
 ## Quels documents vous remet le lotisseur avant la signature ?
 
@@ -103,7 +104,7 @@ En principe, oui. Selon Service-Public, le vendeur d'un terrain en lotissement d
 
 « Viabilisé » veut dire que les réseaux arrivent en limite du lot. Le branchement de la maison est en général à la charge de l'acquéreur : le détail, réseau par réseau, est dans [la viabilisation d'un terrain : eau, électricité, assainissement](/blog/viabilisation-terrain-raccordements/).
 
-![Terrain en lotissement en cours d'aménagement : sol nu, voirie en chantier et premières maisons devant une colline boisée](/images-optimized/blog/guide-acheter-terrain-lotissement-gardanne-biver/lotissement-terrains-en-amenagement-gard.avif "Illustration : un lotissement en cours d'aménagement à Saze (Gard), en avril 2008, avant la construction des maisons. § Photo : Vi..Cult..., [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/), [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Construction_d%27un_lotissement_%C3%A0_Saze_en_avil_2008.JPG), recadrée"){1200x800}
+![Rue d'un lotissement récent dans le Gard : maisons aux toits de tuiles, trottoirs neufs et jeunes arbres plantés](/images-optimized/blog/guide-acheter-terrain-lotissement-gardanne-biver/rue-lotissement-maisons-neuves-gard.avif "Illustration : une rue de lotissement récent près de Rochefort-du-Gard (Gard), avec voirie et trottoirs posés. § Photo : Vi..Cult..., [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/), [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Lotissement_pr%C3%A8s_de_Rochefort-du-Gard_%28voir_panneau_d%27information%29.JPG), recadrée"){1200x800}
 
 ## Combien de temps pour construire après l'achat d'un terrain en lotissement ?
 

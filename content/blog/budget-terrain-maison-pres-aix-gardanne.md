@@ -15,6 +15,7 @@ og_image: /images-optimized/blog/budget-terrain-maison-pres-aix-gardanne/partage
 related: construire-sa-maison-etapes-du-terrain-aux-cles, frais-de-notaire-terrain-a-batir, guide-acheter-terrain-lotissement-gardanne-biver, taxe-fonciere-maison-neuve-exoneration-declaration-90-jours
 draft: false
 format: chiffres
+photos: maison-neuve-mur-pierre-acces=pleine
 ---
 
 Le **budget pour construire une maison près d'Aix-en-Provence** ne se limite pas au terrain et à la maison : frais d'acquisition, étude de sol, taxes, assurances, extérieurs et financement s'y ajoutent. Voici qui paie chaque poste et quand, avec des repères officiels datés et aucun prix de terrain. Pour un [terrain à bâtir à Gardanne](/terrain-a-batir-gardanne), le prix est communiqué lors de notre échange.
@@ -51,7 +52,7 @@ Tableau : Postes de dépenses, qui paie et quand
 
 La source officielle la plus récente que nous ayons trouvée est l'enquête de la DREAL PACA (publiée le 08/01/2026), sur les permis délivrés en 2024 à des particuliers pour une maison individuelle en secteur diffus. Construire une maison hors terrain y coûte en moyenne **270 840 € pour 126 m²** (+ 5,9 % sur un an), soit 2 150 €/m², le niveau le plus élevé des régions de France métropolitaine ; dans les Bouches-du-Rhône, 253 433 € pour 125 m². Le terrain pèse en moyenne 44 % du coût total du projet.
 
-![Maison individuelle à étage en construction : murs en blocs gris, toiture sombre à fenêtres de toit et menuiseries en bois, au bord d'une rue de village](/images-optimized/blog/budget-terrain-maison-pres-aix-gardanne/maison-en-construction-murs-toiture.avif "Illustration : une maison individuelle dont les murs et la toiture sont posés (Bielsko-Biała, Pologne). Ce n'est pas le Clos des Cyprès. § Photo : [Kamil Czaiński](https://commons.wikimedia.org/wiki/User:Gaj777), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0), [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Bielsko-Bia%C5%82a,_ulica_Jesienna_19_-_Mak%C3%B3w_20,_budowa_domu.jpg), recadrée"){1200x800}
+![Maison à étage en construction, murs en brique rouge et charpente de bois, avec un échafaudage bas et un bidon bleu](/images-optimized/blog/budget-terrain-maison-pres-aix-gardanne/maison-individuelle-brique-en-construction.avif "Illustration : une maison individuelle au stade du gros œuvre, à Ablis (Yvelines), en 2012. Ce n'est pas le Clos des Cyprès. § Photo : [Lionel Allorge](https://commons.wikimedia.org/wiki/User:Lionel_Allorge), [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0), [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Chantiers_de_pavillons_individuels_%C3%A0_Ablis_en_2012_19.jpg), recadrée"){1200x800}
 
 **Pour 100 m² ou 120 m² ?** Aucune source officielle lue ne publie un prix pour ces surfaces en 2026, et multiplier 2 150 €/m² par une surface donnerait un chiffre trompeur : la moyenne porte sur des maisons de 126 m², et la publication ne précise pas ce que recouvre le coût de construction. La surface fait en revanche varier un poste qui se calcule, la taxe d'aménagement.
 
@@ -102,7 +103,7 @@ Pour les réseaux, la page [les huit lots](/lots) indique des lots livrés viabi
 
 Clôtures, accès, terrassements, plantations, piscine : vérifiez ce que le contrat inclut. La notice descriptive d'un CCMI distingue les éléments compris ou non dans le prix et indique le coût des travaux à la charge du maître d'ouvrage (Service-Public).
 
-![Allée en pavés de granit en cours de pose entre un trottoir et un chantier, avec une brouette verte au fond](/images-optimized/blog/budget-terrain-maison-pres-aix-gardanne/acces-pave-maison-en-chantier.avif "Illustration : l'accès d'une maison en chantier, pavé en cours de pose (Beynost, Ain). Ce n'est pas le Clos des Cyprès. § Photo : [Benoît Prieur](https://www.wikidata.org/wiki/Q42790984), [CC0](https://creativecommons.org/publicdomain/zero/1.0/deed.en), [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Un_chantier_ext%C3%A9rieur_d%27une_maison_de_la_rue_des_Pommi%C3%A8res_%C3%A0_Beynost_en_f%C3%A9vrier_2021.jpg), recadrée"){1200x800}
+![Maison neuve de plain-pied à l'enduit clair et aux volets de bois, au-dessus d'un mur en pierre, avec sa rampe d'accès](/images-optimized/blog/budget-terrain-maison-pres-aix-gardanne/maison-neuve-mur-pierre-acces.avif "Illustration : une maison neuve à Calvisson (Gard), avec son mur en pierre et son accès, en avril 2016. Ce n'est pas le Clos des Cyprès. § Photo : [Daniel VILLAFRUELA](https://commons.wikimedia.org/wiki/User:Daniel_VILLAFRUELA), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0), [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Calvisson-Chemin_de_Guillaume_de_Nogaret_%28Chemin_du_Roc%29-20160417.jpg), recadrée"){1600x1067}
 
 Là où il s'applique (terrain à moins de 200 mètres d'un massif forestier exposé aux incendies), le propriétaire est responsable du débroussaillement autour de sa construction, sur 50 mètres au minimum (Service-Public, vérifié le 07/01/2025) : renseignez-vous en mairie.
 
@@ -110,7 +111,7 @@ Là où il s'applique (terrain à moins de 200 mètres d'un massif forestier exp
 
 Nous ne donnons aucun prix de terrain ni de lot. Près d'Aix-en-Provence, le prix d'un terrain constructible dépend de la situation et de la surface, de ce qu'on peut y bâtir (zone et règlement du plan local d'urbanisme), de son état (nu, à viabiliser ou viabilisé), de la pente, du sol, des risques et servitudes, et du vendeur (son régime de TVA change les frais).
 
-![Mas de pierre entouré de pins et de vignes sous un ciel bleu](/images-optimized/blog/budget-terrain-maison-pres-aix-gardanne/mas-provencal-vigne-pins.avif "Illustration : un mas provençal au milieu des vignes. Ce n'est pas le Clos des Cyprès. § Photo : [Arnaud 25](https://commons.wikimedia.org/wiki/User:Arnaud_25), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0), [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Mas_02.jpg), recadrée"){1200x800}
+![Rangs de vigne verts sur une terre ocre, bordés de pins, au pied de la crête calcaire de la Sainte-Victoire](/images-optimized/blog/budget-terrain-maison-pres-aix-gardanne/vignes-sainte-victoire-pays-d-aix.avif "Illustration : des vignes près de la Sainte-Victoire (Bouches-du-Rhône). Le prix d'un terrain dépend, entre autres, de ce que le plan local d'urbanisme permet d'y bâtir. § Photo : [Georges Seguin (Okki)](https://commons.wikimedia.org/wiki/User:Okki), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0), [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Chateau_Maupague_20180616_09.jpg), recadrée"){1200x800}
 
 Trois références officielles pour situer un prix :
 

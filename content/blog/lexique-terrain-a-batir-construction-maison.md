@@ -17,6 +17,7 @@ related: terrain-a-batir-constructible-viabilise-differences, terrain-libre-de-c
 draft: false
 format: repertoire
 ouverture: a
+photos: toits-de-tuiles-aix-en-provence=pleine@50% 60%
 ---
 
 Ce **lexique du terrain à bâtir** réunit 37 définitions des mots que l'on rencontre en achetant un lot en lotissement et en construisant sa maison : « constructible », « viabilisé », « libre de constructeur », CUa, CCMI, DAACT, décennale, taxe d'aménagement. Chaque définition tient en quelques lignes et renvoie vers l'article qui détaille la règle et cite ses sources officielles.
@@ -154,6 +155,8 @@ Détail : [débroussaillement obligatoire : terrain à bâtir en Provence](/blog
 Un mur de pierres sèches fait pour retenir de la terre cultivée, pas pour porter une maison : faites-le expertiser avant de construire sur un terrain en pente. Le mur appartient en principe à celui dont il soutient les terres, sauf titre contraire.
 
 Détail : [construire sur un terrain en pente en Provence : restanques](/blog/construire-sur-terrain-en-pente-restanques-provence/).
+
+![Toits de tuiles et façades ocre du centre d'Aix-en-Provence vus du ciel, avec une église jaune et une rue étroite](/images-optimized/blog/lexique-terrain-a-batir-construction-maison/toits-de-tuiles-aix-en-provence.avif "Illustration : les toits d'Aix-en-Provence. Plus les maisons sont proches, plus les règles de vue et de distance comptent. § Photo : FrogsLegs71, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0), [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:The_busy_streets_of_Aix_en_Provence_from_the_air.jpg), recadrée"){1600x1067}
 
 ## Construire : contrats, garanties, réception
 

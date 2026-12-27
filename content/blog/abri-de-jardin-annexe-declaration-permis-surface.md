@@ -3,20 +3,23 @@ title: Abri de jardin et annexe : déclaration ou permis ?
 description: Abri de jardin, annexe, carport : aucune formalité jusqu'à 5 m², déclaration préalable jusqu'à 20 m², permis au-delà. Seuils, calcul et PLUi.
 slug: abri-de-jardin-annexe-declaration-permis-surface
 date: 2026-11-11
+updated: 2026-12-27
 category: construire-en-provence
 tags: abri de jardin, annexe, carport, déclaration préalable, permis de construire, emprise au sol, surface de plancher, lotissement
 keyword: abri de jardin
-image: /images-optimized/blog/abri-de-jardin-annexe-declaration-permis-surface/couverture.avif
+image: /images-optimized/blog/abri-de-jardin-annexe-declaration-permis-surface/ouverture-cabanon-pierre-provence.avif
 image_width: 1600
 image_height: 900
-og_image: /images-optimized/blog/abri-de-jardin-annexe-declaration-permis-surface/partage.jpg
-image_credit: Photo : [Marianne Casamance](https://commons.wikimedia.org/wiki/User:Marianne_Casamance), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0), [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Abri_de_jardin.JPG), recadrée
-image_alt: Abri de jardin en bois à double porte vitrée et toit à deux pans, posé sur une dalle dans un jardin du Vaucluse
-image_caption: Illustration : un abri de jardin en bois dans le Vaucluse. Ce n'est pas un projet du Clos des Cyprès.
+og_image: /images-optimized/blog/abri-de-jardin-annexe-declaration-permis-surface/partage-cabanon-pierre-provence.jpg
+image_credit: Photo : [Ballista](https://en.wikipedia.org/wiki/User:Ballista), [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/), [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:C%C3%A9zanne%27s_cottage_at_Bib%C3%A9mus.JPG), recadrée
+image_alt: Cabanon de pierre au toit de tuiles, à côté d'un cyprès élancé, au milieu des pins et au-dessus d'un mur en pierre sèche
+image_caption: Illustration : le cabanon de Cézanne aux carrières de Bibémus, à Aix-en-Provence. Un abri de jardin se déclare selon sa surface. Ce n'est pas un projet du Clos des Cyprès.
 related: surface-terrain-maison-piscine, taxe-d-amenagement-maison-calcul, reglement-lotissement-cahier-des-charges, fenetre-limite-propriete-distances-vues-voisin, piscine-privee-securite-barriere-alarme-couverture-abri
 draft: false
 format: comparatif
-emprunts: piscine-terrasse-serre-mur-les-autres-amenagements-du-jardin=surface-terrain-maison-piscine/terrasse-couverte-piscine-bouches-du-rhone, lotissement-le-reglement-peut-etre-plus-strict=reglement-lotissement-cahier-des-charges/plaques-lotissement-haie-grillage
+emprunts: piscine-terrasse-serre-mur-les-autres-amenagements-du-jardin=surface-terrain-maison-piscine/piscine-jardin-pinede-provence, abri-de-jardin-en-lotissement-un-reglement-parfois-plus-strict=reglement-lotissement-cahier-des-charges/ouverture-facades-volets-ventabren
+photos: ouverture-facades-volets-ventabren=pleine@45% 70%
+cadrage: 52% 50%
 ---
 
 Un abri de jardin ou une annexe dont l'**emprise au sol** et la **surface de plancher** ne dépassent pas 5 m² n'exige aucune formalité d'urbanisme. Entre 5 m² et 20 m², il faut une **déclaration préalable**. Au-delà de 20 m², c'est un **permis de construire** (code de l'urbanisme, art. R. 421-1, R. 421-2 et R. 421-9). Dans tous les cas, le PLUi et le règlement du lotissement restent applicables.
@@ -87,11 +90,11 @@ Les huit terrains du Clos des Cyprès sont libres de constructeur. Le plan, la d
 - [Nous contacter](/contact)
 :::
 
-## Lotissement : le règlement peut être plus strict
+## Abri de jardin en lotissement : un règlement parfois plus strict
 
 Dans un lotissement, le règlement peut encadrer l'implantation, la hauteur et l'aspect des annexes, ou limiter leur nombre. Il s'ajoute au PLUi et peut être plus sévère, jamais plus souple. Demandez-le avant de commander un abri : [règlement de lotissement et cahier des charges, ce qu'ils imposent](/blog/reglement-lotissement-cahier-des-charges/).
 
-## Une annexe, la taxe d'aménagement et l'abattement
+## Abri de jardin et taxe d'aménagement : que faut-il prévoir ?
 
 Une construction qui exige une déclaration préalable ou un permis peut entrer dans l'assiette de la taxe d'aménagement. Les règles de calcul, les abattements et les annexes comme le garage ou l'abri de jardin sont détaillés dans [la taxe d'aménagement d'une maison : calcul](/blog/taxe-d-amenagement-maison-calcul/).
 
@@ -124,6 +127,12 @@ Oui, mais il se mesure surtout par son emprise au sol : étant ouvert, il n'a pa
 
 ### Un abri de jardin peut-il être refusé alors qu'il est dispensé de formalité ?
 Il doit respecter les règles d'urbanisme (art. L. 421-8) : emprise maximale, reculs, hauteur, aspect. Un abri dispensé de formalité peut donc être contesté s'il ne les respecte pas.
+
+### Quelle autorisation pour un abri de jardin de 20 m² ?
+Une déclaration préalable, hors secteurs protégés, si l'emprise au sol et la surface de plancher ne dépassent pas 20 m² chacune et la hauteur 12 m (code de l'urbanisme, art. R. 421-9). Au-delà de 20 m², il faut un permis de construire.
+
+### Quels documents fournir pour déclarer un abri de jardin ?
+Le formulaire de déclaration préalable, un plan de situation, un plan de masse et une description de l'abri, avec ses dimensions et ses matériaux. Le dossier se dépose à la mairie de la commune.
 :::
 
 :::source Sources

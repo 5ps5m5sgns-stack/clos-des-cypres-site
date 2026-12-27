@@ -16,6 +16,7 @@ image_caption: Illustration : argile craquelée par la sécheresse (Venezuela). 
 related: verifier-avant-dacheter-terrain-biver-gardanne, construire-sur-terrain-en-pente-restanques-provence, construire-sa-maison-etapes-du-terrain-aux-cles
 draft: false
 format: dossier
+photos: terre-rouge-sainte-victoire=pleine@50% 70%
 ---
 
 L'**étude de sol d'un terrain à bâtir** n'est obligatoire que dans les zones d'exposition moyenne ou forte au retrait-gonflement des argiles. Le vendeur fournit alors une étude préalable (G1) ; le maître d'ouvrage fait ensuite adapter la maison au sol, par une étude de conception (G2) ou par des règles par défaut. À Gardanne, vérifiez l'exposition de chaque terrain, y compris des huit [terrains libres de constructeur](/lots) de Biver.
@@ -51,7 +52,7 @@ Tableau : Les quatre moments où l'étude de sol s'impose en zone argileuse
 
 Un sol argileux se rétracte quand il sèche et gonfle quand il s'humidifie. Sous une maison, ces mouvements sont inégaux : ce sont des mouvements de terrain différentiels, qui sollicitent les fondations et fissurent les murs, jusqu'à rendre la maison inhabitable dans les cas les plus graves. Les arbres proches et les eaux de pluie ou d'assainissement mal captées aggravent le phénomène (ministère de la Transition écologique).
 
-![Mur de maison enduit de crépi beige, traversé par une longue fissure verticale, avec une fenêtre grillagée à gauche](/images-optimized/blog/etude-de-sol-terrain-a-batir/fissure-verticale-facade-enduit.avif "Illustration : fissure verticale dans l'enduit d'une façade (Gaborone, Botswana). La cause de cette fissure n'est pas précisée. § Photo : [Chandapiwa Malema](https://commons.wikimedia.org/wiki/User:Chandapiwa_Malema), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0), [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:A_cracked_house_in_Gaborone.jpg), recadrée"){1200x900}
+![Souche d'arbre mort aux branches dressées sur une terre rouge et caillouteuse, sous un ciel d'orage](/images-optimized/blog/etude-de-sol-terrain-a-batir/terre-rouge-sainte-victoire.avif "Illustration : terre rouge au pied de la Sainte-Victoire (Bouches-du-Rhône). La couleur d'un sol ne dit pas s'il est argileux : seule l'étude de sol le précise. § Photo : Matthieu Toc, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0), [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Arbre_mort_dans_l%27ocre.jpg), recadrée"){1600x1067}
 
 Ces désordres s'évitent par la conception : c'est l'objet de la loi ELAN. La carte de Géorisques classe les sols en exposition faible, moyenne ou forte d'après des critères physiques (composition, minéraux de l'argile, comportement géotechnique) ; elle ne dit rien de précis sur votre parcelle. L'étude préalable comprend, elle, une enquête documentaire, une visite du site et, en cas d'incertitude, des sondages. Elle peut conclure à l'absence de risque : le constructeur n'est alors plus tenu par l'obligation (art. L. 132-7).
 

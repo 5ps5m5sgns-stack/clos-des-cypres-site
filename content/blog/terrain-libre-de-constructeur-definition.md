@@ -15,6 +15,7 @@ og_image: /images-optimized/blog/terrain-libre-de-constructeur-definition/partag
 related: construire-sa-maison-etapes-du-terrain-aux-cles, guide-acheter-terrain-lotissement-gardanne-biver, budget-terrain-maison-pres-aix-gardanne, ccmi-contrat-construction-maison-individuelle-paiements-garanties
 draft: false
 format: comparatif
+photos: facade-ocre-jaune-rosiers-manosque=pleine@50% 55%
 ---
 
 Un **terrain libre de constructeur** est un terrain à bâtir que vous achetez sans devoir confier la construction à une entreprise désignée par le vendeur : vous choisissez votre architecte ou votre constructeur. L'expression est commerciale, pas juridique, et ne dit rien des règles à respecter. Au Clos des Cyprès, à Biver, [les huit terrains](/lots) sont libres de constructeur. Les mots techniques sont définis dans le [lexique du terrain à bâtir et de la construction](/blog/lexique-terrain-a-batir-construction-maison/).
@@ -73,7 +74,7 @@ Choisir son constructeur ne dispense pas de respecter des règles. Trois niveaux
 
 Le permis d'aménager et, s'il y a lieu, le cahier des charges doivent vous être communiqués avant la signature (Code de l'urbanisme, art. L. 442-7). Lisez-les avant de choisir votre constructeur : une clause sur l'aspect des façades ou sur un délai pour construire peut changer le projet.
 
-![Un mas de pierre entouré de cyprès et de haies, au milieu d'un champ de lavande, sous un ciel rosé de fin de journée](/images-optimized/blog/terrain-libre-de-constructeur-definition/mas-provencal-cypres-lavande.avif "Illustration : un mas provençal et ses cyprès. Le règlement d'un lotissement peut encadrer l'aspect des maisons. § Photo : [Arnaud 25](https://commons.wikimedia.org/wiki/User:Arnaud_25), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0), [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Mas_07.jpg), recadrée"){1200x800}
+![Longue façade jaune ocre à volets de bois, avec un massif de roses rouges au premier plan et un ciel bleu](/images-optimized/blog/terrain-libre-de-constructeur-definition/facade-ocre-jaune-rosiers-manosque.avif "Illustration : la façade d'un mas devenu hôtel, à Manosque (Alpes-de-Haute-Provence). Le règlement d'un lotissement peut encadrer l'aspect des maisons. § Photo : [Alpes de Haute Provence](https://www.flickr.com/photos/alpesdehauteprovence-tourisme/), [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/), [Flickr](https://www.flickr.com/photos/alpesdehauteprovence-tourisme/30127839585/), recadrée"){1600x1067}
 
 « Libre de constructeur » ne veut pas dire non plus « constructible » ni « viabilisé » : ce sont d'autres notions, expliquées dans [terrain à bâtir, constructible, viabilisé : les différences](/blog/terrain-a-batir-constructible-viabilise-differences/). Un terrain libre ne dit rien du sol ni des risques : voyez [ce qu'il faut vérifier avant d'acheter à Biver](/blog/verifier-avant-dacheter-terrain-biver-gardanne/).
 
@@ -100,7 +101,7 @@ Tableau : Quatre façons de construire sur un terrain libre
 
 **Dans tous les cas**, vous souscrivez l'assurance dommages-ouvrage avant l'ouverture du chantier (Code des assurances, art. L. 242-1). Après la réception : un an de garantie de parfait achèvement, deux ans de bon fonctionnement des équipements, dix ans de responsabilité décennale (Code civil, art. 1792 et suivants). Les honoraires d'un architecte dépendent de la mission (conception, permis, suivi de chantier) : demandez-les par écrit, mission par mission.
 
-![Maison individuelle en cours de construction : murs en briques rouges, toit en ardoise, fenêtres posées, tas de gravier et de sable devant](/images-optimized/blog/terrain-libre-de-constructeur-definition/maison-individuelle-gros-oeuvre-brique.avif "Illustration : une maison individuelle au stade du gros œuvre, en France. Selon le mode choisi, c'est le constructeur, l'entrepreneur ou vous qui coordonnez le chantier. § Photo : [Lionel Allorge](https://commons.wikimedia.org/wiki/User:Lionel_Allorge), [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0), [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Maison_en_construction_%C3%A0_Guignecourt_le_11_juillet_2015.jpg), recadrée"){1200x800}
+![Pavillon à étage en brique rouge au stade du gros œuvre, charpente posée et murs non enduits, sous un ciel nuageux](/images-optimized/blog/terrain-libre-de-constructeur-definition/pavillon-brique-gros-oeuvre.avif "Illustration : une maison individuelle au stade du gros œuvre, à Ablis (Yvelines), en 2012. Selon le mode choisi, c'est le constructeur, l'entreprise ou vous qui coordonnez les corps de métier. § Photo : [Lionel Allorge](https://commons.wikimedia.org/wiki/User:Lionel_Allorge), [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0), [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Chantiers_de_pavillons_individuels_%C3%A0_Ablis_en_2012_25.jpg), recadrée"){1600x1067}
 
 Pour la suite du projet (permis de construire, chantier, réception), voyez [construire sa maison : les étapes, du terrain aux clés](/blog/construire-sa-maison-etapes-du-terrain-aux-cles/).
 

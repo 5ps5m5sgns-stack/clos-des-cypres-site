@@ -3,6 +3,7 @@ title: Haie en limite de propriété : distances, clôture et mur
 description: Haie en limite de propriété : 2 m de la limite au-delà de 2 m de haut, 0,50 m sinon (code civil, art. 671). Clôture, mur, déclaration préalable, PLUi.
 slug: haie-arbres-cloture-limite-terrain-distances
 date: 2026-11-11
+updated: 2026-12-27
 category: construire-en-provence
 tags: haie, plantations, distance limite de propriété, clôture, mur de clôture, déclaration préalable, lotissement, Gardanne
 keyword: haie en limite de propriété
@@ -17,7 +18,8 @@ related: reglement-lotissement-cahier-des-charges, bornage-terrain-geometre, deb
 draft: false
 format: dossier
 cadrage: 24% 50%
-emprunts: un-mur-de-cloture-la-limite-de-2-metres=cloture-gardanne-regles-plui-declaration-prealable/portail-plein-piliers-mur-cloture, haies-et-debroussaillement-en-provence=debroussaillement-obligatoire-terrain-provence/sous-bois-dense-pins-chenes-verts
+emprunts: mur-de-cloture-de-2-metres-quelle-autorisation=cloture-gardanne-regles-plui-declaration-prealable/mur-de-cloture-pierre-beaurecueil, haies-et-debroussaillement-en-provence=debroussaillement-obligatoire-terrain-provence/sous-bois-pins-alep-bois-mort
+photos: sous-bois-pins-alep-bois-mort=pleine
 ---
 
 Pour une **haie en limite de propriété**, à défaut de règle locale, une plantation de plus de 2 mètres de haut se place à **2 mètres au moins** de la limite du voisin, et une plantation plus basse à **0,50 mètre au moins** (article 671 du code civil). Pour une clôture, la déclaration préalable n'est exigée que dans certains cas, mais un mur de 2 mètres de haut ou plus y est soumis.
@@ -70,13 +72,13 @@ Tableau : Cas où une clôture exige une déclaration préalable (art. R. 421-12
 
 Hors de ces cas, ces articles n'exigent pas de déclaration pour une clôture. Les règles du PLUi (hauteur, aspect, matériaux) et celles du règlement de lotissement s'appliquent quand même. La demande se dépose à la mairie.
 
-## Un mur de clôture : la limite de 2 mètres
+## Mur de clôture de 2 mètres : quelle autorisation ?
 
 Un mur n'est pas traité comme une simple clôture. Selon l'article R. 421-9 du code de l'urbanisme (en vigueur depuis le 16/11/2024), les murs dont la hauteur au-dessus du sol atteint **2 mètres ou plus** sont soumis à déclaration préalable. Cette règle vaut hors des secteurs protégés (sites patrimoniaux remarquables, abords de monuments historiques, sites classés), où les formalités sont plus strictes.
 
 Un mur de soutènement sur un terrain en pente est un cas à part : voir [construire sur un terrain en pente](/blog/construire-sur-terrain-en-pente-restanques-provence/).
 
-## Dans un lotissement : lire le règlement avant de choisir sa clôture
+## Clôture et haie en lotissement : lire le règlement avant de choisir
 
 Dans un lotissement, le règlement fixe souvent des règles propres : hauteur et type de clôture, plantations, aspect. Il s'ajoute au PLUi et peut être plus strict, jamais plus souple. Avant de commander une clôture ou une haie, demandez le règlement et le cahier des charges : [règlement de lotissement et cahier des charges, ce qu'ils imposent](/blog/reglement-lotissement-cahier-des-charges/). Hauteur, mur bahut et portail à Gardanne : voir [clôture à Gardanne : hauteur, PLUi et déclaration préalable](/blog/cloture-gardanne-regles-plui-declaration-prealable/).
 
@@ -118,6 +120,12 @@ Dans quatre cas : site patrimonial remarquable ou abords de monuments historique
 
 ### Un mur de clôture de 2 mètres demande-t-il une autorisation ?
 Un mur dont la hauteur atteint 2 mètres ou plus est soumis à déclaration préalable (code de l'urbanisme, art. R. 421-9), hors secteurs protégés où les formalités sont plus strictes.
+
+### À quelle distance planter un arbre de la limite du voisin ?
+À défaut de règle locale, à 2 mètres au moins s'il dépasse 2 mètres de haut, à 0,50 mètre s'il reste plus bas (code civil, art. 671). Regardez d'abord le règlement du lotissement et le PLUi, qui peuvent fixer autre chose.
+
+### Une haie plantée depuis plus de trente ans doit-elle être coupée ?
+Le propriétaire peut s'opposer à la demande du voisin en invoquant la prescription de trente ans, un titre ou la destination du père de famille (Conseil constitutionnel, décision n° 2014-394 QPC du 7 mai 2014). Un notaire peut vous dire si votre haie est dans ce cas.
 :::
 
 :::source Sources

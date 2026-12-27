@@ -6,16 +6,18 @@ date: 2026-10-14
 category: acheter-un-terrain
 tags: promesse de vente, compromis de vente, indemnité d'immobilisation, délai de rétractation, conditions suspensives, lotissement
 keyword: promesse de vente terrain lotissement
-image: /images-optimized/blog/promesse-de-vente-terrain-lotissement/couverture.avif
+image: /images-optimized/blog/promesse-de-vente-terrain-lotissement/ouverture-route-sainte-victoire-pays-d-aix.avif
 image_width: 1600
 image_height: 900
-og_image: /images-optimized/blog/promesse-de-vente-terrain-lotissement/partage.jpg
-image_credit: Photo : [CHABERT Louis](https://commons.wikimedia.org/wiki/User:CHABERT_Louis), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0), [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Lotissement_%C3%A0_Mions_%2869%29.jpg), recadrée
-image_alt: Vue sur un lotissement de maisons aux toits de tuiles rouges, au milieu de prairies et de collines, à travers les branches d'un arbre
-image_caption: Illustration : un lotissement à Mions (Rhône). Ce n'est pas le Clos des Cyprès.
+og_image: /images-optimized/blog/promesse-de-vente-terrain-lotissement/partage-route-sainte-victoire-pays-d-aix.jpg
+image_credit: Photo : [Spielvogel](https://commons.wikimedia.org/wiki/User:Spielvogel), [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0), [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:All%C3%A9e_in_Provence,_Southern_France.jpg), recadrée
+image_alt: Route droite bordée d'arbres verts, qui mène vers la paroi grise de la montagne Sainte-Victoire
+image_caption: Illustration : une allée du pays d'Aix, face à la Sainte-Victoire (Bouches-du-Rhône). Ce n'est pas le Clos des Cyprès.
 related: guide-acheter-terrain-lotissement-gardanne-biver, reglement-lotissement-cahier-des-charges, frais-de-notaire-terrain-a-batir, financer-achat-terrain-a-batir-pret
 draft: false
 format: dossier
+photos: maisons-cabries-panorama-pays-d-aix=pleine@50% 70%
+cadrage: 50% 42%
 ---
 
 **Promesse de vente terrain lotissement** : une fois le permis d'aménager délivré, le lotisseur ne peut vous proposer qu'une promesse unilatérale de vente (selon Service-Public), et non un compromis. Elle réserve le lot, peut s'accompagner d'une indemnité d'immobilisation limitée à 5 % du prix et consignée, et laisse dix jours pour se rétracter. L'acte authentique suit chez le notaire, en principe une fois les équipements collectifs achevés. Pour les [huit lots libres de constructeur](/lots) du Clos des Cyprès, à Biver, il se signe à la livraison, prévue en mars 2027.
@@ -113,7 +115,7 @@ Le permis d'aménager et, s'il existe, le cahier des charges vous sont remis à 
 
 La promesse décrit aussi le lot, son [bornage](/blog/bornage-terrain-geometre/), les servitudes, le prix, le financement, les conditions suspensives et le délai de livraison. L'acte y ajoute le certificat de surface de plancher constructible (art. R. 442-11), le certificat d'urbanisme et la preuve que le droit de préemption urbain est purgé.
 
-![Voie en impasse d'un lotissement, bordée de haies, avec un panneau de voie privée et le panneau « Lotissement Les Pommières »](/images-optimized/blog/promesse-de-vente-terrain-lotissement/voie-privee-lotissement-impasse.avif "Illustration : une voie de lotissement à Beynost (Ain). § Photo : [Benoît Prieur](https://www.wikidata.org/wiki/Q42790984), [CC0](https://creativecommons.org/publicdomain/zero/1.0/deed.en), [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Lotissement_Les_Pommi%C3%A8res_%28Beynost%29.jpg), recadrée"){1200x900}
+![Maisons aux toits de tuiles entourées de jardins et de cyprès, devant une plaine boisée du pays d'Aix](/images-optimized/blog/promesse-de-vente-terrain-lotissement/maisons-cabries-panorama-pays-d-aix.avif "Illustration : le quartier récent de Cabriès (Bouches-du-Rhône), vu des remparts. Ce n'est pas le Clos des Cyprès. § Photo : [René Hourdry](https://commons.wikimedia.org/wiki/User:Renhour48), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0), [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Cabri%C3%A8s_Panorama_1.jpg), recadrée"){1600x1067}
 
 Lisez ces pièces avant de signer : le [règlement et le cahier des charges](/blog/reglement-lotissement-cahier-des-charges/) fixent ce que vous pourrez construire. L'annonce du terrain doit aussi signaler une obligation éventuelle de [débroussaillement](/blog/debroussaillement-obligatoire-terrain-provence/).
 
@@ -132,7 +134,7 @@ Tableau : De la promesse à l'acte authentique d'un lot, étape par étape
 | Levée d'option | Vous | Libre ; en pratique deux à trois mois |
 | Acte authentique, prix et frais | Le notaire, les deux parties | En principe après l'achèvement des équipements collectifs |
 
-![Enseigne lumineuse carrée « Notaire » fixée en drapeau sur une façade crépie](/images-optimized/blog/promesse-de-vente-terrain-lotissement/enseigne-notaire-facade.avif "Illustration : enseigne d'une étude de notaire (Soyaux, Charente). § Photo : [JLPC](https://commons.wikimedia.org/wiki/User:JLPC), [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0), [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Soyaux_16_Enseigne_notaire_2013.jpg), recadrée"){1200x900}
+![Stylo plume posé sur un carnet ligné ouvert, sur une table en bois sombre](/images-optimized/blog/promesse-de-vente-terrain-lotissement/stylo-plume-carnet-signature-promesse.avif "Illustration : un stylo et un carnet. Notez vos questions avant de signer la promesse de vente. § Photo : [Aaron Burden](https://unsplash.com/@aaronburden), [CC0](https://creativecommons.org/publicdomain/zero/1.0), [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Aaron_Burden_2016-08-13_%28Unsplash_xG8IQMqMITM%29.jpg), recadrée"){1200x800}
 
 **Le rôle du notaire.** Il vérifie l'identité et la capacité des parties, l'état hypothécaire, les règles d'urbanisme, les droits de préemption et l'origine de propriété, puis publie l'acte au service de publicité foncière. Vous payez le prix et les frais le jour de la signature et recevez une attestation de propriété ; la copie du titre arrive environ six mois après (Service-Public). Voir [les frais de notaire d'un terrain à bâtir](/blog/frais-de-notaire-terrain-a-batir/).
 

@@ -3,21 +3,23 @@ title: Constructeur ou architecte : quel contrat pour sa maison ?
 description: Constructeur ou architecte pour construire sa maison : CCMI, maîtrise d'œuvre, entreprises séparées, garanties, délais et seuil de 150 m² (règles 2026).
 slug: architecte-constructeur-maitre-d-oeuvre-quel-contrat
 date: 2026-10-29
+updated: 2026-12-27
 category: construire-en-provence
 tags: constructeur, architecte, maître d'œuvre, CCMI, contrat de construction, garantie de livraison, terrain libre de constructeur
 keyword: constructeur ou architecte
-image: /images-optimized/blog/architecte-constructeur-maitre-d-oeuvre-quel-contrat/couverture.avif
+image: /images-optimized/blog/architecte-constructeur-maitre-d-oeuvre-quel-contrat/ouverture-terrasse-glycine-maison-provencale.avif
 image_width: 1600
 image_height: 900
-og_image: /images-optimized/blog/architecte-constructeur-maitre-d-oeuvre-quel-contrat/partage.jpg
-image_credit: Photo : [SiefkinDR](https://commons.wikimedia.org/wiki/User:SiefkinDR), domaine public, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Mas_%28Provencal_Farmhouse%29.jpg), recadrée
-image_alt: Grand mas provençal aux murs ocre et aux volets rouges, derrière des platanes dont les troncs clairs encadrent la façade
-image_caption: Illustration : un mas près de Rognes (Bouches-du-Rhône). Ce n'est pas une maison du Clos des Cyprès.
+og_image: /images-optimized/blog/architecte-constructeur-maitre-d-oeuvre-quel-contrat/partage-terrasse-glycine-maison-provencale.jpg
+image_credit: Photo : [Toprural](https://www.flickr.com/photos/toprural/), [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/), [Flickr](https://www.flickr.com/photos/toprural/3545623675/), recadrée
+image_alt: Terrasse d'une maison provençale sous une glycine en fleurs, avec une longue table en fer forgé et des volets clairs
+image_caption: Illustration : la terrasse d'une bastide à Vidauban (Var). Ce n'est pas une maison du Clos des Cyprès.
 related: terrain-libre-de-constructeur-definition, construire-sa-maison-etapes-du-terrain-aux-cles, dommages-ouvrage-garantie-decennale-maison-neuve, budget-terrain-maison-pres-aix-gardanne, ccmi-contrat-construction-maison-individuelle-paiements-garanties
 draft: false
 format: comparatif
-photos: plan-etage-maison-dessin-architecte-1753=encadree
-emprunts: architecte-ou-maitre-d-oeuvre-quand-et-pourquoi=construire-sa-maison-etapes-du-terrain-aux-cles/plan-etage-maison-dessin-architecte-1753, entreprises-separees-comment-securiser-un-contrat-d-entreprise=terrain-libre-de-constructeur-definition/maison-individuelle-gros-oeuvre-brique
+photos: plan-etage-maison-dessin-architecte-1753=encadree, pavillon-brique-gros-oeuvre=pleine
+emprunts: architecte-ou-maitre-d-oeuvre-quand-et-pourquoi=construire-sa-maison-etapes-du-terrain-aux-cles/plan-etage-maison-dessin-architecte-1753, entreprises-separees-comment-securiser-un-contrat-d-entreprise=terrain-libre-de-constructeur-definition/pavillon-brique-gros-oeuvre
+cadrage: 50% 50%
 ---
 
 Pour **construire sa maison**, le choix entre **constructeur ou architecte** revient à choisir un contrat. Avec un constructeur de maisons individuelles, vous signez un CCMI : un prix forfaitaire, un délai et une garantie de livraison. Avec un architecte ou un maître d'œuvre, vous signez un contrat de maîtrise d'œuvre : il conçoit et coordonne, mais ne garantit pas les délais. Avec des entreprises séparées, vous signez un contrat par corps de métier. Les huit [terrains libres de constructeur](/lots) du Clos des Cyprès, à Biver (Gardanne), vous laissent choisir parmi ces options. Le plan, la disponibilité et le prix des lots vous sont communiqués lors de notre échange avec l'aménageur PONTHIEU DH.
@@ -118,6 +120,12 @@ Pas de garantie de livraison légale équivalente à celle du CCMI : le maître 
 
 ### Quelle assurance faut-il avec un architecte ?
 Chaque entreprise doit son assurance décennale ; vous souscrivez l'assurance dommages-ouvrage avant l'ouverture du chantier (Service-Public).
+
+### À partir de quelle surface un architecte est-il obligatoire ?
+Au-delà de 150 m² de surface de plancher : les plans doivent alors être établis par un architecte. En dessous, c'est facultatif pour un particulier (Service-Public, page vérifiée le 13/02/2026).
+
+### Peut-on choisir librement son constructeur en lotissement ?
+Oui, si le terrain est vendu libre de constructeur : vous achetez d'abord le lot, puis vous choisissez un constructeur, un architecte ou des entreprises séparées. C'est le cas des huit lots du Clos des Cyprès, à Biver.
 :::
 
 :::source Sources

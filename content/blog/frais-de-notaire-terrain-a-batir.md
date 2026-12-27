@@ -105,7 +105,7 @@ Tableau : Exemple de calcul sur un montant fictif de 100 000 €
 
 Les émoluments se calculent tranche par tranche : 251,55 € sur les 6 500 premiers euros, 167,58 € sur la tranche suivante, 457,52 € jusqu'à 60 000 €, puis 319,60 € sur les 40 000 € restants. Il faut encore ajouter la TVA sur les émoluments, les émoluments de formalités et les débours.
 
-![Gros plan sur les touches d'une calculatrice de bureau grise : chiffres, opérations et touche pourcentage](/images-optimized/blog/frais-de-notaire-terrain-a-batir/calculatrice-touches.avif "Illustration : les droits de mutation sont un pourcentage appliqué au prix. § Photo : [Coyau](https://commons.wikimedia.org/wiki/User:Coyau), [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0), [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Aurora_electronic_calculator_DT210_05.jpg), recadrée"){1200x800}
+![Quatre piles de pièces en centimes d'euro, de plus en plus hautes, avec leurs ombres sur une table en bois clair](/images-optimized/blog/frais-de-notaire-terrain-a-batir/piles-pieces-euros-frais-de-notaire.avif "Illustration : des pièces en euros. Les droits de mutation sont un pourcentage appliqué au prix du terrain. § Photo : [Santeri Viinamäki](https://commons.wikimedia.org/wiki/User:Zunter), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0), [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Euro_cent_towers_2016-05-29.jpg), recadrée"){1200x800}
 
 ## Achat d'un terrain : qui paie les frais de notaire ?
 

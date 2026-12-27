@@ -14,6 +14,7 @@ related: permis-de-construire-maison-individuelle-dossier, construire-sa-maison-
 draft: false
 format: repertoire
 emprunts: les-trois-objectifs-de-la-re2020=orienter-maison-provence-mistral-soleil/facades-tuiles-volets-provence, re2020-et-choix-du-terrain-ce-qui-compte-avant-de-dessiner-la-maison=orienter-maison-provence-mistral-soleil/couverture
+photos: couverture=pleine@50% 60%
 ---
 
 La **RE2020 pour une maison individuelle**, c'est la réglementation environnementale 2020 qui s'applique aux maisons neuves depuis le 1er janvier 2022. Elle poursuit trois objectifs : consommer peu d'énergie et la décarboner, réduire l'impact carbone de la construction, et garantir le confort quand il fait très chaud. Pour une maison à bâtir sur l'un des huit [terrains libres de constructeur](/lots) du Clos des Cyprès, à Biver (Gardanne), c'est à votre constructeur ou à votre architecte de la respecter ; vous, vous devez savoir quoi lui demander. Le plan, la disponibilité et le prix des lots vous sont communiqués lors de notre échange avec l'aménageur PONTHIEU DH.

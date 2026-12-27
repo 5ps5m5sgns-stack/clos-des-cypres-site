@@ -17,6 +17,7 @@ related: verifier-avant-dacheter-terrain-biver-gardanne, promesse-de-vente-terra
 draft: false
 format: dossier
 ouverture: a
+photos: herbes-seches-pins-avant-debroussaillage=pleine@50% 60%
 ---
 
 Le **débroussaillement obligatoire** concerne les terrains situés dans un massif forestier classé à risque d'incendie ou à moins de 200 mètres de celui-ci. Dans les Bouches-du-Rhône, le propriétaire débroussaille 50 mètres autour de sa construction (100 mètres si le maire l'a décidé), et la totalité d'un terrain situé en zone urbaine ou en lotissement, bâti ou non. Le terrain du [Clos des Cyprès](/lots), à Biver, est situé dans une zone soumise aux obligations légales de débroussaillement (OLD, art. L. 134-6 du code forestier) : voici ce que cela change pour un acheteur. Pour les distances de plantation en limite de propriété, voir [haie en limite de propriété](/blog/haie-arbres-cloture-limite-terrain-distances/).
@@ -69,7 +70,7 @@ Débroussailler n'est ni une coupe rase ni un défrichement : il s'agit de rompr
 - **résidus** : broyés, compostés, portés en décharge autorisée ou, à défaut, brûlés dans le respect de la réglementation sur l'emploi du feu ;
 - **entretien** : la repousse ne doit pas dépasser 40 cm de haut.
 
-![Sous-bois dense de pins d'Alep et de chênes verts, avec de la végétation basse continue entre les troncs](/images-optimized/blog/debroussaillement-obligatoire-terrain-provence/sous-bois-dense-pins-chenes-verts.avif "Illustration : pins d'Alep et chênes verts à Terrassa (Catalogne, Espagne). Le débroussaillement vise à rompre ce type de continuité. § Photo : [Xvazquez](https://commons.wikimedia.org/wiki/User:Xvazquez), [CC BY 3.0](https://creativecommons.org/licenses/by/3.0), [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Secondary_succession_Mediterranean_forest.jpg), recadrée"){1200x800}
+![Sous-bois dense de pins d'Alep, avec des arbustes, un arbre mort et des branches sèches au premier plan](/images-optimized/blog/debroussaillement-obligatoire-terrain-provence/sous-bois-pins-alep-bois-mort.avif "Illustration : pins d'Alep, arbustes et bois mort à Pinet (Hérault). Le débroussaillement vise à rompre ce type de continuité entre les végétaux. § Photo : [Christian Ferrer](https://commons.wikimedia.org/wiki/User:Christian_Ferrer), [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0), [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Aleppo_Pines_forest,_Pinet,_H%C3%A9rault.jpg), recadrée"){1600x1067}
 
 Le ministère de la Transition écologique rappelle qu'il peut être utile de confier le premier débroussaillement à un professionnel. Nous ne chiffrons pas ce poste ; replacez-le dans [le budget d'un terrain et d'une maison](/blog/budget-terrain-maison-pres-aix-gardanne/).
 
@@ -132,7 +133,7 @@ Tableau : Du contrôle aux sanctions
 
 L'arrêté ne fixe pas de date limite de déclaration ou de réalisation : l'obligation s'applique à tout moment, et la végétation repoussée ne doit pas dépasser 40 cm. Le ministère recommande de débroussailler chaque année : les gros travaux d'octobre à février, l'entretien et le nettoyage au printemps. L'été, les travaux peuvent provoquer des étincelles et être interdits : renseignez-vous en mairie ou sur le site de la préfecture. Dans les massifs exposés, le broyage en plein par engin mécanique sur plus de 5 000 m² est interdit du 15 mars au 15 août, hors entretien courant (art. 3.2).
 
-![Débroussailleuse à moteur thermique orange posée dans l'herbe, avec son guidon à deux poignées et son protecteur rouge au bout du manche](/images-optimized/blog/debroussaillement-obligatoire-terrain-provence/debroussailleuse-thermique-herbe.avif "Illustration : une débroussailleuse à moteur thermique, outil courant de l'entretien de la végétation. § Photo : [Feťour](https://commons.wikimedia.org/wiki/User:Fe%C5%A5our), domaine public, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Brush_cutter_01.JPG), recadrée"){1200x525}
+![Hautes herbes sèches et broussailles devant un groupe de pins, sous un ciel bleu voilé de nuages](/images-optimized/blog/debroussaillement-obligatoire-terrain-provence/herbes-seches-pins-avant-debroussaillage.avif "Illustration : hautes herbes et pins au bois des Aresquiers, à Vic-la-Gardiole (Hérault). Ce n'est pas un terrain du projet. § Photo : [Christian Ferrer](https://commons.wikimedia.org/wiki/User:Christian_Ferrer), [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0), [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Bois_des_Aresquiers_%282%29.jpg), recadrée"){1600x1067}
 
 ## Que vérifier avant d'acheter un terrain soumis aux OLD ?
 

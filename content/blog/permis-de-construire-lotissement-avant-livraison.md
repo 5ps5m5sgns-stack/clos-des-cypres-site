@@ -6,16 +6,19 @@ date: 2026-12-27
 category: acheter-un-terrain
 tags: permis de construire, lotissement, permis d'aménager, livraison du terrain, certificat du lotisseur, maison individuelle
 keyword: permis de construire en lotissement
-image: /images-optimized/blog/permis-de-construire-lotissement-avant-livraison/couverture.avif
-image_width: 1200
-image_height: 675
-og_image: /images-optimized/blog/permis-de-construire-lotissement-avant-livraison/partage.jpg
-image_credit: Photo : Vi..Cult..., [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/), [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Construction_d%27un_lotissement_%C3%A0_Saze_en_avil_2008.JPG), recadrée
-image_alt: Terrain en lotissement en cours d'aménagement : sol nu, voie de chantier et premières maisons devant une colline boisée
-image_caption: Illustration : un lotissement en cours d'aménagement à Saze (Gard), en avril 2008. Ce n'est pas le Clos des Cyprès.
+image: /images-optimized/blog/permis-de-construire-lotissement-avant-livraison/ouverture-maison-en-construction-charpente.avif
+image_width: 1600
+image_height: 900
+og_image: /images-optimized/blog/permis-de-construire-lotissement-avant-livraison/partage-maison-en-construction-charpente.jpg
+image_credit: Photo : [Lionel Allorge](https://commons.wikimedia.org/wiki/User:Lionel_Allorge), [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0), [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Chantiers_de_pavillons_individuels_%C3%A0_Ablis_en_2012_09.jpg), recadrée
+image_alt: Maison de plain-pied en construction : murs en blocs de béton et charpente de bois clair posée, sans tuiles, sous un ciel nuageux
+image_caption: Illustration : un pavillon en construction dans un ensemble de maisons individuelles à Ablis (Yvelines), en 2012. Ce n'est pas le Clos des Cyprès.
 related: permis-de-construire-maison-individuelle-dossier, promesse-de-vente-terrain-lotissement, guide-acheter-terrain-lotissement-gardanne-biver, faire-construire-a-gardanne-plui-demarches-delais
 draft: false
 format: dossier
+emprunts: que-preparer-en-attendant-la-livraison=permis-de-construire-maison-individuelle-dossier/ouverture-plan-de-maison-permis-de-construire
+photos: ouverture-plan-de-maison-permis-de-construire=pleine
+cadrage: 50% 52%
 ---
 
 Un **permis de construire en lotissement** peut se préparer avant la livraison du terrain, mais la mairie ne peut pas l'accorder à n'importe quel moment. Pour une maison sur un lot issu d'un permis d'aménager, il faut soit que les travaux du lotissement soient achevés, soit que le lotisseur ait l'autorisation de vendre avant travaux et que les équipements de votre lot soient terminés. Voici ce que cela change pour votre calendrier.
@@ -119,6 +122,12 @@ Il faut d'abord être propriétaire du lot ou autorisé à y travailler, affiche
 
 ### Que se passe-t-il si la livraison du lotissement prend du retard ?
 Le permis ne peut pas être accordé tant que les conditions ne sont pas réunies. Vérifiez alors la date limite de vos conditions suspensives et la validité de votre offre de prêt, et demandez au notaire s'il faut un avenant à la promesse.
+
+### Qu'est-ce que la pièce PCMI10 du permis de construire ?
+C'est le certificat du lotisseur : il atteste, sous sa responsabilité, que les équipements desservant votre lot sont achevés. Il se joint à la demande quand la vente des lots a été autorisée avant l'exécution des travaux.
+
+### Un changement de PLUi peut-il bloquer mon permis en lotissement ?
+Pas à lui seul, en principe. Les règles d'urbanisme apparues après le permis d'aménager ne peuvent pas fonder un refus, jusqu'à cinq ans après l'achèvement des travaux, sauf exception prévue par le texte (code de l'urbanisme, art. L. 442-14).
 :::
 
 :::source Sources

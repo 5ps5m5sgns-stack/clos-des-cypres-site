@@ -16,6 +16,7 @@ image_caption: Illustration : une borne de limite de propriété à Caux (Hérau
 related: guide-acheter-terrain-lotissement-gardanne-biver, promesse-de-vente-terrain-lotissement, verifier-avant-dacheter-terrain-biver-gardanne, haie-arbres-cloture-limite-terrain-distances, fenetre-limite-propriete-distances-vues-voisin
 draft: false
 format: dossier
+photos: tacheometre-geometre-bornage-terrain=pleine
 ---
 
 Faire un **bornage terrain**, c'est fixer la limite exacte entre deux propriétés privées et la matérialiser sur place par des bornes. Il n'est pas obligatoire par principe, mais l'acte de vente d'un terrain destiné à une maison doit dire si le descriptif résulte d'un bornage, et pour un lot de lotissement ce descriptif doit en résulter. Les huit [terrains libres de constructeur](/lots) du Clos des Cyprès, à Biver, sont livrés viabilisés et bornés. Le bornage sert aussi à mesurer les distances de plantation et de vue : voir [haie en limite de propriété](/blog/haie-arbres-cloture-limite-terrain-distances/) et [fenêtre en limite de propriété](/blog/fenetre-limite-propriete-distances-vues-voisin/).
@@ -92,7 +93,7 @@ Le **géomètre-expert** est le professionnel du bornage : l'Ordre des géomètr
 5. Il dresse le **plan de bornage**, qui représente les limites et l'emplacement des bornes.
 6. Chaque propriétaire signe le procès-verbal uniquement s'il est d'accord avec son contenu.
 
-![Tachéomètre gris monté sur un trépied jaune, posé sur une dune de buissons face à une plage et à la mer sous un ciel bleu](/images-optimized/blog/bornage-terrain-geometre/tachymetre-releve-geometre-trepied.avif "Illustration : un tachéomètre sur son trépied, instrument de mesure des géomètres, en bord de mer (lieu non précisé). Ce n'est pas un terrain du projet. § Photo : Cvstr, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0), [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Total_station_coastal_survey.jpg), recadrée"){1200x800}
+![Tachéomètre gris de géomètre, avec ses lunettes noires et ses molettes, devant un feuillage vert flou](/images-optimized/blog/bornage-terrain-geometre/tacheometre-geometre-bornage-terrain.avif "Illustration : un tachéomètre, l'instrument qui sert au géomètre à relever les angles et les distances pour borner un terrain. § Photo : [chimpwithcan](https://mechanicalcaveman.com/), [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/), [Flickr](https://www.flickr.com/photos/188454520@N02/49932239787/), recadrée"){1600x1067}
 
 Le plan est conservé dans les archives du géomètre-expert et souvent annexé aux actes de vente. Le notaire peut faire publier le procès-verbal au service de publicité foncière (ce n'est pas obligatoire) : le bornage devient alors opposable à tous, y compris aux futurs héritiers et acheteurs. Le portail [Géofoncier](https://www.geofoncier.fr), de l'Ordre des géomètres-experts, offre un outil de recherche sur les interventions des géomètres-experts.
 

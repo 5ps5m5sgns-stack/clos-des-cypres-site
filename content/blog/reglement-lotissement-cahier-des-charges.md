@@ -7,16 +7,18 @@ updated: 2026-12-27
 category: acheter-un-terrain
 tags: règlement de lotissement, cahier des charges, PLUi, colotis, ASL, lotissement
 keyword: règlement de lotissement
-image: /images-optimized/blog/reglement-lotissement-cahier-des-charges/couverture.avif
+image: /images-optimized/blog/reglement-lotissement-cahier-des-charges/ouverture-facades-volets-ventabren.avif
 image_width: 1600
 image_height: 900
-og_image: /images-optimized/blog/reglement-lotissement-cahier-des-charges/partage.jpg
-image_credit: Photo : Département Loire-Atlantique, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0), [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Vue_a%C3%A9rienne_de_l%27emplacement_d%27un_futur_lotissement_%C3%A0_Ch%C3%A9m%C3%A9r%C3%A9.jpg), recadrée
-image_alt: Vue aérienne d'un grand champ labouré en bordure d'un bourg, avec des maisons à toits de tuiles, des haies et des bosquets, à l'emplacement d'un futur lotissement
-image_caption: Illustration : l'emplacement d'un futur lotissement à Chéméré (Loire-Atlantique), vu du ciel. Ce n'est pas le Clos des Cyprès.
+og_image: /images-optimized/blog/reglement-lotissement-cahier-des-charges/partage-facades-volets-ventabren.jpg
+image_credit: Photo : [Georges Seguin (Okki)](https://commons.wikimedia.org/wiki/User:Okki), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0), [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Ventabren_20160807_09.jpg), recadrée
+image_alt: Façades provençales accolées, l'une rose ocre et l'autre claire, avec volets, toits de tuiles, olivier taillé en boule et bacs fleuris
+image_caption: Illustration : façades du village de Ventabren (Bouches-du-Rhône). Couleurs, toitures et volets font partie de l'aspect extérieur qu'un règlement de lotissement peut encadrer.
 related: promesse-de-vente-terrain-lotissement, verifier-avant-dacheter-terrain-biver-gardanne, construire-sa-maison-etapes-du-terrain-aux-cles, haie-arbres-cloture-limite-terrain-distances, abri-de-jardin-annexe-declaration-permis-surface, fenetre-limite-propriete-distances-vues-voisin
 draft: false
 format: comparatif
+photos: allee-de-platanes-le-tholonet=pleine@50% 70%
+cadrage: 45% 60%
 ---
 
 Le **règlement de lotissement** fixe des règles de construction propres à un lotissement : implantation, hauteur, aspect, clôtures, plantations. Il se distingue du **cahier des charges**, un contrat entre les propriétaires de lots (les colotis), et du **PLUi**, le document d'urbanisme de tout le territoire. Les trois s'additionnent : le règlement devient caduc dix ans après l'autorisation du lotissement si un PLU le couvre, le cahier des charges continue de lier les colotis. Ce guide vaut pour tout lotissement, dont les huit [lots libres de constructeur du Clos des Cyprès](/lots), à Biver. Pour les plantations, les clôtures, les fenêtres et les annexes, voir [haie en limite de propriété](/blog/haie-arbres-cloture-limite-terrain-distances/), [les distances de vue](/blog/fenetre-limite-propriete-distances-vues-voisin/) et [abri de jardin et annexe](/blog/abri-de-jardin-annexe-declaration-permis-surface/).
@@ -98,7 +100,7 @@ Une association syndicale libre (ASL) réunit les colotis pour gérer ce qui est
 - les créances de l'association contre un membre sont garanties par une hypothèque légale sur ses immeubles du périmètre (art. 6) ;
 - le montant des cotisations dépend de chaque lotissement : nous n'en donnons aucun. Demandez les statuts, le budget et l'état des voies communes.
 
-![Deux panneaux verts « Lotissement les Ormes » et « Lotissement Chaponod » fixés sur un mât, devant une haie et un grillage](/images-optimized/blog/reglement-lotissement-cahier-des-charges/plaques-lotissement-haie-grillage.avif "Illustration : panneaux de deux lotissements à Saint-André-d'Huiriat (Ain). Clôtures et plantations figurent parmi les sujets que peut régler un règlement de lotissement. § Photo : [Chabe01](https://commons.wikimedia.org/wiki/User:Chabe01), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0), [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Plaques_Lotissement_Ormes_%26_Lotissement_Chaponod_-_Saint-Andr%C3%A9-d%27Huiriat_%28FR01%29_-_2022-04-24_-_1.jpg), recadrée"){1200x800}
+![Longue allée de platanes au bord d'un champ moissonné doré, sous un ciel bleu](/images-optimized/blog/reglement-lotissement-cahier-des-charges/allee-de-platanes-le-tholonet.avif "Illustration : une allée de platanes au Tholonet, près d'Aix-en-Provence. Dans un lotissement, l'entretien des plantations communes peut revenir à une ASL. § Photo : [Georges Seguin (Okki)](https://commons.wikimedia.org/wiki/User:Okki), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0), [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Le_Tholonet_20170805_03.jpg), recadrée"){1600x1067}
 
 ## Que vérifier avant de signer la promesse de vente ?
 
@@ -140,7 +142,7 @@ Le règlement et le cahier des charges déterminent ce que votre maison peut êt
 
 Voir aussi [construire sa maison : les étapes](/blog/construire-sa-maison-etapes-du-terrain-aux-cles/), [le budget terrain et maison](/blog/budget-terrain-maison-pres-aix-gardanne/) et [le financement de l'achat](/blog/financer-achat-terrain-a-batir-pret/).
 
-![Vue aérienne d'un quartier en construction au bord d'une baie, avec maisons à toits d'ardoise, petits immeubles blancs et une grue de chantier](/images-optimized/blog/reglement-lotissement-cahier-des-charges/lotissement-en-construction-vue-aerienne.avif "Illustration : un quartier résidentiel en cours de construction à Lanester (Morbihan), vu du ciel. Ce n'est pas le Clos des Cyprès. § Photo : Loïc LE BAIL, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0), [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:2020_03_07_Vue_a%C3%A9rienne_de_Lanester.jpg), recadrée"){1200x800}
+![Façade brune à volets bleus sous une génoise de tuiles, avec une petite statue dans une niche blanche](/images-optimized/blog/reglement-lotissement-cahier-des-charges/volets-bleus-facade-fuveau.avif "Illustration : une façade de Fuveau, près de Gardanne. Enduit, volets et tuiles : un règlement peut encadrer l'aspect extérieur d'une maison. § Photo : FredSeiller, [CC0](https://creativecommons.org/publicdomain/zero/1.0), [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Niche_mariale_%28Fuveau%29.jpg), recadrée"){1200x800}
 
 ## Et pour un lot au Clos des Cyprès, à Biver ?
 

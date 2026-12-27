@@ -7,17 +7,19 @@ updated: 2026-12-27
 category: acheter-un-terrain
 tags: terrain piscinable, piscine, PLUi, pleine terre, zone inondable, sécheresse, vidange, terrain à bâtir
 keyword: terrain piscinable
-image: /images-optimized/blog/terrain-piscinable-verifier-avant-achat/couverture.avif
+image: /images-optimized/blog/terrain-piscinable-verifier-avant-achat/ouverture-piscine-pinede-saint-cannat.avif
 image_width: 1600
 image_height: 900
-og_image: /images-optimized/blog/terrain-piscinable-verifier-avant-achat/partage.jpg
-image_credit: Photo : [Benoît Prieur](https://www.wikidata.org/wiki/Q42790984), [CC0](https://creativecommons.org/publicdomain/zero/1.0/deed.en), [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Piscine_priv%C3%A9e_dans_l%27Ain_en_2018.jpg), recadrée
-image_alt: Bassin de piscine enterrée à l'eau turquoise, bordé d'une margelle et d'une plage en pierre claire, avec un escalier arrondi
-image_caption: Illustration : une piscine privée dans l'Ain, en 2018. Ce n'est pas le Clos des Cyprès.
+og_image: /images-optimized/blog/terrain-piscinable-verifier-avant-achat/partage-piscine-pinede-saint-cannat.jpg
+image_credit: Photo : [Georges Seguin (Okki)](https://commons.wikimedia.org/wiki/User:Okki), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0), [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Le_Mas_de_Fauchon_20170814_4.jpg), recadrée
+image_alt: Piscine rectangulaire à l'eau turquoise, bordée d'une plage en pierre claire, face à une pinède
+image_caption: Illustration : la piscine d'un hôtel de Saint-Cannat (Bouches-du-Rhône), au bord d'une pinède. Ce n'est pas le Clos des Cyprès.
 related: surface-terrain-maison-piscine, piscine-privee-securite-barriere-alarme-couverture-abri, construire-sur-terrain-en-pente-restanques-provence, etude-de-sol-terrain-a-batir
 draft: false
 format: dossier
-emprunts: le-sol-et-la-pente-un-bassin-est-un-ouvrage-lourd=surface-terrain-maison-piscine/bassin-ferraillage-beton-projete-chantier, autorisation-securite-taxes-a-prevoir-des-l-achat=surface-terrain-maison-piscine/piscine-vue-aerienne-plage-dallee
+emprunts: le-sol-et-la-pente-un-bassin-est-un-ouvrage-lourd=surface-terrain-maison-piscine/bassin-ferraillage-beton-projete-chantier, autorisation-securite-taxes-a-prevoir-des-l-achat=taxe-d-amenagement-maison-calcul/piscine-terrasse-vue-de-haut
+photos: piscine-terrasse-vue-de-haut=pleine@45% 40%
+cadrage: 50% 62%
 ---
 
 Un **terrain piscinable** est un terrain sur lequel une piscine pourra être autorisée et construite sans mauvaise surprise. L'expression est commerciale : aucun texte ne la définit, et une annonce qui l'emploie ne garantit rien. Cinq points décident : les règles du PLU, la place disponible, le sol, les risques et l'eau. Pour un projet à Biver, la méthode s'applique aux [huit terrains du Clos des Cyprès](/lots) comme à tout autre [terrain à bâtir à Gardanne](/terrain-a-batir-gardanne).
@@ -128,6 +130,15 @@ Pas toujours. Dans les Bouches-du-Rhône, la fiche de la préfecture interdit le
 
 ### Où vider l'eau de sa piscine ?
 Pas dans le réseau d'eaux usées, sauf dérogation de la collectivité (code de la santé publique, art. R. 1331-2). Un rejet au réseau pluvial peut être encadré ; la vidange ne doit pas s'écouler chez les voisins. Attendez quelques jours après l'arrêt du chlore et renseignez-vous auprès du gestionnaire d'assainissement.
+
+### Quelle distance entre une piscine et la limite du voisin ?
+Dans le PLUi du Pays d'Aix, 2 m au moins pour un bassin non couvert en zone UD, 1 m en zones UA et UB. Le règlement du lotissement peut demander davantage.
+
+### Faut-il une étude de sol pour une piscine ?
+L'étude G1 fournie par le vendeur en zone argileuse vise la maison : le bassin n'y figure pas forcément. Si la piscine fait partie du projet, demandez au géotechnicien de l'intégrer à l'étude de conception (G2).
+
+### Peut-on construire une piscine sur un terrain en pente ?
+Oui, si le bassin repose sur une plate-forme stable, créée en déblai, en remblai ou sur un mur de soutènement. Le géotechnicien dit à quelles conditions, et les engins doivent pouvoir atteindre l'emplacement.
 :::
 
 :::source Sources

@@ -6,16 +6,19 @@ date: 2026-10-09
 category: acheter-un-terrain
 tags: viabilisation, terrain viabilisé, raccordements, lotissement, Enedis, assainissement
 keyword: viabilisation d'un terrain
-image: /images-optimized/blog/viabilisation-terrain-raccordements/couverture.avif
+image: /images-optimized/blog/viabilisation-terrain-raccordements/ouverture-quartiers-aix-sainte-victoire.avif
 image_width: 1600
 image_height: 900
-image_alt: Parcelle herbeuse en bordure d'une rue neuve, avec un camion et une mini-pelle jaune au fond, devant des maisons à toit de tuiles et des pins
-image_caption: Illustration : préparation de la dernière parcelle d'un lotissement à Calvisson (Gard), en mars 2024. Il ne s'agit pas du Clos des Cyprès.
-og_image: /images-optimized/blog/viabilisation-terrain-raccordements/partage.jpg
-image_credit: Photo : [Daniel VILLAFRUELA..](https://commons.wikimedia.org/wiki/User:Daniel_VILLAFRUELA), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0), [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Calvisson-Viabilisation_de_la_derni%C3%A8re_parcelle-20240329.jpg), recadrée
+image_alt: Vue aérienne de quartiers d'Aix-en-Provence aux toits de tuiles parmi les arbres, avec la Sainte-Victoire au loin sous un ciel d'orage
+image_caption: Illustration : des quartiers d'Aix-en-Provence vus du ciel, avec la Sainte-Victoire à l'horizon. Il ne s'agit pas du Clos des Cyprès.
+og_image: /images-optimized/blog/viabilisation-terrain-raccordements/partage-quartiers-aix-sainte-victoire.jpg
+image_credit: Photo : FrogsLegs71, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0), [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:The_hills_above_Aix_en_Provence.jpg), recadrée
 related: terrain-a-batir-constructible-viabilise-differences, guide-acheter-terrain-lotissement-gardanne-biver, budget-terrain-maison-pres-aix-gardanne
 draft: false
 format: dossier
+emprunts: quels-reseaux-quels-gestionnaires-quelles-demarches=terrain-a-batir-constructible-viabilise-differences/rue-eclairage-trottoirs-lambesc
+photos: rue-eclairage-trottoirs-lambesc=pleine@50% 65%
+cadrage: 50% 50%
 ---
 
 La **viabilisation d'un terrain** consiste à le rendre raccordable à la voirie et aux réseaux : eau potable, assainissement, électricité, téléphone. « Viabilisé » veut dire raccordable, pas raccordé : le branchement de la maison est une étape distincte. En lotissement, l'aménageur réalise les réseaux jusqu'en limite de lot, comme pour les [huit lots du Clos des Cyprès](/lots) à Biver.
@@ -99,8 +102,6 @@ Tableau : Réseau, gestionnaire, démarche et points à vérifier
 Le branchement relie le terrain au réseau public ; l'ouverture du compteur est la mise en service de la fourniture d'eau, après abonnement. Les deux étapes sont distinctes : l'indicateur national D151.0 mesure le délai que s'engage à tenir le service pour fournir de l'eau aux nouveaux abonnés « dotés d'un branchement fonctionnel » (services.eaufrance.fr). Abonnement, emplacement du compteur et tarifs figurent dans le règlement de service du gestionnaire (eaufrance.fr).
 
 À Gardanne, la Régie des Eaux du Pays d'Aix exploite l'eau potable et l'assainissement collectif, sous la responsabilité de la Métropole (statuts adoptés le 30 juin 2023). La ville la présente sur sa page « Régie des eaux », avec le site eauxdupaysdaix.fr et le 04 13 57 39 00. Si le lot est livré avec un compteur, il reste à souscrire l'abonnement ; sinon, il faut d'abord demander le branchement.
-
-![Boîtier noir de compteur d'eau enterré, mis à nu dans une fouille au pied d'un mur, avec les canalisations visibles](/images-optimized/blog/viabilisation-terrain-raccordements/boitier-compteur-eau-branchement.avif "Illustration : boîtier de compteur d'eau enterré, mis à nu lors de travaux à Christchurch (Nouvelle-Zélande). § Photo : [Thomas Booker (CoderThomasB)](https://commons.wikimedia.org/wiki/User:CoderThomasB), [CC0](https://creativecommons.org/publicdomain/zero/1.0/deed.en), [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Uncovered_meter_box_in_Avonhead,_Christchurch_2022-10-27.jpg), recadrée"){1200x800}
 
 ### Assainissement : tout-à-l'égout ou SPANC
 

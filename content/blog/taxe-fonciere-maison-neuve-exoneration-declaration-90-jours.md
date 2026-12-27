@@ -14,7 +14,8 @@ image_caption: Visualisation illustrative, non contractuelle.
 related: taxe-d-amenagement-maison-calcul, construire-sa-maison-etapes-du-terrain-aux-cles, budget-terrain-maison-pres-aix-gardanne
 draft: false
 format: chiffres
-emprunts: quand-une-maison-est-elle-achevee=budget-terrain-maison-pres-aix-gardanne/acces-pave-maison-en-chantier
+emprunts: quand-une-maison-est-elle-achevee=budget-terrain-maison-pres-aix-gardanne/maison-neuve-mur-pierre-acces
+photos: maison-neuve-mur-pierre-acces=pleine@50% 60%
 ---
 
 La **taxe foncière d'une maison neuve** n'est pas due, en partie, pendant deux ans : les constructions nouvelles peuvent être exonérées pendant 2 ans après l'achèvement, pour la part de la commune et de l'intercommunalité. Mais l'exonération n'est obtenue que si vous **déclarez la maison dans les 90 jours** qui suivent la fin des travaux (impots.gouv.fr).
@@ -57,7 +58,7 @@ Nous n'avons pas vérifié si Gardanne ou la Métropole ont voté cette exonéra
 
 Une construction est considérée comme achevée dès qu'elle est **habitable**. Des travaux accessoires restants, comme la peinture, les revêtements de sol ou de murs, ou le chauffage, n'empêchent pas cette qualification, pas plus que de menus défauts (impots.gouv.fr). Le délai de 90 jours court donc souvent **avant** la fin complète du chantier : ne l'attendez pas.
 
-## Déclarer la maison : les démarches en ligne
+## Déclarer une maison neuve aux impôts : les démarches en ligne
 
 La démarche se fait dans l'espace Finances publiques, onglet « Biens immobiliers ».
 
@@ -111,6 +112,12 @@ Non : la DAACT se dépose en mairie, la déclaration foncière aux impôts. Ce s
 
 ### La commune peut-elle supprimer l'exonération ?
 Oui : une commune ou un EPCI peut la supprimer, ou la réduire à un taux de 40 % à 90 %, par délibération (impots.gouv.fr).
+
+### Quel formulaire pour déclarer une maison neuve ?
+En ligne, la déclaration se fait dans l'espace Finances publiques, onglet « Biens immobiliers ». Sur papier, c'est le formulaire 6650-H1 pour une maison individuelle et le 6652-H2 pour un appartement (impots.gouv.fr).
+
+### Paie-t-on la taxe d'ordures ménagères pendant l'exonération ?
+Oui. L'exonération de deux ans ne couvre pas la taxe d'enlèvement des ordures ménagères (TEOM) : vous pouvez recevoir un avis pour cette seule taxe.
 :::
 
 :::source Sources

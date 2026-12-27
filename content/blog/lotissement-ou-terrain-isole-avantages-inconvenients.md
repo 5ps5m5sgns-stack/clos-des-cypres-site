@@ -7,17 +7,20 @@ updated: 2026-12-27
 category: acheter-un-terrain
 tags: lotissement, terrain isolé, terrain en diffus, division parcellaire, permis d'aménager, déclaration préalable, viabilisation, rétractation
 keyword: lotissement ou terrain isolé
-image: /images-optimized/blog/lotissement-ou-terrain-isole-avantages-inconvenients/couverture.avif
+image: /images-optimized/blog/lotissement-ou-terrain-isole-avantages-inconvenients/ouverture-terrain-isole-vauvenargues.avif
 image_width: 1600
 image_height: 900
-og_image: /images-optimized/blog/lotissement-ou-terrain-isole-avantages-inconvenients/partage.jpg
-image_credit: Photo : Sébastien Thébault, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0), [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Moulin_et_lotissement_%C3%A0_Saint-Michel-l%E2%80%99Observatoire.jpg), recadrée
-image_alt: Groupe de maisons récentes aux toits de tuiles au pied d'une colline boisée surmontée d'un moulin, entouré de champs, avec des montagnes enneigées au loin
-image_caption: Illustration : un lotissement au pied du village de Saint-Michel-l'Observatoire, dans les Alpes-de-Haute-Provence. Ce n'est pas le Clos des Cyprès.
+og_image: /images-optimized/blog/lotissement-ou-terrain-isole-avantages-inconvenients/partage-terrain-isole-vauvenargues.jpg
+image_credit: Photo : Mathieu BROSSAIS, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0), [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Ch%C3%A2teau_de_Vauvenargues.jpg), recadrée
+image_alt: Château de pierre isolé au milieu de collines boisées et d'oliviers, au pied d'une longue crête
+image_caption: Illustration : le château de Vauvenargues, seul dans les collines près d'Aix-en-Provence. Plus un terrain est isolé, plus l'accès et les réseaux sont à vérifier.
 related: guide-acheter-terrain-lotissement-gardanne-biver, promesse-de-vente-terrain-lotissement, viabilisation-terrain-raccordements, reglement-lotissement-cahier-des-charges
 draft: false
 format: comparatif
 ouverture: a
+emprunts: quels-sont-les-avantages-d-un-lotissement=promesse-de-vente-terrain-lotissement/maisons-cabries-panorama-pays-d-aix
+photos: maisons-cabries-panorama-pays-d-aix=pleine@50% 70%
+cadrage: 42% 50%
 ---
 
 **Lotissement ou terrain isolé** (on dit aussi « en diffus ») : la différence ne tient pas qu'au paysage. Un lot vendu sous permis d'aménager doit être borné et viabilisé, et l'acheteur dispose de dix jours de rétractation ; un terrain isolé peut être vendu sans être ni borné ni viabilisé, et sans délai de rétractation ([Service-Public](https://www.service-public.gouv.fr/particuliers/vosdroits/F2073)). Ce guide compare les deux, règle par règle. Le Clos des Cyprès, à Biver, est un lotissement : voir [le terrain à bâtir à Gardanne](/terrain-a-batir-gardanne).
@@ -61,8 +64,6 @@ Sous permis d'aménager, l'indemnité d'immobilisation est plafonnée à 5 % du 
 - **Des règles connues d'avance** : le règlement et le cahier des charges vous sont communiqués avant la signature (art. L. 442-7). Ils fixent l'aspect, les clôtures ou les plantations pour tout le quartier.
 - **Des règles stables** : le permis de construire ne peut être refusé sur le fondement de règles d'urbanisme nouvelles. Sous permis d'aménager, cette protection joue dès la délivrance du permis d'aménager et s'arrête cinq ans après l'achèvement des travaux ; sous déclaration préalable, elle dure cinq ans à compter de la non-opposition (art. L. 442-14 ; Conseil d'État, 21 octobre 2026). Ce délai ne repart pas à votre achat.
 - **Une protection à la signature** : dix jours de rétractation et une indemnité plafonnée, sous permis d'aménager.
-
-![Panneau blanc à l'ancienne portant l'inscription « Lotissement de la Broue », devant une haie](/images-optimized/blog/lotissement-ou-terrain-isole-avantages-inconvenients/panneau-nom-lotissement.avif "Illustration : panneau d'entrée d'un lotissement, à Aiglun. Ce n'est pas le Clos des Cyprès. § Photo : [Benoît Prieur](https://www.wikidata.org/wiki/Q42790984), [CC0](https://creativecommons.org/publicdomain/zero/1.0/deed.en), [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Lotissement_de_la_Broue_%C3%A0_Aiglun.JPG), recadrée"){1200x800}
 
 ### Et ses inconvénients ?
 
@@ -120,6 +121,12 @@ Sous permis d'aménager, oui : le lot doit être borné et viabilisé (Service-P
 
 ### Le règlement d'un lotissement s'applique-t-il pour toujours ?
 Non. Il devient caduc dix ans après l'autorisation de lotir si le lotissement est couvert par un PLU (art. L. 442-9). Le cahier des charges, qui règle les rapports entre colotis, n'est pas concerné par cette caducité.
+
+### Quels sont les inconvénients d'un terrain en lotissement ?
+Un règlement parfois plus strict que le PLU, des parties communes à entretenir quand la voirie ou les espaces verts restent privés, et un calendrier lié aux travaux d'aménagement : le permis d'un lot est en principe accordé après leur achèvement (art. R. 442-18).
+
+### Faut-il un bornage pour acheter un terrain isolé ?
+Il n'est pas exigé pour vendre un terrain hors lotissement, alors qu'il est obligatoire pour un lot. Sans bornage, la surface et les limites restent à établir : un géomètre-expert les fixe.
 :::
 
 :::source Sources

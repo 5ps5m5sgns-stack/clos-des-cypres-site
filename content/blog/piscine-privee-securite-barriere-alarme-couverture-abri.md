@@ -3,20 +3,23 @@ title: Sécurité d'une piscine privée : alarme, barrière ou abri ?
 description: Sécurité d'une piscine privée : alarme, barrière, couverture ou abri, un dispositif normé suffit (NF P90-306 à 309). Note à remettre, amende de 45 000 €.
 slug: piscine-privee-securite-barriere-alarme-couverture-abri
 date: 2026-11-11
+updated: 2026-12-27
 category: construire-en-provence
 tags: piscine, sécurité piscine, barrière de piscine, alarme de piscine, couverture de sécurité, abri de piscine, noyade, normes NF
 keyword: sécurité d'une piscine privée
-image: /images-optimized/blog/piscine-privee-securite-barriere-alarme-couverture-abri/couverture.avif
+image: /images-optimized/blog/piscine-privee-securite-barriere-alarme-couverture-abri/ouverture-piscine-barriere-de-securite.avif
 image_width: 1600
 image_height: 900
-og_image: /images-optimized/blog/piscine-privee-securite-barriere-alarme-couverture-abri/partage.jpg
-image_credit: Photo : [Benoît Prieur](https://www.wikidata.org/wiki/Q42790984), [CC0](https://creativecommons.org/publicdomain/zero/1.0/deed.fr), [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Une_piscine_priv%C3%A9e_dans_l%27Ain.JPG), recadrée
-image_alt: Piscine privée enterrée dans un jardin : bassin bleu bordé de margelles de pierre claire, pelouse et haie
-image_caption: Illustration : une piscine privée dans l'Ain. Ce n'est pas un projet du Clos des Cyprès.
+og_image: /images-optimized/blog/piscine-privee-securite-barriere-alarme-couverture-abri/partage-piscine-barriere-de-securite.jpg
+image_credit: Photo : [Alpes de Haute Provence](https://www.flickr.com/photos/alpesdehauteprovence-tourisme/), [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/), [Flickr](https://www.flickr.com/photos/alpesdehauteprovence-tourisme/30043849881/), recadrée
+image_alt: Piscine rectangulaire entourée d'une barrière blanche, devant des bâtiments ocre, une tour de pierre et de grands arbres
+image_caption: Illustration : la piscine clôturée d'un hôtel de Manosque (Alpes-de-Haute-Provence). La photo ne dit pas si cette barrière suit la norme NF P90-306. Ce n'est pas un projet du Clos des Cyprès.
 related: surface-terrain-maison-piscine, haie-arbres-cloture-limite-terrain-distances, taxe-d-amenagement-maison-calcul
 draft: false
 format: comparatif
-emprunts: location-saisonniere-le-dispositif-avant-l-arrivee-du-locataire=surface-terrain-maison-piscine/terrasse-couverte-piscine-bouches-du-rhone, piscine-avant-l-achat-du-terrain-ce-qu-il-faut-ajouter-a-la-liste=surface-terrain-maison-piscine/piscine-vue-aerienne-plage-dallee
+emprunts: location-saisonniere-le-dispositif-avant-l-arrivee-du-locataire=surface-terrain-maison-piscine/piscine-jardin-pinede-provence, piscine-avant-l-achat-du-terrain-ce-qu-il-faut-ajouter-a-la-liste=terrain-piscinable-verifier-avant-achat/ouverture-piscine-pinede-saint-cannat
+photos: ouverture-piscine-pinede-saint-cannat=pleine@50% 70%
+cadrage: 50% 62%
 ---
 
 La **sécurité d'une piscine privée** est obligatoire : une piscine enterrée et privative doit être équipée d'**un** dispositif de sécurité contre la noyade, à choisir parmi quatre : une barrière de protection, une alarme, une couverture de sécurité ou un abri (code de la construction et de l'habitation, art. L. 134-10). Sans dispositif, l'amende est de 45 000 €.
@@ -37,7 +40,7 @@ Selon Service-Public, l'obligation vise les piscines **enterrées** et **privati
 
 L'obligation tient en une phrase : il faut installer **un seul** des quatre dispositifs ci-dessous. Le propriétaire peut les installer lui-même, ou passer par le vendeur ou un installateur.
 
-## Les quatre dispositifs de sécurité et leurs normes
+## Alarme, barrière, couverture, abri de piscine : quelles normes ?
 
 Tableau : Les quatre dispositifs de sécurité d'une piscine privée (Service-Public)
 
@@ -50,7 +53,7 @@ Tableau : Les quatre dispositifs de sécurité d'une piscine privée (Service-Pu
 
 Un équipement conforme à la norme est réputé satisfaire aux exigences. La conformité se vérifie sur l'emballage du produit (Service-Public).
 
-## Un seul dispositif suffit, mais lequel choisir ?
+## Alarme ou barrière de piscine : quel dispositif choisir ?
 
 Le texte n'en impose qu'un. Le choix dépend du terrain et de l'usage :
 
@@ -113,6 +116,15 @@ NF P90-306 pour la barrière, NF P90-307 pour l'alarme, NF P90-308 pour la couve
 
 ### La règle s'applique-t-elle à une piscine louée aux vacanciers ?
 Oui : le dispositif doit être installé et opérationnel avant l'arrivée du locataire (Service-Public).
+
+### Alarme ou barrière de piscine : que choisir ?
+Les deux répondent à l'obligation si elles sont conformes à leur norme. La barrière empêche un enfant de moins de 5 ans de passer sans l'aide d'un adulte ; l'alarme ne bloque rien, elle signale le franchissement, à condition d'être activée. Aucune ne remplace la surveillance d'un adulte.
+
+### Une piscine hors-sol doit-elle avoir un dispositif de sécurité ?
+L'obligation décrite par Service-Public vise les piscines enterrées et privatives. La fiche ne traite pas des piscines hors-sol : renseignez-vous auprès du fabricant et de la mairie.
+
+### Peut-on installer soi-même une barrière ou une alarme de piscine ?
+Oui, le propriétaire peut installer le dispositif lui-même. Vérifiez la norme sur l'emballage : NF P90-306 pour une barrière, NF P90-307 pour une alarme (Service-Public).
 :::
 
 :::source Sources

@@ -1,39 +1,39 @@
 [
  {
-  "file": "/images-optimized/blog/reglement-lotissement-cahier-des-charges/couverture.avif",
+  "file": "/images-optimized/blog/reglement-lotissement-cahier-des-charges/ouverture-facades-volets-ventabren.avif",
   "kind": "cover",
-  "source": "https://commons.wikimedia.org/wiki/File:Vue_a%C3%A9rienne_de_l%27emplacement_d%27un_futur_lotissement_%C3%A0_Ch%C3%A9m%C3%A9r%C3%A9.jpg",
-  "title": "File:Vue aérienne de l'emplacement d'un futur lotissement à Chéméré.jpg",
-  "author": "Département Loire-Atlantique",
-  "author_url": "",
+  "source": "https://commons.wikimedia.org/wiki/File:Ventabren_20160807_09.jpg",
+  "title": "File:Ventabren 20160807 09.jpg",
+  "author": "Georges Seguin (Okki)",
+  "author_url": "https://commons.wikimedia.org/wiki/User:Okki",
   "license": "CC BY-SA 4.0",
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-  "checked": "2026-10-14",
-  "credit_markdown": "Photo : Département Loire-Atlantique, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0), [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Vue_a%C3%A9rienne_de_l%27emplacement_d%27un_futur_lotissement_%C3%A0_Ch%C3%A9m%C3%A9r%C3%A9.jpg), recadrée"
+  "checked": "2026-12-27",
+  "credit_markdown": "Photo : [Georges Seguin (Okki)](https://commons.wikimedia.org/wiki/User:Okki), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0), [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Ventabren_20160807_09.jpg), recadrée"
  },
  {
-  "file": "/images-optimized/blog/reglement-lotissement-cahier-des-charges/plaques-lotissement-haie-grillage.avif",
+  "file": "/images-optimized/blog/reglement-lotissement-cahier-des-charges/allee-de-platanes-le-tholonet.avif",
   "kind": "inline",
-  "source": "https://commons.wikimedia.org/wiki/File:Plaques_Lotissement_Ormes_%26_Lotissement_Chaponod_-_Saint-Andr%C3%A9-d%27Huiriat_(FR01)_-_2022-04-24_-_1.jpg",
-  "title": "File:Plaques Lotissement Ormes & Lotissement Chaponod - Saint-André-d'Huiriat (FR01) - 2022-04-24 - 1.jpg",
-  "author": "Chabe01",
-  "author_url": "https://commons.wikimedia.org/wiki/User:Chabe01",
+  "source": "https://commons.wikimedia.org/wiki/File:Le_Tholonet_20170805_03.jpg",
+  "title": "File:Le Tholonet 20170805 03.jpg",
+  "author": "Georges Seguin (Okki)",
+  "author_url": "https://commons.wikimedia.org/wiki/User:Okki",
   "license": "CC BY-SA 4.0",
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-  "checked": "2026-10-14",
-  "credit_markdown": "Photo : [Chabe01](https://commons.wikimedia.org/wiki/User:Chabe01), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0), [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Plaques_Lotissement_Ormes_%26_Lotissement_Chaponod_-_Saint-Andr%C3%A9-d%27Huiriat_%28FR01%29_-_2022-04-24_-_1.jpg), recadrée"
+  "checked": "2026-12-27",
+  "credit_markdown": "Photo : [Georges Seguin (Okki)](https://commons.wikimedia.org/wiki/User:Okki), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0), [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Le_Tholonet_20170805_03.jpg), recadrée"
  },
  {
-  "file": "/images-optimized/blog/reglement-lotissement-cahier-des-charges/lotissement-en-construction-vue-aerienne.avif",
+  "file": "/images-optimized/blog/reglement-lotissement-cahier-des-charges/volets-bleus-facade-fuveau.avif",
   "kind": "inline",
-  "source": "https://commons.wikimedia.org/wiki/File:2020_03_07_Vue_a%C3%A9rienne_de_Lanester.jpg",
-  "title": "File:2020 03 07 Vue aérienne de Lanester.jpg",
-  "author": "Loïc LE BAIL",
+  "source": "https://commons.wikimedia.org/wiki/File:Niche_mariale_(Fuveau).jpg",
+  "title": "File:Niche mariale (Fuveau).jpg",
+  "author": "FredSeiller",
   "author_url": "",
-  "license": "CC BY 4.0",
-  "license_url": "https://creativecommons.org/licenses/by/4.0",
-  "checked": "2026-10-14",
-  "credit_markdown": "Photo : Loïc LE BAIL, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0), [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:2020_03_07_Vue_a%C3%A9rienne_de_Lanester.jpg), recadrée"
+  "license": "CC0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0",
+  "checked": "2026-12-27",
+  "credit_markdown": "Photo : FredSeiller, [CC0](https://creativecommons.org/publicdomain/zero/1.0), [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Niche_mariale_%28Fuveau%29.jpg), recadrée"
  },
  {
   "file": "/images-optimized/blog/reglement-lotissement-cahier-des-charges/plan-ancien-lotissement-parcelles-rues.avif",

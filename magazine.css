@@ -1080,3 +1080,21 @@
   .mag .m-table--pile .m-val{font-size:1.4rem}
   .mag--comparatif .m-table--pile :is(th,td):not(:first-child),.mag--dossier .m-table--pile :is(th,td){padding-left:.8rem}
 }
+
+/* ============ 14. PHOTO PLEINE LARGEUR : une grande respiration entre deux chapitres (place « pleine ») ============ */
+.m-scene{position:relative;z-index:1;margin-block:clamp(3.5rem,7vw,6rem);background:var(--fond)}
+.m-scene .m-photo{margin:0}
+.mag .m-scene .m-photo img{width:100%;height:clamp(24rem,46vw,44rem);aspect-ratio:auto;object-fit:cover;border:0;border-radius:0;padding:0}
+.mag .m-scene figcaption{width:var(--w);max-width:none;margin:.9rem auto 0;padding:0;border:0;background:none}
+.mag .m-scene figcaption>span{max-width:44rem}
+.mag--dossier .m-scene{margin-block:0}
+.mag--dossier .m-scene img{border-block:var(--trait)}
+.mag--dossier .m-scene figcaption{margin-bottom:clamp(2.5rem,5vw,4rem)}
+.mag--chiffres .m-scene{margin-right:calc((100vw - var(--w))/-2)}
+.mag--chiffres .m-scene figcaption{width:auto;padding-right:calc((100vw - var(--w))/2)}
+@media (min-width:64rem){.m-paire:not(.m-paire--arche){grid-template-columns:minmax(0,1fr) minmax(0,1.06fr)}}
+@media (max-width:39.99rem){
+  .mag .m-scene .m-photo img{height:min(118vw,34rem)}
+  .mag--chiffres .m-scene{margin-inline:calc(-1*var(--g))}
+  .mag--chiffres .m-scene figcaption{padding-inline:var(--g)}
+}

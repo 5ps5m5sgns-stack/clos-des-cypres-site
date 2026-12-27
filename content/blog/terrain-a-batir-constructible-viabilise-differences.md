@@ -13,6 +13,7 @@ og_image: /images-optimized/hero-aerial-villas-golden-hour-og-1200x630.jpg
 related: verifier-avant-dacheter-terrain-biver-gardanne, certificat-d-urbanisme-terrain-a-batir, viabilisation-terrain-raccordements
 draft: false
 format: comparatif
+photos: vignes-oliviers-cassis-terre-agricole=pleine@50% 70%
 ---
 
 **Terrain à bâtir, constructible, viabilisé** : trois mots que les annonces mêlent sans qu'ils disent la même chose. « Constructible » renvoie aux règles d'urbanisme, « à bâtir » est d'abord une notion fiscale, « viabilisé » parle des réseaux. En lotissement, le lot doit être constructible, viabilisé et borné, comme les huit [terrains à bâtir de Biver](/terrain-a-batir-gardanne) ; ailleurs, chaque point se vérifie.
@@ -76,7 +77,7 @@ Les zones A et N sont inconstructibles par principe, avec des exceptions comme l
 
 En droit fiscal, les terrains à bâtir sont « les terrains sur lesquels des constructions peuvent être autorisées en application d'un plan local d'urbanisme, d'un autre document d'urbanisme en tenant lieu, d'une carte communale ou de l'article L. 111-3 du code de l'urbanisme » (CGI, art. 257, I, 2°, 1°). Cette définition joue sur la TVA : la vente par un particulier n'y est pas soumise, celle par un professionnel l'est ([impots.gouv.fr](https://www.impots.gouv.fr/particulier/achat-dun-immeuble-batir)). Votre notaire chiffre le régime avant la promesse ; voir [frais de notaire d'un terrain à bâtir](/blog/frais-de-notaire-terrain-a-batir/).
 
-![Panneau blanc peint à la main indiquant « À vendre, terrain à bâtir, à 100 ml », avec des flèches rouges, planté dans l'herbe](/images-optimized/blog/terrain-a-batir-constructible-viabilise-differences/panneau-terrain-a-batir-a-vendre.avif "Illustration : un panneau « terrain à bâtir » dans l'Ain. Une annonce ne dit rien du zonage ni des réseaux. § Photo : [Chabe01](https://commons.wikimedia.org/wiki/User:Chabe01), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0), [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Panneau_Terrain_Vendre_Clos_Champs_-_Saint-Cyr-sur-Menthon_%28FR01%29_-_2020-11-12_-_2.jpg), recadrée"){1200x800}
+![Rangs de vigne et gros oliviers au premier plan, avec des maisons éparses et des falaises boisées au fond](/images-optimized/blog/terrain-a-batir-constructible-viabilise-differences/vignes-oliviers-cassis-terre-agricole.avif "Illustration : vignes et oliviers près de Cassis (Bouches-du-Rhône). Une terre cultivée n'est pas un terrain à bâtir du seul fait qu'elle est à vendre. § Photo : [sergei.gussev](https://www.flickr.com/photos/sergeigussev/), [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/), [Flickr](https://www.flickr.com/photos/sergeigussev/53365966559/), recadrée"){1600x1067}
 
 Dans une annonce, « terrain à bâtir » désigne simplement un terrain destiné à une maison : les notaires le définissent comme « un bien sur lequel une construction peut être autorisée » ([notaires.fr](https://www.notaires.fr/fr/article/la-vente-dun-terrain-batir)).
 
@@ -94,7 +95,7 @@ Huit terrains libres de constructeur, proposés par l'aménageur PONTHIEU DH à 
 
 Selon Service-Public, un terrain viabilisé est « raccordable aux voiries et aux réseaux divers (eau potable, assainissement, électricité, téléphone) ». Le code de l'urbanisme emploie d'autres mots : il permet d'exiger « tous travaux nécessaires à la viabilité et à l'équipement » (art. L. 332-15) et interdit d'accorder le permis si des travaux sur les réseaux publics sont nécessaires sans que l'on sache dans quel délai ni par qui ils seront exécutés (art. L. 111-11). Un terrain constructible n'est donc pas nécessairement viabilisé, et ces travaux peuvent coûter cher (notaires.fr).
 
-![Rue d'un lotissement bordée de haies, avec lampadaires, plaque de regard et petit local en béton](/images-optimized/blog/terrain-a-batir-constructible-viabilise-differences/voie-lotissement-reseaux-regard.avif "Illustration : rue d'un lotissement dans l'Ain (Biziat), avec éclairage public et plaque de regard. § Photo : [Chabe01](https://commons.wikimedia.org/wiki/User:Chabe01), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0), [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Lotissement_Acacias_Biziat_1.jpg), recadrée"){1200x800}
+![Rue refaite à neuf avec trottoirs clairs, jeunes arbres et lampadaire, entre des maisons de pierre et de grands pins](/images-optimized/blog/terrain-a-batir-constructible-viabilise-differences/rue-eclairage-trottoirs-lambesc.avif "Illustration : une entrée de ville réaménagée à Lambesc (Bouches-du-Rhône). Voirie et éclairage se voient ; l'eau, l'électricité et l'assainissement se vérifient sur plan. § Photo : Mairie de Lambesc, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0), [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Entr%C3%A9e_de_ville_Lambesc.jpg), recadrée"){1600x1067}
 
 Tableau : Eau, électricité, tout-à-l'égout, fibre : ce que « viabilisé » recouvre
 

@@ -1,26 +1,26 @@
 [
  {
-  "file": "/images-optimized/blog/permis-de-construire-maison-individuelle-dossier/couverture.avif",
+  "file": "/images-optimized/blog/permis-de-construire-maison-individuelle-dossier/ouverture-plan-de-maison-permis-de-construire.avif",
   "kind": "cover",
-  "source": "https://commons.wikimedia.org/wiki/File:PC_RaB_panneau.JPG",
-  "title": "File:PC RaB panneau.JPG",
-  "author": "PC RaB",
-  "author_url": "",
-  "license": "CC BY-SA 3.0",
-  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
-  "checked": "2026-10-29",
-  "credit_markdown": "Photo : PC RaB, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0), [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:PC_RaB_panneau.JPG), recadrée"
+  "source": "https://www.flickr.com/photos/opengridscheduler/36863097644/",
+  "title": "Floor plan",
+  "author": "Open Grid Scheduler / Grid Engine",
+  "author_url": "https://www.flickr.com/photos/opengridscheduler/",
+  "license": "CC0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "checked": "2026-12-27",
+  "credit_markdown": "Photo : [Open Grid Scheduler / Grid Engine](https://www.flickr.com/photos/opengridscheduler/), [CC0](https://creativecommons.org/publicdomain/zero/1.0/), [Flickr](https://www.flickr.com/photos/opengridscheduler/36863097644/), recadrée"
  },
  {
-  "file": "/images-optimized/blog/permis-de-construire-maison-individuelle-dossier/panneau-chantier-pavillons-permis.avif",
+  "file": "/images-optimized/blog/permis-de-construire-maison-individuelle-dossier/ruelle-facades-voisines-cabries.avif",
   "kind": "inline",
-  "source": "https://commons.wikimedia.org/wiki/File:Lotissement_12_Pavillons_Locatifs_Route_Bief_-_Saint-Jean-sur-Veyle_(FR01)_-_2020-11-18_-_1.jpg",
-  "title": "File:Lotissement 12 Pavillons Locatifs Route Bief - Saint-Jean-sur-Veyle (FR01) - 2020-11-18 - 1.jpg",
-  "author": "Chabe01",
-  "author_url": "https://commons.wikimedia.org/wiki/User:Chabe01",
+  "source": "https://commons.wikimedia.org/wiki/File:Cabri%C3%A8s_Un_coin_du_vieux_village.jpg",
+  "title": "File:Cabriès Un coin du vieux village.jpg",
+  "author": "René Hourdry",
+  "author_url": "https://commons.wikimedia.org/wiki/User:Renhour48",
   "license": "CC BY-SA 4.0",
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-  "checked": "2026-10-29",
-  "credit_markdown": "Photo : [Chabe01](https://commons.wikimedia.org/wiki/User:Chabe01), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0), [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Lotissement_12_Pavillons_Locatifs_Route_Bief_-_Saint-Jean-sur-Veyle_%28FR01%29_-_2020-11-18_-_1.jpg), recadrée"
+  "checked": "2026-12-27",
+  "credit_markdown": "Photo : [René Hourdry](https://commons.wikimedia.org/wiki/User:Renhour48), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0), [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Cabri%C3%A8s_Un_coin_du_vieux_village.jpg), recadrée"
  }
 ]

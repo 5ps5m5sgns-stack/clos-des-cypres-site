@@ -12,7 +12,7 @@ Champs du front matter (tous facultatifs) :
   emprunts:  ancre-du-chapitre=article/nom, …    photo d'un autre article reprise ici, légende et crédit compris
   photos:    nom=place@x% y%, nom2=place    place d'une photo du texte (nom du fichier sans extension)
 
-Places admises : bord-droit, bord-gauche, bande, encadree, arche, large. Sans indication, elles alternent toutes seules.
+Places admises : bord-droit, bord-gauche, bande, encadree, arche, large, pleine (d'un bord à l'autre de l'écran, entre deux chapitres). Sans indication, elles alternent toutes seules.
 """
 from __future__ import annotations
 
@@ -22,7 +22,7 @@ import re
 FORMATS = ("recit", "balade", "dossier", "chiffres", "comparatif", "repertoire")
 OUVERTURES = {"recit": ("a",), "balade": ("a", "b"), "dossier": ("a", "b", "c"), "chiffres": ("a", "b"),
               "comparatif": ("a", "b", "c"), "repertoire": ("a", "b")}
-PLACES = ("bord-droit", "bord-gauche", "bande", "encadree", "arche", "large")
+PLACES = ("bord-droit", "bord-gauche", "bande", "encadree", "arche", "large", "pleine")
 # Ordre dans lequel les photos du texte se placent quand le front matter ne dit rien (jamais deux fois de suite la même).
 CYCLES = {
     "recit": ("bord-droit", "encadree", "bande"),
@@ -315,6 +315,13 @@ class Page:
             if fig:
                 k = next((i for i, b in enumerate(ch) if nature(b) == "p" and not texte(b).endswith(":")), 0)
                 ch.insert(k + 1, fig)
+        for ch in self.chapitres:                              # « pleine » : la photo sort du chapitre et le suit, d'un bord à l'autre
+            for i, b in enumerate(ch):
+                nom = re.search(r'<img src="[^"]*/([^"/]+)\.\w+"', b) if nature(b) == "photo" else None
+                place, pos = self.photos.get(nom.group(1), ("", "")) if nom else ("", "")
+                if place == "pleine":
+                    fig = b.replace('class="post-figure"', 'class="m-photo m-photo--pleine"', 1)
+                    ch[i] = '<div class="m-scene">%s</div>' % (fig.replace("<img ", '<img style="object-position:%s" ' % pos, 1) if pos else fig)
         self.faq = self.sources = ""
         for ch in self.chapitres:
             for b in [x for x in ch if nature(x) == "sources"]:
@@ -438,9 +445,11 @@ class Page:
 
     @staticmethod
     def separe(ch):
-        """(titre h2, blocs, bloc d'appel) : l'appel « cta » sort du chapitre pour devenir une bande entre deux chapitres."""
+        """(titre h2, blocs, bloc d'appel) : l'appel « cta » et la photo « pleine » sortent du chapitre."""
         appels = [avec_classe(b, "m-annonce") for b in ch if nature(b) == "appel"]
-        return ch[0], [b for b in ch[1:] if nature(b) != "appel"], "\n".join('<div class="m-bande-annonce">%s</div>' % a for a in appels)
+        scenes = [b for b in ch if nature(b) == "m-scene"]
+        return (ch[0], [b for b in ch[1:] if nature(b) not in ("appel", "m-scene")],
+                "\n".join(scenes + ['<div class="m-bande-annonce">%s</div>' % a for a in appels]))
 
     @staticmethod
     def h2(h, extra=""):

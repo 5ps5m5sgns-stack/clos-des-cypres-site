@@ -17,7 +17,7 @@ image_caption: Illustration : une façade de Saignon (Vaucluse), avec sa fenêtr
 related: haie-arbres-cloture-limite-terrain-distances, bornage-terrain-geometre, surface-terrain-maison-piscine
 draft: false
 format: comparatif
-photos: plan-etage-maison-dessin-architecte-1753=encadree
+photos: plan-etage-maison-dessin-architecte-1753=encadree, cour-volets-vigne-vierge-aix=pleine@60% 20%
 emprunts: avant-de-dessiner-la-maison-la-liste=construire-sa-maison-etapes-du-terrain-aux-cles/plan-etage-maison-dessin-architecte-1753
 ---
 
@@ -59,6 +59,8 @@ Un exemple chiffré : une fenêtre percée dans un mur situé à 1,50 m de la li
 Le balcon est cité dans le texte même de l'article 678, au même titre que la fenêtre. Pour la terrasse, la Cour de cassation applique la même règle : une terrasse ne peut être aménagée en vue du fonds voisin qu'en respectant la distance de l'article 678 (Cour de cassation, 3e chambre civile, 12 novembre 1975, n° 74-11.848).
 
 La conséquence pratique est simple. Avant de dessiner une terrasse, un balcon ou une fenêtre côté voisin, reportez les 1,90 m (vue droite) et les 0,60 m (vue oblique) sur le plan de masse.
+
+![Cour pavée bordée de façades couvertes de vigne vierge, avec des volets clairs à l'étage et une porte bleue en arc](/images-optimized/blog/fenetre-limite-propriete-distances-vues-voisin/cour-volets-vigne-vierge-aix.avif "Illustration : des fenêtres qui donnent sur une cour, à Aix-en-Provence. Ce n'est pas un projet du Clos des Cyprès. § Photo : [Fitindia](https://commons.wikimedia.org/wiki/User:Fitindia), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0), [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:House_in_Aix-en-Provence-2.jpg), recadrée"){1600x1067}
 
 ## Le jour de souffrance : l'exception pour un mur en limite
 

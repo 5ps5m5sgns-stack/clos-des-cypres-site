@@ -3,20 +3,22 @@ title: Clôture à Gardanne : hauteur, PLUi et déclaration préalable
 description: Clôture à Gardanne : 2 m au plus, mur bahut de 1,20 m côté rue, persienne ou grillage, déclaration préalable. Les règles du PLUi du Pays d'Aix.
 slug: cloture-gardanne-regles-plui-declaration-prealable
 date: 2026-12-14
+updated: 2026-12-27
 category: construire-en-provence
 tags: clôture, Gardanne, Biver, PLUi du Pays d'Aix, mur bahut, déclaration préalable, portail, lotissement
 keyword: clôture à Gardanne
-image: /images-optimized/blog/cloture-gardanne-regles-plui-declaration-prealable/couverture.avif
+image: /images-optimized/blog/cloture-gardanne-regles-plui-declaration-prealable/ouverture-mur-cloture-haie-provence.avif
 image_width: 1600
 image_height: 900
-og_image: /images-optimized/blog/cloture-gardanne-regles-plui-declaration-prealable/partage.jpg
-image_credit: Photo : [C.GALATRY](https://commons.wikimedia.org/wiki/User:C.GALATRY), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0), [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:C.GALATRY_Barriol37.jpg), recadrée
-image_alt: Jardin de maison individuelle fermé par un muret bas surmonté d'un grillage vert, avec un olivier et une pelouse derrière
-image_caption: Illustration : un muret surmonté d'un grillage, devant une maison d'un lotissement des années 1970 à Arles (quartier de Barriol). Ce n'est pas le Clos des Cyprès.
+og_image: /images-optimized/blog/cloture-gardanne-regles-plui-declaration-prealable/partage-mur-cloture-haie-provence.jpg
+image_credit: Photo : [François GOGLINS](https://commons.wikimedia.org/wiki/User:Fran%C3%A7ois_GOGLINS), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0), [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Chateauneuf-le-Rouge-FR-13-esplande_%C3%A9glise-01.jpg), recadrée
+image_alt: Mur clair surmonté d'une haute haie de conifères taillée, derrière des massifs plantés et de jeunes arbres, sous un ciel bleu
+image_caption: Illustration : un mur doublé d'une haie, sur une esplanade de Châteauneuf-le-Rouge (Bouches-du-Rhône). Ce n'est pas un projet du Clos des Cyprès.
 related: haie-arbres-cloture-limite-terrain-distances, reglement-lotissement-cahier-des-charges, abri-de-jardin-annexe-declaration-permis-surface, faire-construire-a-gardanne-plui-demarches-delais
 draft: false
 format: dossier
-cadrage: 12% 70%
+photos: mur-de-cloture-pierre-beaurecueil=pleine@50% 40%
+cadrage: 50% 50%
 ---
 
 Pour une **clôture à Gardanne**, Biver compris, le PLUi du Pays d'Aix fixe la hauteur : **2 mètres au plus** au total dans les zones urbaines, et un mur bahut de **1,20 mètre au plus** le long de la rue, surmonté d'un élément ajouré. La déclaration préalable n'est exigée que dans certains cas, mais un mur de 2 mètres ou plus y est toujours soumis. Ces règles valent pour toute parcelle de la commune, y compris les [huit terrains du Clos des Cyprès](/lots), où le règlement du lotissement s'ajoute.
@@ -58,7 +60,7 @@ Les dispositions communes aux zones urbaines (titre IV A, article 5.3) ajoutent 
 
 Le long de la rue, le règlement recommande un mur bahut surmonté d'un élément transparent (grillage, grille ou claustra), doublé d'une haie vive d'espèces locales. Un mur plein n'y est admis que dans des cas précis : voie bruyante classée par arrêté préfectoral, voisinage d'un espace public ou de mobilier urbain, ou homogénéité avec les clôtures voisines.
 
-![Maison basse à toit plat derrière un mur de clôture blanc et un portail coulissant plein, entre deux piliers enduits](/images-optimized/blog/cloture-gardanne-regles-plui-declaration-prealable/portail-plein-piliers-mur-cloture.avif "Illustration : portail plein et piliers enduits devant une maison d'un lotissement d'Arles. Un mur plein le long de la rue n'est admis par le PLUi que dans des cas précis. § Photo : [C.GALATRY](https://commons.wikimedia.org/wiki/User:C.GALATRY), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0), [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:C.GALATRY_Barriol12.jpg), recadrée"){1200x800}
+![Mur de clôture en pierres claires et ocre jointoyées, coiffé d'un couronnement lisse](/images-optimized/blog/cloture-gardanne-regles-plui-declaration-prealable/mur-de-cloture-pierre-beaurecueil.avif "Illustration : un mur de clôture en pierre à Beaurecueil (Bouches-du-Rhône). Un mur plein n'est pas admis partout : la règle dépend de la zone du PLUi. § Photo : [François GOGLINS](https://commons.wikimedia.org/wiki/User:Fran%C3%A7ois_GOGLINS), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0), [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Beaurecueil-FR-13-mur_de_cloture-01.jpg), recadrée"){1600x1067}
 
 ### Une clôture persienne ou un brise-vue est-il autorisé ?
 
@@ -96,7 +98,7 @@ Sur les secteurs inondables repérés au plan 4.2-D du PLUi, les clôtures doive
 
 Le droit civil s'applique aussi. Tout propriétaire peut clore son terrain, mais pas sur une servitude de passage, et sans empêcher l'écoulement naturel des eaux de pluie (code civil, art. 640 et 647, rappelés par Service-Public). Repérez d'abord la limite exacte : voir [le bornage d'un terrain](/blog/bornage-terrain-geometre/).
 
-## Dans un lotissement : le règlement d'abord
+## Clôture en lotissement : le règlement d'abord
 
 Dans un lotissement, la clôture respecte aussi le règlement et le cahier des charges remis à l'achat ([Service-Public](https://www.service-public.gouv.fr/particuliers/vosdroits/F3131)). Ils fixent souvent un modèle commun (hauteur, couleur, haie) et peuvent être plus stricts que le PLUi, jamais plus souples. Le détail est dans [règlement de lotissement et cahier des charges](/blog/reglement-lotissement-cahier-des-charges/).
 
@@ -133,6 +135,15 @@ Le PLUi ne vise pas ces produits par leur nom. Côté rue, il recommande un mur 
 
 ### Quel est le délai d'instruction d'une déclaration préalable de clôture ?
 Un mois à partir du dépôt d'un dossier complet, deux mois en secteur protégé (Service-Public). Si des pièces manquent, la mairie a un mois pour les demander. L'autorisation est valable trois ans.
+
+### Quelle hauteur pour un portail à Gardanne ?
+2,50 mètres au plus, piliers compris (PLUi du Pays d'Aix, titre IV A, article 5.3.2). Des murs pleins sont admis de part et d'autre du portail, sur 2,50 mètres de chaque côté.
+
+### Peut-on construire un mur plein côté rue à Gardanne ?
+Seulement dans des cas précis : voie bruyante classée par arrêté préfectoral, voisinage d'un espace public ou de mobilier urbain, homogénéité avec les clôtures voisines. Sinon, le PLUi limite le mur bahut à 1,20 mètre, sous un élément ajouré : grille, grillage ou claustra.
+
+### Quelles règles de clôture dans un lotissement ?
+Celles du PLUi, plus celles du règlement et du cahier des charges du lotissement. Ces documents fixent souvent la hauteur, la couleur ou la haie, et peuvent être plus stricts que le PLUi, jamais plus souples.
 :::
 
 :::source Sources

@@ -15,6 +15,7 @@ related: budget-terrain-maison-pres-aix-gardanne, frais-de-notaire-terrain-a-bat
 draft: false
 format: chiffres
 ouverture: a
+photos: piscine-terrasse-vue-de-haut=pleine@45% 40%
 ---
 
 La **taxe d'aménagement** se calcule ainsi : surface taxable × valeur forfaitaire × (taux communal + taux départemental). En 2026, hors Île-de-France, la valeur forfaitaire est de **892 € par m²**, avec un abattement de 50 % sur les 100 premiers m² d'une résidence principale. À Gardanne, les taux publiés pour 2026 donnent 6,55 % au total. Cette taxe, due après la construction, n'est pas dans les frais de notaire : elle se prévoit dans le budget. Les huit [terrains libres de constructeur](/lots) du Clos des Cyprès, à Biver, sont à Gardanne ; le plan, la disponibilité et le prix des lots vous sont communiqués lors de notre échange.
@@ -64,6 +65,8 @@ Tableau : Estimation de la taxe d'aménagement à Gardanne en 2026
 | Piscine de 32 m² (8 m sur 4 m) | 32 × 251 € × 6,55 % | environ 526 € |
 
 L'abattement de 50 % ne s'applique qu'aux 100 premiers m² : au-delà, chaque mètre carré est taxé à 892 €. Pour comparer ces montants aux autres postes d'un projet, voir le [budget pour construire une maison près d'Aix-en-Provence](/blog/budget-terrain-maison-pres-aix-gardanne/) ; pour la piscine et ses règles, [quelle surface de terrain pour une maison avec piscine](/blog/surface-terrain-maison-piscine/).
+
+![Petite piscine carrée vue d'en haut, avec une terrasse en pierre claire, une pergola en bois et un jardin planté](/images-optimized/blog/taxe-d-amenagement-maison-calcul/piscine-terrasse-vue-de-haut.avif "Illustration : le jardin de la villa Grevillia, en 2016. Une piscine est taxée sur la surface de son bassin. Ce n'est pas un projet du Clos des Cyprès. § Photo : [thierrytutin](https://www.flickr.com/people/7902428@N08), [CC BY 2.0](https://creativecommons.org/licenses/by/2.0), [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:2016_Grevillia_%2828655527292%29.jpg), recadrée"){1600x1067}
 
 ## Y a-t-il des exonérations de taxe d'aménagement ?
 

@@ -16,7 +16,8 @@ image_caption: Illustration : la remise des clés ouvre la période des garantie
 related: construire-sa-maison-etapes-du-terrain-aux-cles, budget-terrain-maison-pres-aix-gardanne, financer-achat-terrain-a-batir-pret, permis-de-construire-maison-individuelle-dossier, ccmi-contrat-construction-maison-individuelle-paiements-garanties
 draft: false
 format: repertoire
-emprunts: garantie-decennale-biennale-parfait-achevement-quelles-differences=etude-de-sol-terrain-a-batir/fissure-verticale-facade-enduit, assurance-decennale-qui-doit-s-assurer-et-comment-le-verifier=construire-sa-maison-etapes-du-terrain-aux-cles/murs-blocs-charpente-maison-chantier
+emprunts: garantie-decennale-biennale-parfait-achevement-quelles-differences=budget-terrain-maison-pres-aix-gardanne/maison-neuve-mur-pierre-acces, assurance-decennale-qui-doit-s-assurer-et-comment-le-verifier=construire-sa-maison-etapes-du-terrain-aux-cles/murs-parpaings-charpente-pavillon
+photos: maison-neuve-mur-pierre-acces=pleine@50% 60%
 ---
 
 L'**assurance dommages-ouvrage** rembourse les réparations d'un désordre grave de votre maison neuve sans attendre qu'on ait trouvé le responsable ; la **garantie décennale**, elle, oblige les constructeurs à réparer ce désordre pendant dix ans. Les deux partent de la même date : la réception des travaux. Avant de signer avec un constructeur ou un architecte sur l'un des huit [terrains libres de constructeur](/lots) du Clos des Cyprès, à Biver (Gardanne), voici ce que prévoient les textes. Le plan, la disponibilité et le prix des lots vous sont communiqués lors de notre échange avec l'aménageur PONTHIEU DH. Pour le contrat qui impose ces garanties à un constructeur, voir [CCMI : contrat de construction, paiements et garanties](/blog/ccmi-contrat-construction-maison-individuelle-paiements-garanties/).

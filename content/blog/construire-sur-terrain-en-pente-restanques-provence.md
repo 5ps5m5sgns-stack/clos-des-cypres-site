@@ -15,6 +15,7 @@ og_image: /images-optimized/blog/construire-sur-terrain-en-pente-restanques-prov
 related: verifier-avant-dacheter-terrain-biver-gardanne, etude-de-sol-terrain-a-batir, surface-terrain-maison-piscine
 draft: false
 format: recit
+photos: mur-soutenement-pierre-oliviers-menton=pleine@50% 60%
 ---
 
 **Construire sur un terrain en pente en Provence** est courant : la pente joue sur l'implantation, les soutènements, l'accès et l'eau, mais le PLUi du Pays d'Aix ne fixe aucune pente maximale. Voici comment lire une restanque, quelles solutions choisir, quelles règles et quelles études prévoir. À Biver, les [huit lots du Clos des Cyprès](/lots) se jugent un par un, plan à l'appui.
@@ -80,7 +81,7 @@ Les murs de soutènement servent ces quatre solutions : en pierres sèches ou ma
 
 Le PLUi du Pays d'Aix (approuvé le 5 décembre 2024, modification n° 1 approuvée le 15 décembre 2025) ne donne aucune hauteur chiffrée de déblai ou de remblai. L'article 5.1 des dispositions communes aux zones urbaines et à urbaniser pose un principe : les mouvements de terre se limitent « aux stricts besoins techniques de l'implantation des constructions autorisées et de leur accès », sans « émergence de la construction dans le paysage » ni « encaissement ».
 
-![Grand mur de soutènement en maçonnerie, parsemé de plaques en croix, au bord d'une route](/images-optimized/blog/construire-sur-terrain-en-pente-restanques-provence/mur-soutenement-bouches-du-rhone.avif "Illustration : mur de soutènement maçonné au bord d'une route, à Peypin (Bouches-du-Rhône). § Photo : [François GOGLINS](https://commons.wikimedia.org/wiki/User:Fran%C3%A7ois_GOGLINS), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0), [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Peypin-FR-13-mur_de_sout%C3%A8nement_Valdonne_sud-01.jpg), recadrée"){1200x800}
+![Mur de soutènement en pierre claire qui retient une terrasse plantée de vieux oliviers](/images-optimized/blog/construire-sur-terrain-en-pente-restanques-provence/mur-soutenement-pierre-oliviers-menton.avif "Illustration : terrasses d'oliviers et murs de soutènement renforcés au parc du Pian, à Menton (Alpes-Maritimes). § Photo : [Tangopaso](https://commons.wikimedia.org/wiki/User:Tangopaso), [domaine public](https://creativecommons.org/publicdomain/mark/1.0/), [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Terraces_in_parc_du_Pian.jpg), recadrée"){1600x1067}
 
 - **Hauteur de la maison.** Mesurée depuis le terrain naturel (le sol existant au dépôt de la demande, même modifié par des travaux autorisés) si la maison est remblayée ou sans terrassement, depuis le terrain aménagé si elle est creusée : ni remblayer ni creuser ne permet de monter plus haut. En lotissement, demandez à l'aménageur les niveaux actuels du lot.
 - **Formalités.** Un mur de moins de 2 m de hauteur au-dessus du sol est en principe dispensé de formalité, sauf clôture soumise à déclaration (code de l'urbanisme, art. R. 421-2 et R. 421-12). Un déblai ou un remblai de plus de 2 m de hauteur ou de profondeur sur 100 m² ou plus exige une déclaration préalable, sauf s'il est nécessaire à un permis de construire (art. R. 421-23). Dans tous les cas, le PLUi s'applique (art. L. 152-1).

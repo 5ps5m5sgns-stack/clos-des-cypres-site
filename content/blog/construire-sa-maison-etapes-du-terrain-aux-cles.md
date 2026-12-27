@@ -13,7 +13,7 @@ og_image: /images-optimized/villa-piscine-jardin-provencal-og-1200x630.jpg
 related: terrain-libre-de-constructeur-definition, budget-terrain-maison-pres-aix-gardanne, etude-de-sol-terrain-a-batir, taxe-fonciere-maison-neuve-exoneration-declaration-90-jours
 draft: false
 format: dossier
-photos: plan-etage-maison-dessin-architecte-1753=encadree
+photos: plan-etage-maison-dessin-architecte-1753=encadree, charpente-fermettes-maison-neuve=pleine
 ---
 
 Pour **construire sa maison**, comptez neuf étapes : projet et budget, terrain, faisabilité, choix de qui construit, financement, permis de construire, chantier, réception, puis déclaration d'achèvement. Chacune a ses interlocuteurs, ses documents et ses délais, détaillés ici avec les textes officiels. Si vous cherchez un [terrain à bâtir à Gardanne](/terrain-a-batir-gardanne), le Clos des Cyprès propose huit [terrains libres de constructeur](/lots) à Biver.
@@ -138,7 +138,7 @@ Tableau : Versements maximums cumulés selon l'avancement du chantier (CCMI)
 | Équipements, plomberie, menuiserie, chauffage, revêtements extérieurs | 95 % |
 | Réception (solde) | 100 % |
 
-![Fond de fouille d'une maison avec des coffrages de bois posés sur le gravier et un talus de roche à l'arrière](/images-optimized/blog/construire-sa-maison-etapes-du-terrain-aux-cles/fondations-coffrage-maison-chantier.avif "Illustration : fouille et coffrages des fondations d'une maison, Arlington (Massachusetts, États-Unis). § Photo : [Daderot](https://commons.wikimedia.org/wiki/User:Daderot), [CC0](https://creativecommons.org/publicdomain/zero/1.0/deed.en), [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:New_house_foundation_-_Arlington,_MA.jpg), recadrée"){1200x800}
+![Fermettes de charpente en bois clair, vues de près, avec leurs plaques d'assemblage métalliques, sur fond de ciel gris](/images-optimized/blog/construire-sa-maison-etapes-du-terrain-aux-cles/charpente-fermettes-maison-neuve.avif "Illustration : la charpente d'un pavillon en construction à Ablis (Yvelines), en 2012. § Photo : [Lionel Allorge](https://commons.wikimedia.org/wiki/User:Lionel_Allorge), [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0), [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Chantiers_de_pavillons_individuels_%C3%A0_Ablis_en_2012_10.jpg), recadrée"){1600x1067}
 
 ## Combien de temps pour construire une maison ?
 
@@ -146,7 +146,7 @@ Les textes ne fixent pas de durée de chantier. Ils fixent les délais autour du
 
 L'assurance dommages-ouvrage doit être souscrite avant le début des travaux (Service-Public). La déclaration d'ouverture de chantier est adressée à la mairie dès le début des travaux.
 
-![Maison en construction : murs en blocs, échafaudage et charpente en bois posée, sous un ciel blanc](/images-optimized/blog/construire-sa-maison-etapes-du-terrain-aux-cles/murs-blocs-charpente-maison-chantier.avif "Illustration : murs en blocs et charpente d'une maison en construction, Wymondham (Royaume-Uni). § Photo : [Sebastiandoe5](https://commons.wikimedia.org/wiki/User:Sebastiandoe5), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0), [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:New-build_Under_Construction.jpg), recadrée"){1200x800}
+![Pavillon de plain-pied en chantier : murs en blocs de béton gris et charpente de bois à deux pans, sous un ciel bleu](/images-optimized/blog/construire-sa-maison-etapes-du-terrain-aux-cles/murs-parpaings-charpente-pavillon.avif "Illustration : les murs et la charpente d'un pavillon en construction à Ablis (Yvelines), en 2012. § Photo : [Lionel Allorge](https://commons.wikimedia.org/wiki/User:Lionel_Allorge), [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0), [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Chantiers_de_pavillons_individuels_%C3%A0_Ablis_en_2012_08.jpg), recadrée"){1200x800}
 
 ## Réception, levée des réserves, DAACT : comment finir le chantier ?
 

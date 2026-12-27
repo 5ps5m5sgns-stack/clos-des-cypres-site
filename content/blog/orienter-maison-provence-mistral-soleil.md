@@ -84,7 +84,7 @@ L'orientation ne fait pas tout. Les fiches des CAUE des Bouches-du-Rhône et de 
 
 Ces choix comptent aussi pour la réglementation : la RE2020 évalue la conception de la maison et son confort d'été. Voir [ce que change la RE2020 pour une maison individuelle](/blog/re2020-maison-individuelle-ce-qui-change/).
 
-## Où placer la maison sur le terrain ?
+## Implantation de la maison : où la placer sur le terrain ?
 
 La meilleure orientation dépend de l'endroit où l'on entre. La fiche « Bien s'implanter sur sa parcelle » du CAUE 13 distingue trois cas.
 
@@ -138,6 +138,12 @@ Travaillez le plan plutôt que d'écarter le terrain d'emblée : maison en L, s�
 
 ### Peut-on se passer de climatisation en Provence ?
 Personne ne peut le promettre pour toutes les maisons et tous les étés. Selon le CAUE 13, une bonne isolation, une ventilation naturelle maîtrisée et des protections solaires efficaces permettent d'éviter d'y recourir. L'étude thermique de votre projet donnera une réponse plus précise.
+
+### Où mettre la terrasse pour être à l'abri du mistral ?
+Au sud de la maison, adossée à la façade ou dans l'angle d'un plan en L : la maison elle-même coupe le vent. Une haie persistante au nord complète la protection, dans le respect des distances de plantation.
+
+### Une maison orientée à l'ouest est-elle un problème en Provence ?
+L'ouest reçoit le soleil bas de fin de journée, qui passe sous un débord de toit. Prévoyez peu de vitrages de ce côté, ou des protections verticales : volets, brise-soleil orientables, claustra ou arbre.
 :::
 
 :::source Sources

@@ -3,19 +3,22 @@ title: Financer l'achat d'un terrain à bâtir : prêt, apport, PTZ
 description: Financer l'achat d'un terrain à bâtir : prêt terrain seul ou global, apport, déblocage des fonds, PTZ, Action Logement, condition suspensive (règles 2026).
 slug: financer-achat-terrain-a-batir-pret
 date: 2026-10-14
+updated: 2026-12-27
 category: financer-son-projet
 tags: financement, prêt immobilier, PTZ, apport, assurance emprunteur, condition suspensive, CCMI
 keyword: financer l'achat d'un terrain à bâtir
-image: /images-optimized/blog/financer-achat-terrain-a-batir-pret/couverture.avif
+image: /images-optimized/blog/financer-achat-terrain-a-batir-pret/ouverture-terrain-sainte-victoire-beaurecueil.avif
 image_width: 1600
 image_height: 900
-og_image: /images-optimized/blog/financer-achat-terrain-a-batir-pret/partage.jpg
-image_credit: Photo : Département Loire-Atlantique, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0), [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Terrain_d%27un_futur_lotissement_%C3%A0_Ch%C3%A9m%C3%A9r%C3%A9.jpg), recadrée
-image_alt: Vue aérienne d'un grand champ labouré brun, bordé à gauche de jardins potagers et de toits de maisons, et à droite d'une prairie verte
-image_caption: Illustration : vue aérienne d'un terrain destiné à un futur lotissement (Chéméré, Loire-Atlantique). Ce n'est pas le Clos des Cyprès.
+og_image: /images-optimized/blog/financer-achat-terrain-a-batir-pret/partage-terrain-sainte-victoire-beaurecueil.jpg
+image_credit: Photo : Mathieu BROSSAIS, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0), [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Montagne_Sainte-Victoire_depuis_Beaurecueil_en_2017.jpg), recadrée
+image_alt: Grand terrain de terre claire bordé d'arbres et d'une maison, avec la montagne Sainte-Victoire blanche sous un ciel bleu
+image_caption: Illustration : un champ à Beaurecueil, face à la Sainte-Victoire, dans le pays d'Aix. Ce n'est pas un terrain à bâtir ni un lot du Clos des Cyprès.
 related: budget-terrain-maison-pres-aix-gardanne, promesse-de-vente-terrain-lotissement, frais-de-notaire-terrain-a-batir, construire-sa-maison-etapes-du-terrain-aux-cles, ccmi-contrat-construction-maison-individuelle-paiements-garanties
 draft: false
 format: chiffres
+photos: maison-facade-ocre-olivier-tavernes=pleine@50% 45%
+cadrage: 50% 50%
 ---
 
 Pour **financer l'achat d'un terrain à bâtir**, deux montages existent : un prêt « terrain » seul, ou un prêt global qui finance aussi la maison. Dans les deux cas, la banque examine l'apport, le taux d'endettement et, pour la construction, le contrat signé avec le constructeur. Voici les règles officielles au 14/10/2026, sans aucun taux d'intérêt ni prix. Pour les huit [terrains libres de constructeur](/lots) de Biver, à Gardanne, le plan, la disponibilité et le prix sont communiqués lors de l'échange avec l'aménageur PONTHIEU DH.
@@ -44,7 +47,7 @@ Tableau : Prêt « terrain » seul ou prêt global, les points à comparer
 | Limite | La maison reste à financer ensuite | Dossier plus long : contrat de construction attendu |
 | À vérifier | Comment la maison sera financée | Intérêts intercalaires, calendrier de déblocage |
 
-![Maquette en bois d'une maison de banlieue des années 1930, au toit de tuiles rouges, aux murs crépis et aux encadrements de briques, présentée sous vitrine](/images-optimized/blog/financer-achat-terrain-a-batir-pret/maquette-maison-toit-tuiles.avif "Illustration : maquette d'une maison individuelle britannique des années 1930, au Victoria and Albert Museum (Londres). Ce n'est pas un projet du Clos des Cyprès. § Photo : [14GTR](https://commons.wikimedia.org/wiki/User:14GTR), [CC0](https://creativecommons.org/publicdomain/zero/1.0/deed.en), [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Model_of_a_Suburban_House,_V%26A_London.jpg), recadrée"){1200x900}
+![Maison de village à la façade ocre et aux volets verts, avec un olivier au premier plan](/images-optimized/blog/financer-achat-terrain-a-batir-pret/maison-facade-ocre-olivier-tavernes.avif "Illustration : une maison de Tavernes (Var). Un prêt global finance le terrain et la construction de la maison. Ce n'est pas le Clos des Cyprès. § Photo : [Spencer Means](https://www.flickr.com/photos/hunky_punk/), [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/), [Flickr](https://www.flickr.com/photos/hunky_punk/31145641930/), recadrée"){1600x1067}
 
 Sur un terrain [libre de constructeur](/blog/terrain-libre-de-constructeur-definition/), vous choisissez le constructeur ou l'architecte : le prêt global se boucle donc, en général, une fois ce choix fait. Un prêt terrain seul reste possible si la banque l'accepte, sans garantie qu'elle financera ensuite la maison : demandez-lui comment elle envisage les deux étapes.
 
@@ -167,6 +170,15 @@ Un prêt relais avance le produit de la vente d'un logement que vous possédez d
 
 ### Que se passe-t-il si la banque refuse le prêt après la promesse ?
 Si la promesse contient la condition suspensive et que vos démarches sont faites dans les délais, la vente n'a pas lieu et les sommes versées vous sont rendues sans pénalité. Respectez strictement les termes de la condition.
+
+### Quelle durée de crédit pour un terrain et une maison ?
+25 ans au plus selon la règle du HCSF, avec une tolérance de 2 ans de différé d'amortissement quand l'entrée dans le logement est décalée, ce qui peut être le cas d'une construction. Le taux d'effort est limité à 35 %.
+
+### Gardanne est-elle en zone A pour le PTZ ?
+Oui, selon la liste officielle du zonage A/B/C en vigueur depuis le 26 juin 2026 (code INSEE 13041). Le plafond de ressources et le coût pris en compte dépendent de cette zone et du nombre de personnes logées.
+
+### Que sont les intérêts intercalaires ?
+Ce sont les intérêts payés quand la banque débloque le prêt en plusieurs fois, au fil du chantier. Demandez-en le montant estimé et le calendrier avant de signer l'offre de prêt.
 :::
 
 :::source

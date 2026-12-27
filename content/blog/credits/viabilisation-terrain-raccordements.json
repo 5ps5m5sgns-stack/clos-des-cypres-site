@@ -1,15 +1,15 @@
 [
  {
-  "file": "/images-optimized/blog/viabilisation-terrain-raccordements/couverture.avif",
+  "file": "/images-optimized/blog/viabilisation-terrain-raccordements/ouverture-quartiers-aix-sainte-victoire.avif",
   "kind": "cover",
-  "source": "https://commons.wikimedia.org/wiki/File:Calvisson-Viabilisation_de_la_derni%C3%A8re_parcelle-20240329.jpg",
-  "title": "File:Calvisson-Viabilisation de la dernière parcelle-20240329.jpg",
-  "author": "Daniel VILLAFRUELA..",
-  "author_url": "https://commons.wikimedia.org/wiki/User:Daniel_VILLAFRUELA",
-  "license": "CC BY-SA 4.0",
-  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-  "checked": "2026-10-09",
-  "credit_markdown": "Photo : [Daniel VILLAFRUELA..](https://commons.wikimedia.org/wiki/User:Daniel_VILLAFRUELA), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0), [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Calvisson-Viabilisation_de_la_derni%C3%A8re_parcelle-20240329.jpg), recadrée"
+  "source": "https://commons.wikimedia.org/wiki/File:The_hills_above_Aix_en_Provence.jpg",
+  "title": "File:The hills above Aix en Provence.jpg",
+  "author": "FrogsLegs71",
+  "author_url": "",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "checked": "2026-12-27",
+  "credit_markdown": "Photo : FrogsLegs71, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0), [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:The_hills_above_Aix_en_Provence.jpg), recadrée"
  },
  {
   "file": "/images-optimized/blog/viabilisation-terrain-raccordements/tuyaux-regards-assainissement-chantier.avif",
@@ -22,18 +22,6 @@
   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
   "checked": "2026-10-09",
   "credit_markdown": "Photo : [Benoît Prieur](https://www.wikidata.org/wiki/Q42790984), [CC0](https://creativecommons.org/publicdomain/zero/1.0/deed.en), [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Le_Mas_des_Andr%C3%A9s,_travaux_%28novembre_2019%29_-_009.jpg), recadrée"
- },
- {
-  "file": "/images-optimized/blog/viabilisation-terrain-raccordements/boitier-compteur-eau-branchement.avif",
-  "kind": "inline",
-  "source": "https://commons.wikimedia.org/wiki/File:Uncovered_meter_box_in_Avonhead,_Christchurch_2022-10-27.jpg",
-  "title": "File:Uncovered meter box in Avonhead, Christchurch 2022-10-27.jpg",
-  "author": "Thomas Booker (CoderThomasB)",
-  "author_url": "https://commons.wikimedia.org/wiki/User:CoderThomasB",
-  "license": "CC0",
-  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
-  "checked": "2026-10-09",
-  "credit_markdown": "Photo : [Thomas Booker (CoderThomasB)](https://commons.wikimedia.org/wiki/User:CoderThomasB), [CC0](https://creativecommons.org/publicdomain/zero/1.0/deed.en), [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Uncovered_meter_box_in_Avonhead,_Christchurch_2022-10-27.jpg), recadrée"
  },
  {
   "file": "/images-optimized/blog/viabilisation-terrain-raccordements/fibre-optique-fourreau-trancheuse.avif",

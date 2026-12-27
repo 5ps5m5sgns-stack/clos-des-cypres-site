@@ -17,6 +17,7 @@ og_image: /images-optimized/blog/surface-terrain-maison-piscine/partage.jpg
 related: budget-terrain-maison-pres-aix-gardanne, construire-sur-terrain-en-pente-restanques-provence, terrain-libre-de-constructeur-definition, abri-de-jardin-annexe-declaration-permis-surface, fenetre-limite-propriete-distances-vues-voisin, piscine-privee-securite-barriere-alarme-couverture-abri
 draft: false
 format: chiffres
+photos: piscine-jardin-pinede-provence=pleine@50% 70%
 ---
 
 Il n'existe pas de **surface de terrain pour une maison avec piscine** valable partout : un PLU ne peut plus fixer de taille minimale de terrain, ce sont l'emprise au sol, les reculs, la pleine terre et le stationnement de la zone qui bornent le projet. Voici la méthode de calcul, puis les autorisations et la taxe. Les huit [terrains du Clos des Cyprès](/lots) vont de 500 à 1 133 m².
@@ -64,7 +65,7 @@ Sur 800 m², le même programme laisse 540 m² non construits, et 740 m² sur 1 
 
 L'emprise au sol est « la projection verticale du volume de la construction, tous débords et surplombs inclus » (art. R. 420-1 du code de l'urbanisme) : une galerie couverte portée par des piliers y entre, une marquise non. Un PLU peut plafonner l'emprise et la hauteur (art. R. 151-39) et exiger une part minimale de surfaces non imperméabilisées (art. R. 151-43).
 
-![Maison à toit de tuiles et galerie à trois arcs, devant le bord dallé d'une piscine](/images-optimized/blog/surface-terrain-maison-piscine/terrasse-couverte-piscine-bouches-du-rhone.avif "Illustration : maison à galerie couverte et piscine dans les Bouches-du-Rhône. § Photo : [Matti Blume](https://commons.wikimedia.org/wiki/User:MB-one), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.en), [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Pool,_Bouches-du-Rh%C3%B4ne_%28DSC00089%29.jpg), recadrée"){1200x900}
+![Piscine rectangulaire à margelle de pierre dans un jardin clos de haies, devant une colline couverte de pins](/images-optimized/blog/surface-terrain-maison-piscine/piscine-jardin-pinede-provence.avif "Illustration : une piscine et son jardin, au bord d'une pinède de Provence. Sur le terrain, il faut compter le bassin, la plage, les reculs et le jardin. § Photo : [Aurélien Breeden](https://www.flickr.com/photos/aurelienbreeden/), [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/), [Flickr](https://www.flickr.com/photos/aurelienbreeden/10075362583/), recadrée"){1600x1067}
 
 À Gardanne s'applique le PLUi du Pays d'Aix, opposable depuis le 19/12/2024 ([mairie de Gardanne](https://www.ville-gardanne.fr/vivre-a-gardanne/urbanisme/plan-local-durbanisme/)). Dans la version consultée (modification n°1, approuvée le 15/12/2025), chaque zone fixe ses valeurs. Exemples en zone UC :
 

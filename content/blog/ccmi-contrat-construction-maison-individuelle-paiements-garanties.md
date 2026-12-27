@@ -3,6 +3,7 @@ title: CCMI : contrat de construction, paiements et garanties
 description: CCMI : mentions obligatoires, conditions suspensives, rétractation de 10 jours, paiements de 15 % à 95 %, garantie de livraison et pénalités de retard.
 slug: ccmi-contrat-construction-maison-individuelle-paiements-garanties
 date: 2026-11-11
+updated: 2026-12-27
 category: construire-en-provence
 tags: CCMI, contrat de construction de maison individuelle, garantie de livraison, conditions suspensives, calendrier de paiement, rétractation, constructeur, terrain libre de constructeur
 keyword: CCMI
@@ -13,7 +14,8 @@ image_caption: Visualisation illustrative, non contractuelle.
 related: architecte-constructeur-maitre-d-oeuvre-quel-contrat, dommages-ouvrage-garantie-decennale-maison-neuve, terrain-libre-de-constructeur-definition
 draft: false
 format: dossier
-emprunts: calendrier-de-paiement-combien-payer-et-quand=construire-sa-maison-etapes-du-terrain-aux-cles/fondations-coffrage-maison-chantier, reception-de-la-maison-reserves-et-5-consignes=dommages-ouvrage-garantie-decennale-maison-neuve/couverture
+emprunts: appels-de-fonds-d-un-ccmi-combien-payer-et-a-quelle-etape=construire-sa-maison-etapes-du-terrain-aux-cles/charpente-fermettes-maison-neuve, reception-de-la-maison-reserves-et-5-consignes=dommages-ouvrage-garantie-decennale-maison-neuve/couverture
+photos: charpente-fermettes-maison-neuve=pleine
 ---
 
 Le **CCMI**, ou contrat de construction de maison individuelle, est un contrat écrit par lequel un constructeur s'engage sur un **prix forfaitaire**, un **délai** et une **garantie de livraison**. Il se signe avec le plan, la notice descriptive et la notice d'information. Vous disposez de **10 jours** pour vous rétracter, et les paiements suivent l'avancement du chantier : de 15 % à l'ouverture jusqu'à 95 %, le solde étant dû à la réception.
@@ -55,11 +57,11 @@ Le contrat est conclu sous cinq conditions suspensives :
 
 Si ces conditions ne sont pas réunies à la date prévue, et au plus tard à l'ouverture du chantier, le contrat est annulé et les sommes versées vous sont intégralement remboursées (ANIL ; Service-Public). Pour la condition « terrain », voir [la promesse de vente d'un terrain en lotissement](/blog/promesse-de-vente-terrain-lotissement/).
 
-## Rétractation : un délai de 10 jours
+## Délai de rétractation d'un CCMI : 10 jours
 
 Le maître d'ouvrage dispose de **10 jours calendaires** à compter du lendemain de la première présentation de la lettre recommandée qui lui notifie le contrat. Si le dernier jour tombe un week-end, un jour férié ou chômé, le délai est prolongé jusqu'au premier jour ouvrable suivant (Service-Public). Pour renoncer, informez le constructeur avant la fin du délai : les sommes versées à la signature sont alors remboursées intégralement, sans retenue.
 
-## Calendrier de paiement : combien payer, et quand ?
+## Appels de fonds d'un CCMI : combien payer, et à quelle étape ?
 
 Les paiements sont **échelonnés** selon l'avancement des travaux. Pour un CCMI avec fourniture de plan, les versements sont plafonnés ainsi, sommes antérieures incluses.
 
@@ -133,6 +135,15 @@ Oui : le constructeur doit l'avoir souscrite et vous remettre une attestation no
 
 ### Quelle est la pénalité en cas de retard de livraison ?
 Au moins 1/3 000 du prix par jour de retard (Service-Public).
+
+### Quelles sont les étapes de paiement d'un CCMI ?
+15 % au plus à l'ouverture du chantier, 25 % à l'achèvement des fondations, 40 % aux murs, 60 % à la mise hors d'eau, 75 % aux cloisons et à la mise hors d'air, et 95 % à l'achèvement des équipements. Le solde se règle à la réception. Chaque plafond comprend les sommes déjà versées.
+
+### Peut-on signer un CCMI avant d'avoir le terrain ?
+Oui, si une promesse de vente est signée : l'acquisition du terrain est l'une des cinq conditions suspensives du contrat. Si elle ne se réalise pas, le contrat est annulé et les sommes versées sont remboursées (ANIL ; Service-Public).
+
+### Que faire si la maison présente des défauts à la réception ?
+Avec un professionnel à vos côtés, notez les désordres au procès-verbal et consignez jusqu'à 5 % du prix. Sans assistance, vous avez 8 jours après la remise des clés pour les signaler par lettre recommandée (ANIL).
 :::
 
 :::source Sources

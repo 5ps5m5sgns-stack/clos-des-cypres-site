@@ -16,6 +16,7 @@ image_caption: Illustration : l'hôtel de ville de Gardanne. Les demandes d'urba
 related: verifier-avant-dacheter-terrain-biver-gardanne, guide-acheter-terrain-lotissement-gardanne-biver, etude-de-sol-terrain-a-batir
 draft: false
 format: comparatif
+photos: village-ventabren-collines-pays-d-aix=pleine@50% 70%
 ---
 
 Le **certificat d'urbanisme** (CU) est un document gratuit, délivré par la mairie, qui dit quelles règles s'appliquent à un terrain. Le CUa informe ; le CUb indique en plus si votre projet est réalisable. Les deux figent les règles pendant 18 mois, mais aucun ne vaut permis de construire. Pour un terrain à Biver, voyez aussi le [terrain à bâtir à Gardanne](/terrain-a-batir-gardanne).
@@ -144,7 +145,7 @@ Les autres vérifications portent sur les risques, le sol, les réseaux, la pent
 
 Dans un lotissement, vous achetez un lot créé par un permis d'aménager ou par une déclaration préalable. Aux règles du PLUi s'ajoutent, selon les cas, un règlement de lotissement (règles d'urbanisme ou d'architecture) et un cahier des charges (droits et obligations des colotis entre eux). Service-Public recommande de les demander, avec la preuve de l'autorisation du lotissement et le procès-verbal de bornage, et de demander un CU opérationnel pour vérifier la faisabilité du projet ([Service-Public](https://www.service-public.gouv.fr/particuliers/vosdroits/F34339)).
 
-![Géomètre : un tachéomètre sur trépied au-dessus d'un chantier de lotissement, avec des terrassements et des maisons au loin](/images-optimized/blog/certificat-d-urbanisme-terrain-a-batir/geometre-lotissement-en-amenagement.avif "Illustration : appareil de mesure de géomètre sur un lotissement en cours d'aménagement (Australie, 2021). § Photo : Cvstr, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0), [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Total_station_overlooking_a_residential_development.jpg), recadrée"){1200x800}
+![Toits de tuiles et clocher du village de Ventabren, au-dessus d'une plaine de pinèdes et de maisons dispersées](/images-optimized/blog/certificat-d-urbanisme-terrain-a-batir/village-ventabren-collines-pays-d-aix.avif "Illustration : Ventabren (Bouches-du-Rhône), village perché et maisons dispersées dans la pinède. D'une parcelle à l'autre, les règles d'urbanisme peuvent changer. § Photo : [Allie Caulfield](https://www.flickr.com/photos/wm_archiv/), [CC BY 2.0](https://creativecommons.org/licenses/by/2.0), [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Ventabren_village.jpg), recadrée"){1600x1067}
 
 Interrogez donc l'aménageur : il peut indiquer quels documents sont disponibles à ce stade. Questions utiles :
 
