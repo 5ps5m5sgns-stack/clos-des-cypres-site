@@ -29,7 +29,7 @@ Le **budget pour construire une maison près d'Aix-en-Provence** ne se limite pa
 
 ## Que comprend le budget pour construire une maison près d'Aix-en-Provence ?
 
-Le tableau ne donne aucun montant : il indique, pour onze postes, qui paie, quand, et où trouver le chiffre.
+Le tableau ne donne aucun montant : il indique, pour onze postes, qui paie, quand, et où trouver le chiffre. Vous hésitez encore à faire construire ? Le site du 59 Cézanne, autre programme de PONTHIEU DH, compare [la maison et l'appartement à Aix-en-Provence](https://59-cezanne.com/blog/maison-ou-appartement-aix-en-provence).
 
 Tableau : Postes de dépenses, qui paie et quand
 

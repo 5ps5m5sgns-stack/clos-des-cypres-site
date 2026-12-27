@@ -30,7 +30,7 @@ Règles en vigueur au 29/10/2026. Cet article est une information générale, pa
 
 ## RE2020 pour une maison individuelle : de quoi s'agit-il ?
 
-La RE2020 est la réglementation qui fixe les performances énergétiques et environnementales des constructions neuves. Le ministère de la Transition écologique précise qu'elle s'applique aux **maisons individuelles et aux bâtiments d'habitation collectifs depuis le 1er janvier 2022**, aux bureaux et aux écoles primaires et secondaires depuis le 1er juillet 2022, et à d'autres types de bâtiments depuis le 1er mai 2026.
+La RE2020 est la réglementation qui fixe les performances énergétiques et environnementales des constructions neuves. Le ministère de la Transition écologique précise qu'elle s'applique aux **maisons individuelles et aux bâtiments d'habitation collectifs depuis le 1er janvier 2022**, aux bureaux et aux écoles primaires et secondaires depuis le 1er juillet 2022, et à d'autres types de bâtiments depuis le 1er mai 2026. Pour un logement en résidence, voir [la RE2020 dans un appartement neuf](https://59-cezanne.com/blog/re2020-appartement-neuf-aix-en-provence), sur le site du 59 Cézanne, autre programme de PONTHIEU DH.
 
 Elle remplace la RT 2012 pour les logements neufs. Un permis de construire déposé aujourd'hui pour une maison à Biver relève donc de la RE2020. Pour les pièces du dossier, voir [le dossier de permis de construire d'une maison](/blog/permis-de-construire-maison-individuelle-dossier/).
 

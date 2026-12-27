@@ -64,7 +64,7 @@ Le prix, les modalités et le régime fiscal de chaque lot vous sont communiqué
 
 ## Frais de notaire terrain à bâtir : quel taux appliquer en 2026 ?
 
-Tout dépend de qui vend, et, si c'est un professionnel, de la façon dont il a lui-même acquis le terrain.
+Tout dépend de qui vend, et, si c'est un professionnel, de la façon dont il a lui-même acquis le terrain. Pour un logement déjà construit, les règles changent : voir [les frais de notaire dans l'ancien](https://les-armoiries.fr/blog/frais-de-notaire-immeuble-ancien/), sur le site des Armoiries, autre programme de PONTHIEU DH.
 
 Tableau : Le régime des droits selon le vendeur du terrain
 
