@@ -22,14 +22,16 @@ emprunts: architecte-ou-maitre-d-oeuvre-quand-et-pourquoi=construire-sa-maison-e
 cadrage: 50% 50%
 ---
 
-Pour **construire sa maison**, le choix entre **constructeur ou architecte** revient à choisir un contrat. Avec un constructeur de maisons individuelles, vous signez un CCMI : un prix forfaitaire, un délai et une garantie de livraison. Avec un architecte ou un maître d'œuvre, vous signez un contrat de maîtrise d'œuvre : il conçoit et coordonne, mais ne garantit pas les délais. Avec des entreprises séparées, vous signez un contrat par corps de métier. Les huit [terrains libres de constructeur](/lots) du Clos des Cyprès, à Biver (Gardanne), vous laissent choisir parmi ces options. Le plan, la disponibilité et le prix des lots vous sont communiqués lors de notre échange avec l'aménageur PONTHIEU DH.
+Pour **construire sa maison**, le choix entre **constructeur ou architecte** revient à choisir un contrat. Avec un constructeur de maisons individuelles, vous signez un CCMI : un prix forfaitaire, un délai et une garantie de livraison. Avec un architecte ou un maître d'œuvre, vous signez un contrat de maîtrise d'œuvre : il conçoit et coordonne, mais ne garantit pas les délais. Avec des entreprises séparées, vous signez un contrat par corps de métier. Au-delà de 150 m² de surface de plancher, l'architecte est obligatoire pour établir les plans.
+
+Les huit [terrains libres de constructeur](/lots) du Clos des Cyprès, à Biver (Gardanne), vous laissent choisir parmi ces options. Le plan, la disponibilité et le prix des lots vous sont communiqués lors de notre échange avec l'aménageur PONTHIEU DH.
 
 Règles en vigueur au 29/10/2026. Cet article est une information générale, pas un conseil juridique : faites relire votre contrat avant de le signer.
 
 :::callout L'essentiel
 - Service-Public distingue **quatre contrats** pour construire : le CCMI, la vente en l'état futur d'achèvement (VEFA), le contrat de maîtrise d'œuvre et le contrat d'entreprise. Sur un terrain que vous achetez seul, trois contrats comptent : le CCMI, la maîtrise d'œuvre et les entreprises séparées.
 - Le **CCMI** est obligatoire quand un constructeur réalise la maison complète, ou au moins le gros œuvre, la mise hors d'eau et la mise hors d'air.
-- Seul le **CCMI** impose la **garantie de livraison** et un prix ferme.
+- Seul le **CCMI** impose la **garantie de livraison** et un prix forfaitaire, révisable uniquement si le contrat le prévoit.
 - Au-delà de **150 m²** de surface de plancher, les plans doivent être établis par un architecte.
 - Aucun prix ici : demandez des devis comparables, avec la même notice descriptive.
 :::
@@ -43,7 +45,7 @@ Tableau : Les contrats pour construire une maison sur son propre terrain
 | Critère | CCMI (constructeur) | Maîtrise d'œuvre (architecte, maître d'œuvre) | Contrats d'entreprise (un par métier) |
 |:--------|:--------------------|:----------------------------------------------|:--------------------------------------|
 | Qui fait quoi | Le constructeur réalise la maison | Le professionnel conçoit la maison et coordonne les entreprises, sans construire | Chaque entreprise réalise son lot : maçon, couvreur, plombier... |
-| Prix | Forfaitaire, TTC et définitif | Honoraires du maître d'œuvre, plus les entreprises | Un prix par entreprise |
+| Prix | Forfaitaire, TTC et définitif ; révision possible seulement si le contrat la prévoit, selon l'index BT 01 | Honoraires du maître d'œuvre, plus les entreprises | Un prix par entreprise |
 | Délais | Fixés au contrat, avec pénalités de retard | Non garantis : ils dépendent des entreprises | Un délai par entreprise |
 | Garantie de livraison | Obligatoire | Aucune garantie légale équivalente | Aucune garantie légale équivalente |
 | Rétractation | 10 jours calendaires, par lettre recommandée | 14 jours seulement pour une vente à distance ou hors établissement | 14 jours seulement pour une vente à distance ou hors établissement |
@@ -68,7 +70,9 @@ Un CCMI ne dispense pas des assurances : voir [dommages-ouvrage et garantie déc
 
 **Le seuil.** Pour un projet de plus de 150 m² de surface de plancher, les plans doivent être établis par un architecte ; en dessous, c'est facultatif pour un particulier (Service-Public, page vérifiée le 13/02/2026).
 
-**Ce que couvre la maîtrise d'œuvre.** Le contrat peut comprendre les plans, le dossier de permis ([les pièces à fournir](/blog/permis-de-construire-maison-individuelle-dossier/)), le choix des entreprises et l'assistance à la réception. Il doit être écrit. Le professionnel **ne garantit pas les délais de construction**, qui dépendent des entreprises (Service-Public).
+**Ce que couvre la maîtrise d'œuvre.** Le contrat peut comprendre les plans, le dossier de permis ([les pièces à fournir](/blog/permis-de-construire-maison-individuelle-dossier/)), le choix des entreprises et l'assistance à la réception. Il doit être écrit. Le professionnel **ne garantit pas les délais de construction**, qui dépendent des entreprises ; il établit en revanche un planning des travaux, signé par chaque entreprise (Service-Public).
+
+**Ce qu'il faut faire écrire sur le prix.** Le contrat peut fixer un montant maximum pour l'opération et prévoir sa résiliation aux torts du maître d'œuvre si le coût définitif le dépasse (Service-Public). C'est le point à négocier si le budget est votre première crainte. Demandez aussi comment le projet répondra à la [RE2020 pour une maison individuelle](/blog/re2020-maison-individuelle-ce-qui-change/) et comment il tiendra compte du soleil et du mistral ([orienter sa maison en Provence](/blog/orienter-maison-provence-mistral-soleil/)).
 
 **Ce que vous prenez en charge.** C'est vous, maître d'ouvrage, qui signez les contrats avec les entreprises et qui souscrivez l'assurance dommages-ouvrage. Chaque entreprise doit sa propre assurance décennale.
 
@@ -103,8 +107,8 @@ Huit terrains à bâtir libres de constructeur à Biver, de 500 à 1 133 m². Le
 ## Questions fréquentes
 
 :::faq
-### Faut-il un architecte pour construire une maison ?
-Pas pour un projet de 150 m² de surface de plancher ou moins, où le recours à un architecte est facultatif pour un particulier. Au-delà de 150 m², les plans doivent être établis par un architecte (Service-Public).
+### À partir de quelle surface un architecte est-il obligatoire ?
+Au-delà de 150 m² de surface de plancher : les plans doivent alors être établis par un architecte. En dessous, c'est facultatif pour un particulier qui construit pour lui-même (Service-Public, page vérifiée le 07/09/2026). Pour un agrandissement, c'est la surface totale après travaux qui compte.
 
 ### Quelle différence entre un constructeur et un architecte ?
 Le constructeur réalise la maison dans le cadre d'un CCMI, avec prix, délai et garantie de livraison. L'architecte ou le maître d'œuvre conçoit et coordonne sans construire, et ne garantit pas les délais.
@@ -121,14 +125,14 @@ Pas de garantie de livraison légale équivalente à celle du CCMI : le maître 
 ### Quelle assurance faut-il avec un architecte ?
 Chaque entreprise doit son assurance décennale ; vous souscrivez l'assurance dommages-ouvrage avant l'ouverture du chantier (Service-Public).
 
-### À partir de quelle surface un architecte est-il obligatoire ?
-Au-delà de 150 m² de surface de plancher : les plans doivent alors être établis par un architecte. En dessous, c'est facultatif pour un particulier (Service-Public, page vérifiée le 13/02/2026).
+### Peut-on faire dessiner sa maison par un architecte et signer un CCMI ?
+Oui. Le CCMI existe aussi sans fourniture de plan : vous apportez les plans, et le constructeur se charge au moins du gros œuvre, de la mise hors d'eau et hors d'air. Le prix, les pénalités de retard et la garantie de livraison restent encadrés (Service-Public). Un constructeur peut aussi vous diriger lui-même vers un architecte.
 
 ### Peut-on choisir librement son constructeur en lotissement ?
 Oui, si le terrain est vendu libre de constructeur : vous achetez d'abord le lot, puis vous choisissez un constructeur, un architecte ou des entreprises séparées. C'est le cas des huit lots du Clos des Cyprès, à Biver.
 :::
 
 :::source Sources
-- Service-Public, consultés le 29/10/2026 : [Construire sa maison : quel contrat passer avec un professionnel ?](https://www.service-public.gouv.fr/particuliers/vosdroits/F34554) (vérifié le 10/07/2026) ; [Permis de construire pour une maison individuelle](https://www.service-public.gouv.fr/particuliers/vosdroits/F1986) (vérifié le 13/02/2026) ; [Garantie de livraison d'une maison individuelle](https://www.service-public.gouv.fr/particuliers/vosdroits/F34253) (vérifié le 12/12/2025) ; [Assurance dommages-ouvrage](https://www.service-public.gouv.fr/particuliers/vosdroits/F2032) (vérifié le 17/09/2026).
+- Service-Public, consultés le 29/10/2026 : [Construire sa maison : quel contrat passer avec un professionnel ?](https://www.service-public.gouv.fr/particuliers/vosdroits/F34554) (vérifié le 10/07/2026) ; [Permis de construire pour une maison individuelle](https://www.service-public.gouv.fr/particuliers/vosdroits/F1986) (vérifié le 13/02/2026) ; [Faire appel à un architecte](https://www.service-public.gouv.fr/particuliers/vosdroits/F20568) (vérifié le 07/09/2026, consulté le 27/12/2026) ; [Garantie de livraison d'une maison individuelle](https://www.service-public.gouv.fr/particuliers/vosdroits/F34253) (vérifié le 12/12/2025) ; [Assurance dommages-ouvrage](https://www.service-public.gouv.fr/particuliers/vosdroits/F2032) (vérifié le 17/09/2026).
 - Code de la construction et de l'habitation, art. L. 231-1 à L. 231-13 (CCMI avec fourniture de plan) et L. 232-1 à L. 232-2 (sans fourniture de plan), tels que cités par Service-Public ; texte à consulter sur [Légifrance](https://www.legifrance.gouv.fr/).
 :::

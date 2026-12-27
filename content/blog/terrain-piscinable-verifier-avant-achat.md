@@ -1,6 +1,6 @@
 ---
-title: Terrain piscinable : ce qu'il faut vérifier avant d'acheter
-description: Terrain piscinable : PLU, pleine terre, reculs, sol argileux, zone inondable, accès, eau et vidange. La liste à vérifier avant d'acheter un terrain.
+title: Terrain piscinable : comment savoir avant d'acheter ?
+description: Terrain piscinable ou pas ? Comment le savoir avant d'acheter : PLU, pleine terre, reculs, sol argileux, zone inondable, accès, eau et vidange.
 slug: terrain-piscinable-verifier-avant-achat
 date: 2026-12-14
 updated: 2026-12-27
@@ -22,7 +22,7 @@ photos: piscine-terrasse-vue-de-haut=pleine@45% 40%
 cadrage: 50% 62%
 ---
 
-Un **terrain piscinable** est un terrain sur lequel une piscine pourra être autorisée et construite sans mauvaise surprise. L'expression est commerciale : aucun texte ne la définit, et une annonce qui l'emploie ne garantit rien. Cinq points décident : les règles du PLU, la place disponible, le sol, les risques et l'eau. Pour un projet à Biver, la méthode s'applique aux [huit terrains du Clos des Cyprès](/lots) comme à tout autre [terrain à bâtir à Gardanne](/terrain-a-batir-gardanne).
+Un **terrain piscinable** est un terrain sur lequel une piscine pourra être autorisée et construite sans mauvaise surprise. L'expression est commerciale : aucun texte ne la définit, et une annonce qui l'emploie ne garantit rien. Pour savoir si un terrain est piscinable, vérifiez cinq points : les règles du PLU, la place disponible, le sol, les risques et l'eau. Pour un projet à Biver, la méthode s'applique aux [huit terrains du Clos des Cyprès](/lots) comme à tout autre [terrain à bâtir à Gardanne](/terrain-a-batir-gardanne).
 
 Les règles locales citées sont celles du PLUi du Pays d'Aix (modification n° 1 approuvée le 15/12/2025), lues le 14/12/2026. Cet article est une information générale : le service urbanisme de la mairie et votre pisciniste restent les interlocuteurs pour votre projet.
 
@@ -36,12 +36,12 @@ Les règles locales citées sont celles du PLUi du Pays d'Aix (modification n° 
 
 ## Comment savoir si un terrain est piscinable ?
 
-Un terrain est piscinable si le règlement d'urbanisme admet un bassin à l'endroit prévu, et si le sol, les risques et l'accès le permettent. Pour savoir si le vôtre l'est ou pas, lisez le PLU, placez le bassin sur le plan, puis demandez à la mairie un certificat d'urbanisme opérationnel pour ce projet.
+Un terrain est piscinable si le règlement d'urbanisme admet un bassin à l'endroit prévu, et si le sol, les risques et l'accès le permettent. Pour savoir si le vôtre l'est ou pas, lisez le PLU, placez le bassin sur le plan, puis demandez à la mairie un [certificat d'urbanisme opérationnel](/blog/certificat-d-urbanisme-terrain-a-batir/) pour ce projet.
 
 Avant de signer, suivez cette liste :
 
 1. **Lire le règlement de la zone** : recul, pleine terre, hauteur d'un abri.
-2. **Dessiner le bassin sur le plan** avec la maison, la terrasse et la pleine terre restante.
+2. **Dessiner le bassin sur le plan** avec la maison, la terrasse et la pleine terre restante. Le soleil et le vent comptent aussi : voir [orienter sa maison en Provence](/blog/orienter-maison-provence-mistral-soleil/).
 3. **Lire l'état des risques** : zone inondable, argiles, mines, feu de forêt.
 4. **Demander l'étude de sol** et faire intégrer la piscine à la G2.
 5. **Vérifier l'accès des engins** jusqu'à l'emplacement prévu.
@@ -116,11 +116,11 @@ Si vous n'avez pas encore acheté et que la piscine est décisive, parlez-en au 
 ## Questions fréquentes
 
 :::faq
-### Que veut dire « terrain piscinable » ?
-Ce n'est pas une notion juridique : l'expression signifie qu'une piscine semble possible sur le terrain. Seuls le règlement d'urbanisme de la zone, l'état des risques, le sol et la place disponible permettent de le confirmer. Une annonce qui l'emploie n'engage pas l'urbanisme ; demandez un certificat d'urbanisme ou interrogez le service urbanisme.
+### Piscinable : quelle est la définition ?
+« Piscinable » n'est pas une notion juridique : l'expression « terrain piscinable » signifie qu'une piscine semble possible sur le terrain. Seuls le règlement d'urbanisme de la zone, l'état des risques, le sol et la place disponible permettent de le confirmer. Une annonce qui l'emploie n'engage pas l'urbanisme ; demandez un certificat d'urbanisme ou interrogez le service urbanisme.
 
 ### Une piscine compte-t-elle dans l'emprise au sol ?
-Dans le PLUi du Pays d'Aix, le bassin d'une piscine non couverte n'est pas constitutif d'emprise au sol. En revanche, il n'entre pas dans les espaces libres ni dans la pleine terre : il réduit la part de terrain qui peut compter dans le minimum de pleine terre, 20 % ou 30 % selon le secteur en zone UD.
+Cela dépend de la définition du PLU. Dans le PLUi du Pays d'Aix, le bassin d'une piscine non couverte n'est pas constitutif d'emprise au sol. En revanche, il n'entre pas dans les espaces libres ni dans la pleine terre : il réduit la part de terrain qui peut compter dans le minimum de pleine terre, 20 % ou 30 % selon le secteur en zone UD.
 
 ### Peut-on faire une piscine en zone inondable ?
 Dans les secteurs inondables repérés par le PLUi du Pays d'Aix, une piscine est autorisée à condition qu'un dispositif permanent de balisage soit mis en place. Un plan de prévention des risques peut ajouter ses propres règles : la plus contraignante s'applique. Lisez l'état des risques de la parcelle.

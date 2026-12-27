@@ -21,7 +21,7 @@ photos: allee-de-platanes-le-tholonet=pleine@50% 70%
 cadrage: 45% 60%
 ---
 
-Le **règlement de lotissement** fixe des règles de construction propres à un lotissement : implantation, hauteur, aspect, clôtures, plantations. Il se distingue du **cahier des charges**, un contrat entre les propriétaires de lots (les colotis), et du **PLUi**, le document d'urbanisme de tout le territoire. Les trois s'additionnent : le règlement devient caduc dix ans après l'autorisation du lotissement si un PLU le couvre, le cahier des charges continue de lier les colotis. Ce guide vaut pour tout lotissement, dont les huit [lots libres de constructeur du Clos des Cyprès](/lots), à Biver. Pour les plantations, les clôtures, les fenêtres et les annexes, voir [haie en limite de propriété](/blog/haie-arbres-cloture-limite-terrain-distances/), [les distances de vue](/blog/fenetre-limite-propriete-distances-vues-voisin/) et [abri de jardin et annexe](/blog/abri-de-jardin-annexe-declaration-permis-surface/).
+Le **règlement de lotissement** fixe des règles de construction propres à un lotissement : implantation, hauteur, aspect, clôtures, plantations. Il se distingue du **cahier des charges**, un contrat entre les propriétaires de lots (les colotis), et du **PLUi**, le document d'urbanisme de tout le territoire. Les trois s'additionnent : le règlement devient caduc dix ans après l'autorisation du lotissement si un PLU le couvre, le cahier des charges continue de lier les colotis. Ce guide vaut pour tout lotissement, dont les huit [lots libres de constructeur du Clos des Cyprès](/lots), à Biver. Pour les plantations, les clôtures, les fenêtres et les annexes, voir [haie en limite de propriété](/blog/haie-arbres-cloture-limite-terrain-distances/), [clôture à Gardanne](/blog/cloture-gardanne-regles-plui-declaration-prealable/), [les distances de vue](/blog/fenetre-limite-propriete-distances-vues-voisin/) et [abri de jardin et annexe](/blog/abri-de-jardin-annexe-declaration-permis-surface/).
 
 Règles en vigueur au 14/10/2026. Information générale, pas un conseil juridique : le notaire reste l'interlocuteur pour votre dossier. Les mots techniques sont définis dans le [lexique du terrain à bâtir et de la construction](/blog/lexique-terrain-a-batir-construction-maison/).
 
@@ -55,7 +55,7 @@ C'est un document **facultatif** : le lotisseur n'est pas tenu d'en prévoir un 
 
 Le lotisseur doit vous communiquer le permis d'aménager et, s'il y a lieu, le cahier des charges avant la signature, puis les remettre à la promesse ou à l'acte (art. L. 442-7).
 
-Une garantie protège l'acheteur : dès la délivrance du permis d'aménager et jusqu'à cinq ans après l'achèvement des travaux d'aménagement, le permis de construire ne peut être refusé sur le fondement de dispositions d'urbanisme nouvelles intervenues depuis le permis d'aménager, sauf modification des documents du lotissement (art. L. 442-14 ; Conseil d'État, 21 octobre 2026). Le [certificat d'urbanisme](/blog/certificat-d-urbanisme-terrain-a-batir/) précise les règles applicables à votre lot.
+Une garantie protège l'acheteur : dès la délivrance du permis d'aménager et jusqu'à cinq ans après l'achèvement des travaux d'aménagement, le permis de construire ne peut être refusé sur le fondement de dispositions d'urbanisme nouvelles intervenues depuis le permis d'aménager, sauf modification des documents du lotissement (art. L. 442-14 ; Conseil d'État, 21 octobre 2026). Le [certificat d'urbanisme](/blog/certificat-d-urbanisme-terrain-a-batir/) précise les règles applicables à votre lot, et l'article sur le [permis de construire en lotissement avant la livraison](/blog/permis-de-construire-lotissement-avant-livraison/) explique quand déposer votre demande.
 
 ![Plan ancien sur papier rose d'un lotissement en parcelles alignées le long de rues, avec la Marne au nord et le titre « Plan du parc de Charentonneau »](/images-optimized/blog/reglement-lotissement-cahier-des-charges/plan-ancien-lotissement-parcelles-rues.avif "Illustration : plan ancien de vente en détail d'un lotissement à Charentonneau (Maisons-Alfort, Val-de-Marne). Ce n'est pas le plan du Clos des Cyprès. § Plan : E. Garciot, domaine public, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Plan_du_parc_de_Charentonneau_indiquant_le_lotissement_pour_la_vente_en_d%C3%A9tail_-_dress%C3%A9_par_E._Garciot..._-_btv1b53006841d_%281_of_2%29.jpg), recadré"){1200x900}
 
@@ -75,7 +75,13 @@ Selon l'article L. 442-9 du code de l'urbanisme (version en vigueur depuis le 28
 2. **Il n'y a plus de demande de maintien.** Avant la loi ALUR du 24 mars 2014, les colotis pouvaient demander le maintien des règles. Le texte à jour ne le prévoit plus : son deuxième alinéa indique que les règles dont une majorité de colotis avait demandé le maintien ont cessé de s'appliquer dès l'entrée en vigueur de cette loi. Des pages anciennes l'évoquent encore : méfiez-vous.
 3. **Le point de départ est la date de l'autorisation** : pour un permis d'aménager, celle de l'arrêté, que le notaire peut confirmer.
 
-À Gardanne, la condition « couvert par un PLU » est remplie : le PLUi du Pays d'Aix, approuvé le 5 décembre 2024, est opposable depuis le 19 décembre 2024 (ville de Gardanne).
+### Loi ALUR, loi ELAN : le cahier des charges est-il devenu caduc ?
+
+Non, pas comme contrat entre colotis. La loi ALUR de 2014 avait organisé la caducité, au 24 mars 2019, de l'essentiel des clauses non réglementaires des cahiers des charges. L'article 47 de la **loi ELAN** (23 novembre 2018) a supprimé ce dispositif avant son échéance. Selon le ministère, les clauses sans rapport avec les règles d'urbanisme ne peuvent donc être modifiées ou supprimées qu'avec l'accord unanime des colotis ou, le cas échéant, aux conditions définies par le cahier lui-même (question n° 18752).
+
+### Et à Gardanne ?
+
+La condition « couvert par un PLU » est remplie : le PLUi du Pays d'Aix, approuvé le 5 décembre 2024, est opposable depuis le 19 décembre 2024 (ville de Gardanne).
 
 ## Comment modifier le règlement ou le cahier des charges d'un lotissement ?
 
@@ -87,7 +93,7 @@ Tableau : Qui peut modifier quoi, et à quelle condition
 |:-----------------------|:-----------|:----------|:------|
 | Règlement, cahier approuvé, clauses de nature réglementaire d'un cahier non approuvé | L'autorité compétente, à la demande ou avec l'accord des colotis | La moitié des propriétaires détenant ensemble la moitié au moins de la superficie ; modification compatible avec l'urbanisme applicable | Art. L. 442-10 (depuis le 28/11/2025) |
 | Les mêmes documents, pour les mettre en accord avec un PLU postérieur | L'autorité compétente | Enquête publique et délibération du conseil municipal ; pas de vote des colotis | Art. L. 442-11 |
-| Clauses purement contractuelles d'un cahier non approuvé | Les colotis | Accord unanime, selon le ministère | Code civil, art. 1193 ; question n° 18752 |
+| Clauses purement contractuelles d'un cahier non approuvé | Les colotis | Accord unanime, selon le ministère, ou conditions prévues par le cahier | Code civil, art. 1193 ; question n° 18752 |
 
 Pendant cinq ans à compter de l'achèvement du lotissement, la modification de l'article L. 442-10 exige l'absence d'opposition du lotisseur, s'il possède encore un lot constructible. Avant la loi n° 2025-1129 du 26 novembre 2025, la majorité était plus lourde : la moitié des propriétaires détenant les deux tiers de la superficie, ou l'inverse (ANIL, Cerema).
 
@@ -162,6 +168,9 @@ Ses règles d'urbanisme deviennent caduques dix ans après la délivrance de l'a
 ### Le cahier des charges d'un lotissement a-t-il une durée de validité ?
 Aucune : c'est un contrat, qui lie les colotis tant qu'il n'a pas été modifié. La caducité de dix ans ne le concerne pas (art. L. 442-9, dernier alinéa).
 
+### Que change la loi ELAN pour le cahier des charges d'un lotissement ?
+Elle a supprimé, à son article 47, la règle issue de la loi ALUR qui devait rendre caduques, au 24 mars 2019, l'essentiel des clauses non réglementaires des cahiers des charges. Ces clauses continuent donc de lier les colotis (réponse ministérielle à la question n° 18752, 9 juillet 2019).
+
 ### Quelle différence entre règlement de lotissement et cahier des charges ?
 Le règlement contient des règles d'urbanisme que la mairie applique au permis, et il devient caduc après dix ans si un PLU couvre le lotissement. Le cahier des charges est un contrat entre colotis, sans limite de durée, que la mairie ne contrôle pas.
 
@@ -178,7 +187,7 @@ Une ASL n'existe que si elle a été constituée, par accord unanime des propri�
 - Ordonnance n° 2004-632 du 1er juillet 2004 relative aux associations syndicales de propriétaires, Légifrance, consultée le 14/10/2026 : [texte](https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000623191/) (art. 3 et 7) et [article 6](https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000043978114).
 - Cerema, consulté le 14/10/2026 : [La loi du 26 novembre 2025 fait évoluer le cadre des lotissements](https://outil2amenagement.cerema.fr/actualites/la-loi-du-26-novembre-2025-evoluer-cadre-des-lotissements-et-des-permis-damenager). ANIL, consultée le 14/10/2026 : [Analyse juridique, Simplification du droit de l'urbanisme et du logement](https://www.anil.org/aj-simplification-drot-urbanisme-et-logement/).
 - Service-Public, consulté le 14/10/2026 : [Promesse de vente d'un terrain situé dans un lotissement](https://www.service-public.gouv.fr/particuliers/vosdroits/F16455) (mise à jour le 06/10/2026), [Acte de vente d'un terrain situé dans un lotissement](https://www.service-public.gouv.fr/particuliers/vosdroits/F12702) (mise à jour le 08/10/2026) et [Obligations du vendeur d'un terrain situé dans un lotissement](https://www.service-public.gouv.fr/particuliers/vosdroits/F2484) (mise à jour le 20/06/2025).
-- Assemblée nationale, consultée le 14/10/2026 : [question écrite n° 18752 sur la caducité des cahiers des charges de lotissement](https://questions.assemblee-nationale.fr/q15/15-18752QE.htm) (réponse publiée le 09/07/2019).
+- Assemblée nationale, consultée le 14/10/2026 et relue le 27/12/2026 : [question écrite n° 18752 sur la caducité des cahiers des charges de lotissement](https://questions.assemblee-nationale.fr/q15/15-18752QE.htm) (réponse publiée le 09/07/2019).
 - Chambre des notaires de la Gironde, consultée le 14/10/2026 : [Acquérir un bien dans un lotissement](https://chambre-gironde.notaires.fr/2023/09/29/acquerir-un-bien-dans-un-lotissement/) (29/09/2023) et [Construire sur un terrain dépendant d'un lotissement](https://chambre-gironde.notaires.fr/2024/01/02/construire-sur-un-terrain-dependant-dun-lotissement/) (02/01/2024).
 - Étude Fourez, notaires, consultée le 14/10/2026 : [Cahier des charges et règlement de lotissement : les différences](https://fourez.notaires.fr/informations-et-conseils/lotissement-ne-confondez-plus-cahier-des-charges-et-reglement-de-lotissement/1440) et [Sanctions pour non-respect du cahier des charges](https://fourez.notaires.fr/informations-et-conseils/travaux-en-lotissement-quels-risques-en-cas-de-non-respect-du-cahier-des-charges/1442).
 - Cabinet Landot Avocats, consulté le 14/10/2026 : [La possibilité de demander le maintien de l'application des règles propres à un lotissement est définitivement morte et enterrée](https://blog.landot-avocats.net/2017/09/08/la-possibilite-de-demander-le-maintien-de-lapplication-des-regles-propres-a-un-lotissement-est-definitivement-morte-et-enterree/) (08/09/2017).

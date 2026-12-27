@@ -3,6 +3,7 @@ title: Dommages-ouvrage et garantie décennale : comment ça marche
 description: Assurance dommages-ouvrage et garantie décennale d'une maison neuve : qui s'assure, quand, ce qui est couvert, délais de l'assureur, revente (2026).
 slug: dommages-ouvrage-garantie-decennale-maison-neuve
 date: 2026-10-29
+updated: 2026-12-27
 category: construire-en-provence
 tags: dommages-ouvrage, garantie décennale, garantie de parfait achèvement, garantie biennale, réception des travaux, assurance construction
 keyword: dommages-ouvrage
@@ -46,11 +47,11 @@ Tableau : Les trois garanties légales après la réception des travaux
 
 Service-Public précise que les ouvrages concernés par la décennale comprennent les fondations et l'ossature, les ouvrages de viabilité et de voirie, les ouvrages avec fondations comme une piscine enterrée ou une véranda, et les éléments d'équipement indissociables : canalisations, chauffage central, installation électrique encastrée. Les sous-traitants ne relèvent pas de cette garantie.
 
-Un désordre non signalé lors de la réception est réputé accepté. D'où l'importance du procès-verbal : voir la section sur la réception ci-dessous.
+Un défaut visible que vous ne signalez pas lors de la réception est considéré comme accepté ; un défaut qui n'était pas visible peut encore relever d'une garantie, selon sa nature (Service-Public). D'où l'importance du procès-verbal : voir la section sur la réception ci-dessous.
 
 ## Assurance décennale : qui doit s'assurer et comment le vérifier ?
 
-Les professionnels de la construction doivent souscrire une assurance décennale **avant l'ouverture du chantier** (Service-Public, page vérifiée le 10/04/2026). Le constructeur doit vous remettre son **attestation d'assurance** avant le début du chantier ; elle doit aussi être jointe à ses devis et à ses factures. Un professionnel non assuré s'expose à six mois de prison et 75 000 € d'amende (code des assurances, art. L. 243-3).
+Les professionnels de la construction doivent souscrire une assurance décennale **avant l'ouverture du chantier** (Service-Public, page vérifiée le 10/04/2026). Le constructeur doit vous remettre son **attestation d'assurance** avant le début du chantier ; elle doit aussi être jointe à ses devis et à ses factures. Un professionnel non assuré s'expose à six mois de prison et 75 000 € d'amende, ou à l'une de ces deux peines (code des assurances, art. L. 243-3).
 
 En pratique, avant de signer un devis ou un contrat :
 
@@ -61,9 +62,9 @@ En pratique, avant de signer un devis ou un contrat :
 
 ## L'assurance dommages-ouvrage est-elle obligatoire pour un particulier ?
 
-Service-Public écrit : « Vous devez obligatoirement souscrire une assurance dommages-ouvrage (DO) avant l'ouverture d'un chantier » (page vérifiée le 17/09/2026). Elle est souscrite par le maître d'ouvrage, c'est-à-dire vous, ou par son mandataire. Pour un contrat de construction de maison individuelle, le constructeur doit indiquer la référence de cette assurance dans le contrat (voir les [garanties du CCMI](/blog/construire-sa-maison-etapes-du-terrain-aux-cles/)).
+Service-Public écrit : « Vous devez obligatoirement souscrire une assurance dommages-ouvrage (DO) avant l'ouverture d'un chantier » (page vérifiée le 17/09/2026). Elle est souscrite par le maître d'ouvrage, c'est-à-dire vous, ou par son mandataire. Pour un contrat de construction de maison individuelle, le constructeur doit indiquer la référence de cette assurance dans le contrat (voir [les paiements et garanties du CCMI](/blog/ccmi-contrat-construction-maison-individuelle-paiements-garanties/)).
 
-**Les sanctions.** Ne pas souscrire une dommages-ouvrage est une infraction punie de six mois d'emprisonnement et 75 000 € d'amende, mais Service-Public indique des exceptions : elles visent notamment les particuliers qui font construire un logement pour leur propre occupation ou celle d'un proche. Cette exception pénale ne supprime pas l'intérêt de l'assurance : sans elle, vous devez, en cas de désordre, rechercher puis poursuivre les responsables avant d'être remboursé, ce qui peut durer.
+**Les sanctions.** Ne pas souscrire une dommages-ouvrage est un délit puni de six mois d'emprisonnement et de 75 000 € d'amende au plus, ou de l'une de ces deux peines. Service-Public précise que ces sanctions ne s'appliquent pas au particulier qui construit un logement pour l'occuper lui-même ou pour un membre de sa famille. Cette exception pénale ne supprime pas l'intérêt de l'assurance : sans elle, vous devez, en cas de désordre, rechercher puis poursuivre les responsables avant d'être remboursé, ce qui peut durer.
 
 **Si aucun assureur n'accepte le projet,** le maître d'ouvrage peut saisir le Bureau central de tarification (BCT), qui fixe la prime.
 
@@ -71,8 +72,8 @@ Service-Public écrit : « Vous devez obligatoirement souscrire une assurance do
 
 Elle couvre le coût des **réparations des dommages relevant de la garantie décennale**, c'est-à-dire ceux qui menacent la solidité de la maison ou la rendent impropre à sa destination. Elle les paie **sans rechercher qui est responsable** : c'est l'assureur qui se retourne ensuite contre les constructeurs et leurs assureurs.
 
-- **Durée.** Les dommages sont couverts pendant dix ans après la réception. La garantie s'applique à compter de la fin de la garantie de parfait achèvement, soit un an après la réception. Avant, un paiement est possible si l'entrepreneur n'a pas réparé après une mise en demeure.
-- **Exclusions.** Dommages intentionnels, usure normale, défaut d'entretien, usage anormal, force majeure, faute d'un tiers ou du maître d'ouvrage.
+- **Durée.** Les dommages sont couverts pendant dix ans après la réception. La garantie s'applique à compter de la fin de la garantie de parfait achèvement, soit un an après la réception. Avant, l'assurance peut payer dans deux cas : avant la réception, si vous avez résilié le contrat après une mise en demeure restée sans effet ; pendant la première année, si l'entrepreneur mis en demeure ne répare pas.
+- **Exclusions.** Dommages intentionnels, usure normale, défaut d'entretien, usage anormal, force majeure, fait d'un tiers, faute du maître d'ouvrage.
 
 Une dommages-ouvrage n'est donc pas une assurance habitation : elle ne remplace ni votre assurance multirisque, ni la responsabilité des constructeurs.
 
@@ -90,11 +91,11 @@ Tableau : Les délais de l'assureur après une déclaration de sinistre
 |:------|:--------------------|
 | Demander des informations manquantes | 10 jours |
 | Ordonner une expertise, communiquer le rapport et prendre position sur la garantie, à partir d'une déclaration complète | 60 jours |
-| Faire une offre d'indemnité | 90 jours |
+| Faire une offre d'indemnité | 90 jours à compter de la réception de la déclaration |
 | Payer après acceptation de l'offre | 15 jours |
 | Dommage inférieur à 1 800 € : réponse et offre | 15 jours (expert facultatif) |
 
-**Si l'offre est trop basse,** vous pouvez demander une avance d'au moins trois quarts du montant proposé, payée sous 15 jours. L'assureur peut proposer une prolongation unique, jusqu'à 135 jours, en cas de difficultés exceptionnelles (Service-Public).
+**Si l'offre est trop basse,** vous pouvez demander une avance d'au moins trois quarts du montant proposé, payée sous 15 jours. En cas de difficultés exceptionnelles, l'assureur peut proposer un délai supplémentaire pour son offre, de 135 jours au plus : il lui faut votre accord écrit (Service-Public).
 
 ## Réception des travaux : le point de départ de toutes les garanties
 
@@ -106,7 +107,7 @@ Les étapes de la réception, de la levée des réserves et de la déclaration d
 
 Avec un **contrat de construction de maison individuelle (CCMI)**, la loi impose en plus une **garantie de livraison** souscrite par le constructeur : une caution qui protège le maître d'ouvrage si les travaux ne sont pas faits au prix et dans les délais prévus (Service-Public, page vérifiée le 12/12/2025). L'attestation est annexée au contrat. La garantie prend fin à la réception, ou à la levée des réserves s'il y en a. Le CCMI exige aussi la dommages-ouvrage et l'assurance décennale du constructeur (Service-Public, CCMI, page vérifiée le 10/07/2026).
 
-Avec un architecte ou un maître d'œuvre qui coordonne des entreprises, il n'y a pas de garantie de livraison légale équivalente : chaque entreprise doit son assurance décennale, et c'est à vous de souscrire la dommages-ouvrage. Pour une comparaison, voir le [budget pour construire une maison près d'Aix-en-Provence](/blog/budget-terrain-maison-pres-aix-gardanne/) et la définition d'un terrain [libre de constructeur](/blog/terrain-libre-de-constructeur-definition/), qui vous laisse choisir le mode de construction.
+Avec un architecte ou un maître d'œuvre qui coordonne des entreprises, il n'y a pas de garantie de livraison légale équivalente : chaque entreprise doit son assurance décennale, et c'est à vous de souscrire la dommages-ouvrage. Pour comparer, voir [constructeur ou architecte : quel contrat choisir](/blog/architecte-constructeur-maitre-d-oeuvre-quel-contrat/), le [budget pour construire une maison près d'Aix-en-Provence](/blog/budget-terrain-maison-pres-aix-gardanne/) et la définition d'un terrain [libre de constructeur](/blog/terrain-libre-de-constructeur-definition/), qui vous laisse choisir le mode de construction.
 
 :::cta Choisir son terrain avant de choisir son constructeur
 Les huit terrains du Clos des Cyprès sont libres de constructeur : vous choisissez qui construit, et comment. Le plan, la disponibilité et le prix des lots vous sont communiqués lors de notre échange.
@@ -129,6 +130,9 @@ Service-Public la présente comme obligatoire, avant l'ouverture du chantier. Le
 ### Quelle est la différence entre dommages-ouvrage et garantie décennale ?
 La décennale oblige les constructeurs à réparer, pendant dix ans, les désordres graves. La dommages-ouvrage est une assurance que vous souscrivez : elle paie les réparations d'abord, puis l'assureur se retourne contre les responsables.
 
+### Que couvre la garantie décennale pour la construction d'une maison ?
+Les désordres graves qui menacent la solidité de la maison ou la rendent impropre à son usage : des fissures importantes, par exemple, même si elles viennent d'un défaut du sol. Elle s'applique aussi aux fondations, à l'ossature, aux réseaux et aux équipements indissociables du bâtiment (Service-Public). D'où l'intérêt d'une [étude de sol avant de construire](/blog/etude-de-sol-terrain-a-batir/).
+
 ### Quand la garantie décennale commence-t-elle ?
 À la réception des travaux. Le délai de dix ans court à partir du lendemain de la signature du procès-verbal de réception.
 
@@ -136,13 +140,13 @@ La décennale oblige les constructeurs à réparer, pendant dix ans, les désord
 La garantie décennale reste invocable : vous vous adressez à l'assureur indiqué sur l'attestation ou au liquidateur judiciaire (Service-Public).
 
 ### Combien de temps l'assureur dommages-ouvrage a-t-il pour répondre ?
-Il dispose de 60 jours à partir d'une déclaration complète pour prendre position sur la garantie, puis de 90 jours pour proposer une indemnité. Ces délais sont plus courts pour les dommages inférieurs à 1 800 €.
+Il dispose de 60 jours à partir d'une déclaration complète pour prendre position sur la garantie. Son offre d'indemnité doit arriver au plus tard 90 jours après la réception de la déclaration : les deux délais ne s'ajoutent pas. Pour les dommages estimés à moins de 1 800 €, il a 15 jours.
 
 ### Combien coûte une assurance dommages-ouvrage ?
 Nous ne donnons aucun montant : nous n'avons trouvé aucune source officielle datée. La prime dépend du projet ; demandez plusieurs devis à votre courtier ou à votre constructeur.
 :::
 
 :::source Sources
-- Service-Public, consultés le 29/10/2026 : [Assurance dommages-ouvrage](https://www.service-public.gouv.fr/particuliers/vosdroits/F2032) (vérifié le 17/09/2026) ; [Garantie décennale des constructeurs](https://www.service-public.gouv.fr/particuliers/vosdroits/F2034) (vérifié le 10/04/2026) ; [Garanties après la réception des travaux](https://www.service-public.gouv.fr/particuliers/vosdroits/F2958) (vérifié le 25/09/2026) ; [Garantie de livraison d'une maison individuelle](https://www.service-public.gouv.fr/particuliers/vosdroits/F34253) (vérifié le 12/12/2025) ; [Construire sa maison : quel contrat passer avec un professionnel ?](https://www.service-public.gouv.fr/particuliers/vosdroits/F34554) (vérifié le 10/07/2026).
+- Service-Public, consultés le 29/10/2026 et le 27/12/2026 : [Assurance dommages-ouvrage](https://www.service-public.gouv.fr/particuliers/vosdroits/F2032) (vérifié le 17/09/2026) ; [Garantie décennale des constructeurs](https://www.service-public.gouv.fr/particuliers/vosdroits/F2034) (vérifié le 10/04/2026) ; [Garanties après la réception des travaux](https://www.service-public.gouv.fr/particuliers/vosdroits/F2958) (vérifié le 25/09/2026) ; [Garantie de livraison d'une maison individuelle](https://www.service-public.gouv.fr/particuliers/vosdroits/F34253) (vérifié le 12/12/2025) ; [Construire sa maison : quel contrat passer avec un professionnel ?](https://www.service-public.gouv.fr/particuliers/vosdroits/F34554) (vérifié le 10/07/2026).
 - Code civil, art. 1792, 1792-2, 1792-3 et 1792-6, et code des assurances, art. L. 241-1, L. 242-1, L. 242-2 et L. 243-3, tels que cités par Service-Public ; texte à consulter sur [Légifrance](https://www.legifrance.gouv.fr/).
 :::

@@ -91,7 +91,7 @@ Le Clos des Cyprès réunit huit terrains à bâtir libres de constructeur, de 5
 
 ### Frais de notaire : le résumé
 
-Pour un terrain à bâtir, le total dépend du vendeur. Acheté à un professionnel : TVA (le plus souvent 20 %) et taxe de publicité foncière de 0,71 % si le vendeur facture la TVA sur la valeur totale, de 5,81 % sinon. Acheté à un particulier : pas de TVA, taxe de publicité foncière de 5,81 %. S'ajoute dans tous les cas 0,10 % de contribution de sécurité immobilière (impots.gouv.fr, page modifiée le 07/01/2026). Détail : [frais de notaire d'un terrain à bâtir](/blog/frais-de-notaire-terrain-a-batir/).
+Pour un terrain à bâtir, le total dépend du vendeur. Acheté à un professionnel : TVA (le plus souvent 20 %) et droits de mutation d'environ 0,71 % si le vendeur facture la TVA sur le prix total, au taux plein sinon. Acheté à un particulier : pas de TVA, droits au taux plein. Dans les Bouches-du-Rhône, ce taux plein est d'environ 6,32 % en 2026, et non plus 5,81 %, car le département a relevé sa part de 4,5 % à 5 % en 2025 (Banque des Territoires, d'après la DGFiP). Ce relèvement ne s'applique pas à une première propriété destinée à devenir votre résidence principale (BOFiP) : interrogez le notaire. S'ajoute dans tous les cas 0,10 % de contribution de sécurité immobilière. Détail : [frais de notaire d'un terrain à bâtir](/blog/frais-de-notaire-terrain-a-batir/).
 
 ### Étude de sol et raccordements
 
@@ -115,7 +115,7 @@ Nous ne donnons aucun prix de terrain ni de lot. Près d'Aix-en-Provence, le pri
 
 Trois références officielles pour situer un prix :
 
-- **Les valeurs foncières (DVF).** La DGFiP publie les ventes des cinq dernières années, issues des actes notariés et du cadastre, (mise à jour en avril et en octobre) ; l'[explorateur de data.gouv.fr](https://explore.data.gouv.fr/fr/immobilier) cherche par adresse. Comparez seulement des terrains comparables (surface, constructibilité, viabilisation).
+- **Les valeurs foncières (DVF).** La DGFiP publie les ventes des cinq dernières années, issues des actes notariés et du cadastre (mise à jour en avril et en octobre) ; l'[explorateur de data.gouv.fr](https://explore.data.gouv.fr/fr/immobilier) cherche par adresse. Comparez seulement des terrains comparables (surface, constructibilité, viabilisation).
 - **L'enquête DREAL PACA.** Prix moyens de terrains en secteur diffus, à l'échelle de la région ; le prix y est celui de l'acte, hors frais de notaire, d'agence et taxe d'aménagement.
 - **Le plan local d'urbanisme.** Le [Géoportail de l'urbanisme](https://www.geoportail-urbanisme.gouv.fr/) donne la zone et le règlement ; à Gardanne, c'est le PLUi du Pays d'Aix (voir [les huit lots](/lots)).
 
@@ -131,9 +131,9 @@ Détail de chaque étape : [acheter un terrain en lotissement à Gardanne](/blog
 
 ## Quelles assurances et garanties budgéter ?
 
-**Dommages-ouvrage.** Service-Public la présente comme obligatoire, pour un particulier comme pour un professionnel qui fait construire, avant le début des travaux ; elle prend en charge les dommages relevant de la garantie décennale apparus dans les 10 ans après la réception. Les sanctions pénales (6 mois d'emprisonnement et 75 000 €) ne s'appliquent pas à un particulier qui construit pour l'occuper lui-même ou pour un membre de sa famille.
+**Dommages-ouvrage.** Service-Public la présente comme obligatoire, pour un particulier comme pour un professionnel qui fait construire, avant le début des travaux ; elle prend en charge les dommages relevant de la garantie décennale apparus dans les 10 ans après la réception. Les sanctions pénales (6 mois d'emprisonnement et 75 000 €) ne s'appliquent pas à un particulier qui construit pour l'occuper lui-même ou pour un membre de sa famille. Le détail est dans [dommages-ouvrage et garantie décennale](/blog/dommages-ouvrage-garantie-decennale-maison-neuve/).
 
-**CCMI.** Obligatoire quand un constructeur réalise la maison complète, ou au moins le gros œuvre, la mise hors d'eau et la mise hors d'air. Prix TTC forfaitaire et définitif, garantie de livraison comprise ; pénalités de retard d'au moins 1/3 000 du prix par jour ; 10 jours pour se rétracter. La garantie de livraison, souscrite par le constructeur, couvre l'inexécution ou la mauvaise exécution des travaux prévus et les dépassements de prix nécessaires à l'achèvement.
+**CCMI.** Obligatoire quand un constructeur réalise la maison complète, ou au moins le gros œuvre, la mise hors d'eau et la mise hors d'air. Prix TTC forfaitaire et définitif, garantie de livraison comprise ; pénalités de retard d'au moins 1/3 000 du prix par jour ; 10 jours pour se rétracter. La garantie de livraison, souscrite par le constructeur, couvre l'inexécution ou la mauvaise exécution des travaux prévus et les dépassements de prix nécessaires à l'achèvement. Voir [le contrat de construction de maison individuelle, ses paiements et ses garanties](/blog/ccmi-contrat-construction-maison-individuelle-paiements-garanties/).
 
 ## Acheter un terrain : financement, mise de fonds et PTZ 2026
 
@@ -145,7 +145,7 @@ Dans un CCMI, les versements sont plafonnés : 15 % à l'ouverture du chantier, 
 
 ### Quelle mise de fonds pour acheter un terrain ?
 
-Aucune page officielle lue ne fixe un minimum d'apport pour un terrain. Selon les notaires de France (20/06/2025), les banques demandent le plus souvent au moins 10 % du prix du bien, pour couvrir notaire, garantie et dossier ; ce repère vaut pour l'immobilier en général, et chaque banque décide. Faites-vous simuler avant de signer la promesse.
+Aucune page officielle lue ne fixe un minimum d'apport pour un terrain. Selon les notaires de France (20/06/2025), les banques demandent le plus souvent au moins 10 % du prix du bien, pour couvrir notaire, garantie et dossier ; ce repère vaut pour l'immobilier en général, et chaque banque décide. Faites simuler votre projet avant de signer la promesse. Les solutions de prêt sont détaillées dans [financer l'achat d'un terrain à bâtir](/blog/financer-achat-terrain-a-batir-pret/).
 
 ### PTZ 2026 pour une maison neuve
 
@@ -178,6 +178,7 @@ Service-Public la présente comme obligatoire, avant le début des travaux. Les 
 :::source
 - DREAL PACA, enquête sur le prix du terrain et du bâti en 2024, publiée le 08/01/2026, consultée le 09/10/2026 : [présentation](https://dreal.statistiques.developpement-durable.gouv.fr/eptb/2024/paca/index.html), [caractéristiques des maisons construites](https://dreal.statistiques.developpement-durable.gouv.fr/eptb/2024/paca/caracteristiques_maisons_contruites.html), [coût total du projet](https://dreal.statistiques.developpement-durable.gouv.fr/eptb/2024/paca/cout_total_projet.html), [méthodologie](https://dreal.statistiques.developpement-durable.gouv.fr/eptb/2024/paca/methodo.html).
 - [Achat d'un immeuble à bâtir](https://www.impots.gouv.fr/particulier/achat-dun-immeuble-batir), impots.gouv.fr, modifié le 07/01/2026, consulté le 09/10/2026.
+- Droits de mutation, consultés le 27/12/2026 : [Trois départements sur quatre ont augmenté le taux des droits de mutation](https://localtis.banquedesterritoires.fr/bibliotheque-des-actualites/trois-departements-sur-quatre-ont-augmente-le-taux-des-droits-de-mutation), Banque des Territoires (06/05/2025) ; [Bulletin officiel des finances publiques](https://bofip.impots.gouv.fr/bofip/14771-PGP), actualité du 17/06/2026.
 - Taxe d'aménagement, consultée le 09/10/2026 : [Service-Public](https://www.service-public.gouv.fr/particuliers/vosdroits/F23263) (vérifié le 01/01/2026) ; [Service-Public, actualité du 07/01/2026](https://www.service-public.gouv.fr/particuliers/actualites/A15416) ; [simulateur des taxes d'urbanisme](https://www.impots.gouv.fr/simulateur-des-taxes-urbanisme), impots.gouv.fr.
 - [Délibérations de taxe d'aménagement](https://data.economie.gouv.fr/explore/dataset/delta_deliberation_tam_17_01_23/), data.economie.gouv.fr, mis à jour le 03/03/2026, consulté le 09/10/2026.
 - Financement, Service-Public, consulté le 09/10/2026 : [prêt à taux zéro](https://www.service-public.gouv.fr/particuliers/vosdroits/F10871) (vérifié le 15/09/2026) ; [PTZ étendu au neuf](https://www.service-public.gouv.fr/particuliers/actualites/A17337) (07/03/2025) ; [crédit immobilier](https://www.service-public.gouv.fr/particuliers/vosdroits/F16123) (vérifié le 05/04/2024).

@@ -20,7 +20,7 @@ photos: charpente-fermettes-maison-neuve=pleine
 
 Le **CCMI**, ou contrat de construction de maison individuelle, est un contrat écrit par lequel un constructeur s'engage sur un **prix forfaitaire**, un **délai** et une **garantie de livraison**. Il se signe avec le plan, la notice descriptive et la notice d'information. Vous disposez de **10 jours** pour vous rétracter, et les paiements suivent l'avancement du chantier : de 15 % à l'ouverture jusqu'à 95 %, le solde étant dû à la réception.
 
-Ces règles concernent les terrains libres de constructeur, comme les huit [terrains du Clos des Cyprès](/lots), à Biver : l'acheteur choisit son constructeur ou son architecte. Les règles citées sont celles de la fiche Service-Public vérifiée le 10/07/2026 et de la page de l'ANIL, relues le 11/11/2026. Cet article est une information générale, pas un conseil juridique : faites relire votre contrat avant de le signer. Les mots techniques sont définis dans le [lexique du terrain à bâtir et de la construction](/blog/lexique-terrain-a-batir-construction-maison/).
+Ces règles concernent les terrains libres de constructeur, comme les huit [terrains du Clos des Cyprès](/lots), à Biver : l'acheteur choisit son constructeur ou son architecte. Les règles citées sont celles de la fiche Service-Public vérifiée le 10/07/2026 et de la page de l'ANIL, relues le 27/12/2026. Cet article est une information générale, pas un conseil juridique : faites relire votre contrat avant de le signer. Les mots techniques sont définis dans le [lexique du terrain à bâtir et de la construction](/blog/lexique-terrain-a-batir-construction-maison/).
 
 :::callout L'essentiel
 - Le CCMI est écrit et signé avec le plan, la notice descriptive et la notice d'information.
@@ -45,13 +45,17 @@ Le contrat doit indiquer notamment :
 
 Le prix forfaitaire est définitif, sous réserve d'une éventuelle révision. Il couvre la rémunération du constructeur, le coût du plan, la garantie de livraison et, le cas échéant, la garantie de remboursement et les frais d'études du terrain (ANIL).
 
+### Quand le CCMI est-il obligatoire ?
+
+Il l'est quand le constructeur réalise la maison complète, ou au moins le gros œuvre, la mise hors d'eau et la mise hors d'air. Il porte sur un ou deux logements. Avec un architecte ou un maître d'œuvre, le contrat est différent, sans garantie de livraison équivalente : la comparaison est dans [constructeur ou architecte : quel contrat](/blog/architecte-constructeur-maitre-d-oeuvre-quel-contrat/).
+
 ## Quelles sont les conditions suspensives d'un CCMI ?
 
 Le contrat est conclu sous cinq conditions suspensives :
 
 1. vous êtes **propriétaire du terrain** (ou une promesse de vente est signée) ;
-2. vous avez obtenu vos **prêts** ;
-3. le **permis de construire** est accordé ;
+2. vous avez obtenu vos **prêts** (voir [financer l'achat d'un terrain à bâtir](/blog/financer-achat-terrain-a-batir-pret/)) ;
+3. le **permis de construire** est accordé (voir [les pièces du dossier de permis](/blog/permis-de-construire-maison-individuelle-dossier/)) ;
 4. vous avez souscrit l'**assurance dommages-ouvrage** ;
 5. le constructeur détient la **garantie de livraison**, attestée par un document nominatif pour votre chantier.
 
@@ -77,11 +81,19 @@ Tableau : Paiements plafonnés pendant les travaux d'un CCMI avec fourniture de 
 | Achèvement des équipements, plomberie, menuiserie, chauffage et revêtements extérieurs | 95 % |
 | Réception | Solde |
 
-**Avant l'ouverture du chantier,** deux régimes existent. Soit un **dépôt de garantie** limité à 3 % du prix, bloqué sur un compte spécial à votre nom jusqu'à la réalisation des conditions suspensives. Soit de petits paiements couverts par une **garantie de remboursement** : demandez l'attestation avant de payer. Aucun constructeur ne peut demander à la fois un premier paiement et un dépôt de garantie. Les plafonds de ces petits paiements ne sont pas formulés de la même façon par Service-Public (deux paiements limités à 5 % chacun) et par l'ANIL (5 % à la signature, 10 % à la délivrance du permis) : le contrat doit les indiquer, et vous pouvez les faire confirmer par le notaire ou l'ADIL.
+**Avant l'ouverture du chantier,** deux régimes existent. Soit un **dépôt de garantie** limité à 3 % du prix, bloqué sur un compte spécial à votre nom jusqu'à la réalisation des conditions suspensives. Soit de petits paiements couverts par une **garantie de remboursement** : demandez l'attestation avant de payer. Aucun constructeur ne peut demander à la fois un premier paiement et un dépôt de garantie. Ces petits paiements sont au nombre de deux, limités à **5 % du prix chacun** : l'un à la signature du contrat, l'autre à la délivrance du permis de construire (Service-Public ; art. R. 231-8). L'ANIL écrit « 10 % » pour l'étape du permis : en cas de doute sur votre contrat, interrogez l'ADIL.
 
-## Garantie de livraison et assurances : ce que le constructeur doit fournir
+## Garantie de livraison : la caution du CCMI, et les assurances
 
-La **garantie de livraison** est obligatoire. Elle est délivrée par un établissement financier ou une société d'assurance agréé, qui s'engage à terminer la maison au prix convenu si le constructeur fait défaut. Elle est établie au nom du maître d'ouvrage, pour son chantier : conservez l'original (ANIL).
+La **garantie de livraison** est obligatoire. On parle souvent de « caution » du constructeur, car elle prend la forme d'une caution solidaire. Elle est donnée par une banque, une société de financement ou un assureur agréé, qui s'engage à terminer la maison au prix convenu si le constructeur fait défaut. Elle est établie au nom du maître d'ouvrage, pour son chantier : conservez l'original (ANIL).
+
+Selon Service-Public, cette caution :
+
+- **couvre** les travaux non réalisés aux prix et délais convenus, les malfaçons, les dépassements de prix nécessaires à l'achèvement et les pénalités de retard prévues au contrat, quand le retard dépasse 30 jours ;
+- **commence** à l'ouverture du chantier ;
+- **prend fin** à la réception écrite des travaux, prolongée si besoin des 8 jours prévus pour signaler les défauts apparents, ou à la levée des réserves s'il y en a.
+
+Ne la confondez pas avec la **garantie de remboursement**, qui protège les sommes versées avant l'ouverture du chantier.
 
 Le constructeur fournit aussi ses attestations de **responsabilité professionnelle** et de **garantie décennale**, visant expressément le chantier. L'assurance **dommages-ouvrage** est obligatoire et se souscrit avant l'ouverture du chantier : voir [la dommages-ouvrage et la garantie décennale d'une maison neuve](/blog/dommages-ouvrage-garantie-decennale-maison-neuve/).
 
@@ -107,7 +119,7 @@ Le contrat peut laisser certains travaux à votre charge, les **travaux « rése
 - **Avec l'assistance d'un professionnel** (architecte, maître d'œuvre, contrôleur technique…) : sans désordre apparent, vous payez le solde. En cas de désordres notés au procès-verbal, vous consignez le solde, dans la limite de 5 % du prix, jusqu'à leur réparation.
 - **Sans assistance :** vous avez 8 jours à compter de la remise des clés pour signaler par lettre recommandée les désordres apparents. Passé ce délai sans désordre, le solde est dû. Sinon, vous consignez jusqu'à 5 % du prix jusqu'à réparation.
 
-Les garanties qui suivent la réception sont détaillées dans [la dommages-ouvrage et la décennale](/blog/dommages-ouvrage-garantie-decennale-maison-neuve/).
+Les garanties qui suivent la réception sont détaillées dans [la dommages-ouvrage et la décennale](/blog/dommages-ouvrage-garantie-decennale-maison-neuve/). Pensez aussi aux impôts : la maison se déclare dans les 90 jours suivant la fin des travaux, une condition de [l'exonération de taxe foncière d'une maison neuve](/blog/taxe-fonciere-maison-neuve-exoneration-declaration-90-jours/).
 
 ## Avant de signer un CCMI : la liste
 
@@ -133,6 +145,9 @@ Un contrat de construction de maison individuelle : un constructeur s'engage sur
 ### La garantie de livraison est-elle obligatoire ?
 Oui : le constructeur doit l'avoir souscrite et vous remettre une attestation nominative pour votre chantier (Service-Public ; ANIL).
 
+### Qu'est-ce que la caution d'un CCMI ?
+C'est la garantie de livraison : une caution solidaire donnée par une banque, une société de financement ou un assureur agréé. Si le constructeur fait défaut, le garant s'engage à faire terminer la maison au prix convenu. L'attestation est annexée au contrat (Service-Public).
+
 ### Quelle est la pénalité en cas de retard de livraison ?
 Au moins 1/3 000 du prix par jour de retard (Service-Public).
 
@@ -147,7 +162,8 @@ Avec un professionnel à vos côtés, notez les désordres au procès-verbal et 
 :::
 
 :::source Sources
-- Service-Public, consulté le 11/11/2026 : [Construire sa maison : quel contrat passer avec un professionnel ?](https://www.service-public.gouv.fr/particuliers/vosdroits/F34554) (vérifié le 10/07/2026).
-- ANIL, consulté le 11/11/2026 : [Le contrat de construction de maison individuelle : précautions et vérifications](https://www.anil.org/votre-besoin/construire/les-etapes-de-la-construction/differents-contrats-de-construction/maison-individuelle/) (page sans date de mise à jour).
+- Service-Public, consulté le 11/11/2026, relu le 27/12/2026 : [Construire sa maison : quel contrat passer avec un professionnel ?](https://www.service-public.gouv.fr/particuliers/vosdroits/F34554) (vérifié le 10/07/2026).
+- Service-Public, consulté le 27/12/2026 : [Garantie de livraison d'une maison individuelle](https://www.service-public.gouv.fr/particuliers/vosdroits/F34253) (vérifié le 12/12/2025).
+- ANIL, consulté le 11/11/2026, relu le 27/12/2026 : [Le contrat de construction de maison individuelle : précautions et vérifications](https://www.anil.org/votre-besoin/construire/les-etapes-de-la-construction/differents-contrats-de-construction/maison-individuelle/) (page sans date de mise à jour).
 - Textes cités : code de la construction et de l'habitation, [art. L. 231-1 à L. 231-13](https://www.legifrance.gouv.fr/codes/id/LEGISCTA000006159020) et [art. R. 231-1 à R. 231-14](https://www.legifrance.gouv.fr/codes/section_lc/LEGITEXT000006074096/LEGISCTA000006160668/).
 :::

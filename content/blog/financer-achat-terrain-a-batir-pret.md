@@ -1,6 +1,6 @@
 ---
 title: Financer l'achat d'un terrain à bâtir : prêt, apport, PTZ
-description: Financer l'achat d'un terrain à bâtir : prêt terrain seul ou global, apport, déblocage des fonds, PTZ, Action Logement, condition suspensive (règles 2026).
+description: Financer l'achat d'un terrain à bâtir : prêt terrain seul ou global, apport, déblocage des fonds, PTZ, Action Logement, condition suspensive (2026).
 slug: financer-achat-terrain-a-batir-pret
 date: 2026-10-14
 updated: 2026-12-27
@@ -74,7 +74,7 @@ D'après Service-Public (crédit immobilier, vérifié le 05/04/2024 ; contrat d
 4. **Le chantier** : les fonds sont débloqués au fil des travaux. Dans un contrat de construction de maison individuelle (CCMI), les versements sont plafonnés par étape, de 15 % à l'ouverture du chantier jusqu'à 95 % à l'achèvement des équipements ; le solde se règle à la réception.
 5. **Les intérêts intercalaires** sont les intérêts payés quand les fonds sont débloqués en plusieurs fois.
 
-Pour le Clos des Cyprès, l'acte authentique est prévu à la livraison des lots, annoncée pour mars 2027 : demandez à l'aménageur les dates de la promesse et de l'acte, et à votre banque la durée de validité de son offre. La suite du projet est détaillée dans [construire sa maison, du terrain aux clés](/blog/construire-sa-maison-etapes-du-terrain-aux-cles/).
+Pour le Clos des Cyprès, l'acte authentique est prévu à la livraison des lots, annoncée pour mars 2027 : demandez à l'aménageur les dates de la promesse et de l'acte, et à votre banque la durée de validité de son offre. Comparez-la aussi à la date à laquelle [le permis de construire en lotissement](/blog/permis-de-construire-lotissement-avant-livraison/) pourra être accordé. La suite du projet est détaillée dans [construire sa maison, du terrain aux clés](/blog/construire-sa-maison-etapes-du-terrain-aux-cles/).
 
 ## Assurance emprunteur, TAEG, taux d'usure : que faut-il savoir ?
 
@@ -134,7 +134,7 @@ Le **différé d'amortissement** est une période, au début du prêt, où le ca
 
 ## Pourquoi la banque demande-t-elle le contrat de construction (CCMI) ?
 
-Parce qu'il contient ce dont elle a besoin. Selon Service-Public, il décrit le terrain, fixe un prix forfaitaire et définitif, garantie de livraison comprise, prévoit les paiements par étapes, indique les prêts obtenus et joint l'attestation de garantie de livraison. Il peut être signé avant les prêts, sous condition suspensive. Avec un architecte, la banque demande généralement les devis ou les marchés de travaux.
+Parce qu'il contient ce dont elle a besoin. Selon Service-Public, il décrit le terrain, fixe un prix forfaitaire et définitif, garantie de livraison comprise, prévoit les paiements par étapes, indique les prêts obtenus et joint l'attestation de garantie de livraison. Il peut être signé avant les prêts, sous condition suspensive. Les plafonds de paiement et les garanties sont expliqués dans [le contrat de construction de maison individuelle (CCMI)](/blog/ccmi-contrat-construction-maison-individuelle-paiements-garanties/). Avec un architecte, la banque demande généralement les devis ou les marchés de travaux.
 
 ## Courtier ou banque : qui fait quoi ?
 

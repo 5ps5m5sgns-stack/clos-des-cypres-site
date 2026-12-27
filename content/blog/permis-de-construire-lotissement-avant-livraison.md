@@ -64,7 +64,7 @@ Dans les textes que nous avons lus, la règle porte sur la date de l'accord, pas
 La bonne méthode consiste à partir de la date où le permis pourra être accordé, puis à remonter :
 
 1. **Demandez à l'aménageur** où en sont les travaux, s'il dispose d'une autorisation de vendre avant travaux et quand il remettra le certificat ou déposera la déclaration d'achèvement.
-2. **Interrogez le service urbanisme** sur la date de dépôt qu'il conseille pour ce lotissement.
+2. **Interrogez le service urbanisme** sur la date de dépôt qu'il conseille pour ce lotissement. À Gardanne et à Biver, ses coordonnées et les étapes sont dans [faire construire à Gardanne](/blog/faire-construire-a-gardanne-plui-demarches-delais/).
 3. **Calez le dépôt** pour que les deux mois d'instruction se terminent après cette date.
 
 ### Faut-il déjà être propriétaire du lot ?
@@ -97,7 +97,7 @@ Le temps qui précède la livraison n'est pas perdu. Vous pouvez avancer sur :
 - **le contrat** : [architecte, constructeur ou maître d'œuvre](/blog/architecte-constructeur-maitre-d-oeuvre-quel-contrat/), le choix fixe qui prépare le dossier. L'architecte est obligatoire au-delà de 150 m² de surface de plancher ;
 - **le sol** : [l'étude de conception G2](/blog/etude-de-sol-terrain-a-batir/) suppose un accès au lot ; demandez à l'aménageur quand il est possible ;
 - **l'implantation** : [orienter sa maison en Provence](/blog/orienter-maison-provence-mistral-soleil/) se décide sur le plan du lot, avant les façades ;
-- **les pièces** : plans, notice, insertion paysagère, attestation RE2020. La liste est dans [le dossier de permis de construire d'une maison](/blog/permis-de-construire-maison-individuelle-dossier/).
+- **les pièces** : plans, notice, [attestation RE2020](/blog/re2020-maison-individuelle-ce-qui-change/). Le document d'insertion et les photographies ne sont pas exigés dans un périmètre couvert par un permis d'aménager (notice Cerfa n° 51434). La liste est dans [le dossier de permis de construire d'une maison](/blog/permis-de-construire-maison-individuelle-dossier/).
 
 ## Les règles d'urbanisme peuvent-elles changer entre-temps ?
 

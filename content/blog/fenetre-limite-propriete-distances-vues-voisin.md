@@ -35,7 +35,7 @@ Ces règles concernent toute parcelle en lotissement, comme les huit [terrains d
 
 ## Fenêtre en limite de propriété : que dit le code civil sur la distance ?
 
-Le code civil impose 1,90 m entre une fenêtre et la limite du voisin si la vue est droite (art. 678), et 0,60 m si elle est oblique (art. 679). Plus près, seule une ouverture sans vue est admise. Une **vue droite** permet de regarder chez lui sans se tourner. Une **vue oblique**, ou « par côté », oblige à se pencher ou à tourner la tête.
+Le code civil impose 1,90 m entre une fenêtre et la limite du voisin si la vue est droite (art. 678), et 0,60 m si elle est oblique (art. 679). Plus près, seule une ouverture sans vue est admise.
 
 Tableau : Distances de vue entre une ouverture et la limite du voisin (code civil)
 
@@ -47,6 +47,12 @@ Tableau : Distances de vue entre une ouverture et la limite du voisin (code civi
 | Jour de souffrance (treillis et verre dormant) | Aucune, sous conditions | Art. 676 et 677 |
 
 L'article 678 vaut aussi bien pour le terrain voisin clos que pour un terrain non clos. Il cède dans un cas : lorsque la partie du fonds voisin sur laquelle s'exerce la vue est déjà grevée, au profit de celui qui ouvre la vue, d'une servitude de passage qui fait obstacle à la construction.
+
+### Vue droite ou vue oblique : quelle différence ?
+
+Une **vue droite** permet de regarder directement chez le voisin depuis la pièce, sans se pencher. Une **vue oblique**, ou « par côté », ne le permet qu'en se penchant ou en tournant la tête : c'est souvent le cas d'une fenêtre percée dans un mur perpendiculaire à la limite.
+
+Une ouverture transparente qui ne donne aucune vue sur le terrain voisin échappe à ces distances. Service-Public cite la fenêtre qui donne sur un mur, sur un toit fermé ou sur le ciel.
 
 ## Comment mesure-t-on la distance ?
 
@@ -99,9 +105,15 @@ Les huit terrains du Clos des Cyprès sont libres de constructeur. Le plan, la d
 
 Le PLUi fixe les reculs minimaux par rapport aux limites. Le code civil fixe les distances de vue. Les deux se cumulent : respecter l'un ne dispense pas de l'autre. Le permis de construire le dit lui-même : il est délivré sous réserve du droit des tiers, l'administration ne vérifiant pas le respect des règles de droit privé (code de l'urbanisme, art. A. 424-8). Un voisin qui s'estime lésé peut saisir le juge civil.
 
-Pour les reculs, l'emprise au sol et les règles du PLUi, voir [la surface de terrain pour une maison avec piscine](/blog/surface-terrain-maison-piscine/). Pour les plantations en limite, voir [haie, arbres et clôture en limite de propriété](/blog/haie-arbres-cloture-limite-terrain-distances/).
+Pour les reculs, l'emprise au sol et les règles du PLUi, voir [la surface de terrain pour une maison avec piscine](/blog/surface-terrain-maison-piscine/). Pour les plantations en limite, voir [haie, arbres et clôture en limite de propriété](/blog/haie-arbres-cloture-limite-terrain-distances/) ; pour la hauteur d'un mur ou d'un grillage, [les règles de clôture à Gardanne](/blog/cloture-gardanne-regles-plui-declaration-prealable/).
+
+### Peut-on construire à 3 m de la limite de propriété ?
+
+Cela dépend du plan local d'urbanisme : 3 m n'est pas une distance valable partout. À Gardanne, le PLUi du Pays d'Aix fixe un recul par zone. En zone UC, il demande au moins 4 m, sauf pour une construction de 4 m de haut au plus en limite. En zone UD, il faut au contraire s'implanter sur au moins une limite latérale, et rester à 4 m au moins des autres ; certains secteurs de la zone ont leurs propres règles. Le mur bâti en limite ne peut alors recevoir que des ouvertures sans vue.
 
 ## Avant de dessiner la maison : la liste
+
+Ces distances se croisent avec le soleil et le vent : une grande baie bien exposée peut se retrouver face au voisin. Voir [orienter sa maison en Provence](/blog/orienter-maison-provence-mistral-soleil/).
 
 1. **Repérez la limite exacte** avec le plan de bornage.
 2. **Relevez les reculs du PLUi** et ceux du règlement de lotissement, s'il en existe un.
@@ -132,7 +144,8 @@ Non pour les règles de droit privé : le permis est délivré sous réserve du 
 :::
 
 :::source Sources
-- Service-Public, [créer une ouverture dans une maison](https://www.service-public.gouv.fr/particuliers/vosdroits/F76) (vérifié le 10/11/2026), consulté le 27/12/2026 : jour de souffrance, briques de verre, autorisation d'urbanisme.
+- Service-Public, [créer une ouverture dans une maison](https://www.service-public.gouv.fr/particuliers/vosdroits/F76) (vérifié le 10/11/2026), consulté le 27/12/2026 : vue droite et vue oblique, ouverture sans vue, jour de souffrance, briques de verre, autorisation d'urbanisme.
+- PLUi du Pays d'Aix, Métropole Aix-Marseille-Provence, modification n° 1 approuvée le 15/12/2025, consulté le 27/12/2026 : [règlement écrit, partie B](https://plui.ampmetropole.fr/assets/documents/PLUi_CT2_4_1B_REGLEMENT_dispo_zones_generales.pdf), articles UC4 et UD4 (implantation par rapport aux limites séparatives).
 - Légifrance, consultés le 11/11/2026 : code civil, [art. 678](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006430226) (en vigueur depuis le 03/01/1968) et [art. 679](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006430231) ; art. 675, 676, 677 et 680, au [chapitre II du titre IV du livre II du code civil](https://www.legifrance.gouv.fr/codes/section_lc/LEGITEXT000006070721/LEGISCTA000006136253/2025-12-02).
 - Légifrance : [Cour de cassation, 3e chambre civile, 12 novembre 1975, n° 74-11.848](https://www.legifrance.gouv.fr/juri/id/JURITEXT000006995538) ; [code de l'urbanisme, art. A. 424-8](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000035089087) (en vigueur depuis le 01/07/2017).
 :::

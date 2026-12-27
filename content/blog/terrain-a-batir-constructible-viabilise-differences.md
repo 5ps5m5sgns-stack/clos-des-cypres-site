@@ -1,9 +1,9 @@
 ---
-title: Terrain à bâtir, constructible, viabilisé : quelle différence ?
+title: Terrain à bâtir, constructible, viabilisé : les différences
 description: Terrain à bâtir, constructible, viabilisé : un terrain constructible n'a pas toujours l'eau ni l'électricité. Le tableau des différences et où vérifier.
 slug: terrain-a-batir-constructible-viabilise-differences
 date: 2026-10-06
-updated: 2026-11-11
+updated: 2026-12-27
 category: acheter-un-terrain
 tags: terrain à bâtir, terrain constructible, terrain viabilisé, PLUi, certificat d'urbanisme, Géoportail de l'urbanisme
 keyword: terrain à bâtir, constructible, viabilisé
@@ -18,7 +18,7 @@ photos: vignes-oliviers-cassis-terre-agricole=pleine@50% 70%
 
 **Terrain à bâtir, constructible, viabilisé** : trois mots que les annonces mêlent sans qu'ils disent la même chose. « Constructible » renvoie aux règles d'urbanisme, « à bâtir » est d'abord une notion fiscale, « viabilisé » parle des réseaux. En lotissement, le lot doit être constructible, viabilisé et borné, comme les huit [terrains à bâtir de Biver](/terrain-a-batir-gardanne) ; ailleurs, chaque point se vérifie.
 
-Les textes cités sont ceux en vigueur au 09/10/2026. Information générale, non juridique : pour votre dossier, le notaire fait foi. Les mots techniques sont définis dans le [lexique du terrain à bâtir et de la construction](/blog/lexique-terrain-a-batir-construction-maison/).
+Textes lus le 09/10/2026, définitions de Service-Public relues le 27/12/2026. Information générale, non juridique : pour votre dossier, le notaire fait foi. Les mots techniques sont définis dans le [lexique du terrain à bâtir et de la construction](/blog/lexique-terrain-a-batir-construction-maison/).
 
 :::callout L'essentiel
 - **Constructible** : le PLU, le PLUi ou la carte communale (à défaut, le règlement national d'urbanisme) permet d'y construire. Le zonage se lit sur le Géoportail de l'urbanisme, pas sur le cadastre.
@@ -29,7 +29,7 @@ Les textes cités sont ceux en vigueur au 09/10/2026. Information générale, no
 
 ## Terrain à bâtir, constructible, viabilisé : le résumé en un tableau
 
-Tableau : Cinq expressions d'annonce, ce qu'elles disent et ce qu'elles laissent ouvert
+Tableau : Six expressions d'annonce, ce qu'elles disent et ce qu'elles laissent ouvert
 
 | Expression | Ce qu'elle veut dire | Ce qu'elle ne garantit pas | Où vérifier |
 |:-----------|:---------------------|:---------------------------|:------------|
@@ -38,6 +38,7 @@ Tableau : Cinq expressions d'annonce, ce qu'elles disent et ce qu'elles laissent
 | **Terrain à bâtir** (annonce) | Un terrain destiné à recevoir une maison | Zonage, réseaux, bornage : tout reste à contrôler | Annonce, puis documents de vente |
 | **Terrain viabilisé** | Raccordable à la voirie et aux réseaux (eau potable, assainissement, électricité, téléphone) | Que les branchements de la maison soient faits, ni qu'il soit constructible | Vendeur, gestionnaires de réseaux, mairie |
 | **Terrain borné** | Délimité par un acte de bornage | Qu'il soit constructible ou viabilisé | Acte de bornage, notaire |
+| **Terrain avec CU** | Un certificat d'urbanisme a été délivré : il renseigne sur les règles, les taxes et les servitudes | Que votre projet soit autorisé : le CU n'est pas une autorisation d'urbanisme | Le certificat lui-même : type (information ou opérationnel), date, réponse |
 
 ## Terrain constructible : comment savoir si un terrain est constructible ?
 
@@ -54,7 +55,7 @@ Pour un terrain précis, procédez dans cet ordre :
 3. Lisez le règlement écrit de la zone : emprise, hauteur, distances, réseaux.
 4. Faites confirmer à la mairie, puis par un certificat d'urbanisme, gratuit et valable 18 mois ; le CU opérationnel indique aussi l'état des équipements publics existants ou prévus (Service-Public). Voir [certificat d'urbanisme : à quoi sert-il avant d'acheter ?](/blog/certificat-d-urbanisme-terrain-a-batir/).
 
-Risques, argiles, servitudes, débroussaillement : [ce qu'il faut vérifier avant d'acheter un terrain constructible à Gardanne](/blog/verifier-avant-dacheter-terrain-biver-gardanne/) reprend chaque point.
+Le sous-sol compte autant que le zonage : en zone d'exposition moyenne ou forte aux argiles, le vendeur fournit une [étude de sol avant la vente](/blog/etude-de-sol-terrain-a-batir/). Et un terrain constructible n'accepte pas toujours un bassin : voir [comment savoir si un terrain est piscinable](/blog/terrain-piscinable-verifier-avant-achat/). Risques, argiles, servitudes, débroussaillement : [ce qu'il faut vérifier avant d'acheter un terrain constructible à Gardanne](/blog/verifier-avant-dacheter-terrain-biver-gardanne/) reprend chaque point.
 
 ## Zone U, UB, UD, AU, A, N : un terrain y est-il constructible ?
 
@@ -91,9 +92,9 @@ Huit terrains libres de constructeur, proposés par l'aménageur PONTHIEU DH à 
 - [Envoyez-nous un message](/contact)
 :::
 
-## Terrain viabilisé : c'est quoi, et comment savoir s'il l'est ?
+## Terrain viabilisé : définition, et comment savoir s'il l'est
 
-Selon Service-Public, un terrain viabilisé est « raccordable aux voiries et aux réseaux divers (eau potable, assainissement, électricité, téléphone) ». Le code de l'urbanisme emploie d'autres mots : il permet d'exiger « tous travaux nécessaires à la viabilité et à l'équipement » (art. L. 332-15) et interdit d'accorder le permis si des travaux sur les réseaux publics sont nécessaires sans que l'on sache dans quel délai ni par qui ils seront exécutés (art. L. 111-11). Un terrain constructible n'est donc pas nécessairement viabilisé, et ces travaux peuvent coûter cher (notaires.fr).
+La **définition d'un terrain viabilisé** la plus claire vient de Service-Public : il est « raccordable aux voiries et aux réseaux divers (eau potable, assainissement, électricité, téléphone) ». Le code de l'urbanisme emploie d'autres mots : il permet d'exiger « tous travaux nécessaires à la viabilité et à l'équipement » (art. L. 332-15) et interdit d'accorder le permis si des travaux sur les réseaux publics sont nécessaires sans que l'on sache dans quel délai ni par qui ils seront exécutés (art. L. 111-11). Un terrain constructible n'est donc pas nécessairement viabilisé, et ces travaux peuvent coûter cher (notaires.fr).
 
 ![Rue refaite à neuf avec trottoirs clairs, jeunes arbres et lampadaire, entre des maisons de pierre et de grands pins](/images-optimized/blog/terrain-a-batir-constructible-viabilise-differences/rue-eclairage-trottoirs-lambesc.avif "Illustration : une entrée de ville réaménagée à Lambesc (Bouches-du-Rhône). Voirie et éclairage se voient ; l'eau, l'électricité et l'assainissement se vérifient sur plan. § Photo : Mairie de Lambesc, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0), [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Entr%C3%A9e_de_ville_Lambesc.jpg), recadrée"){1600x1067}
 
@@ -112,7 +113,7 @@ Au Clos des Cyprès, les [lots](/lots) seront livrés viabilisés et bornés : l
 
 ## Terrain constructible hors lotissement, en lotissement ou en dent creuse ?
 
-Un lotissement est la division d'un terrain en lots destinés à être bâtis (art. L. 442-1). Le vendeur d'un lot doit livrer un terrain constructible, viabilisé et délimité par un acte de bornage ; sinon, l'acquéreur peut saisir le juge pour demander l'annulation de la vente (Service-Public). Hors lotissement, ces obligations ne sont pas posées de la même façon : chaque point se contrôle.
+Un lotissement est la division d'un terrain en lots destinés à être bâtis (art. L. 442-1). Le vendeur d'un lot doit livrer un terrain constructible, viabilisé et délimité par un acte de [bornage](/blog/bornage-terrain-geometre/) ; sinon, l'acquéreur peut saisir le juge pour demander l'annulation de la vente (Service-Public). Hors lotissement, ces obligations ne sont pas posées de la même façon : chaque point se contrôle.
 
 Tableau : Acheter en lotissement ou hors lotissement
 
@@ -123,7 +124,7 @@ Tableau : Acheter en lotissement ou hors lotissement
 | Rétractation | 10 jours si le lot est vendu sous permis d'aménager | Pas de délai de 10 jours pour un terrain à bâtir (notaires.fr) |
 | Protection de l'acquéreur | Règlement de lotissement et cahier des charges | Condition suspensive d'obtention du permis, « fortement conseillée » (notaires.fr) |
 
-La démarche complète, de la promesse à l'acte : [acheter un terrain en lotissement à Gardanne : les étapes](/blog/guide-acheter-terrain-lotissement-gardanne-biver/). Pour la nature de ces lots, lisez aussi [terrain libre de constructeur : sens, avantages et limites](/blog/terrain-libre-de-constructeur-definition/). Avantages et inconvénients de chaque formule, y compris le lot détaché d'un jardin : [lotissement ou terrain isolé](/blog/lotissement-ou-terrain-isole-avantages-inconvenients/).
+Pour situer ces critères dans le département, voir [les terrains à bâtir dans les Bouches-du-Rhône](/terrain-a-batir-provence). La démarche complète, de la promesse à l'acte : [acheter un terrain en lotissement à Gardanne : les étapes](/blog/guide-acheter-terrain-lotissement-gardanne-biver/). Pour la nature de ces lots, lisez aussi [terrain libre de constructeur : sens, avantages et limites](/blog/terrain-libre-de-constructeur-definition/). Avantages et inconvénients de chaque formule, y compris le lot détaché d'un jardin : [lotissement ou terrain isolé](/blog/lotissement-ou-terrain-isole-avantages-inconvenients/).
 
 ### Qu'est-ce qu'un terrain en dent creuse ?
 
@@ -143,7 +144,7 @@ Un terrain à bâtir est un bien non bâti : il supporte la taxe foncière sur l
 
 ### Un terrain constructible peut-il devenir inconstructible ?
 
-Oui : une commune peut reclasser un terrain en zone agricole ou naturelle en modifiant son PLU. Le propriétaire ne peut invoquer de droits acquis que s'il détient un certificat d'urbanisme en cours de validité, qui maintient les règles 18 mois, ou une autorisation d'urbanisme définitive. En principe, aucune indemnité n'est due, sauf dommage direct, matériel et certain (art. L. 105-1 ; réponse ministérielle du [Sénat](https://www.senat.fr/questions/base/2023/qSEQ230908384.html)). À Gardanne, la modification n° 2 du PLUi était en concertation jusqu'au 31 août 2026 : seule la version en vigueur le jour de la signature compte.
+Oui : une commune peut reclasser un terrain en zone agricole ou naturelle en modifiant son PLU. Le propriétaire ne peut invoquer de droits acquis que s'il détient un certificat d'urbanisme en cours de validité, qui maintient les règles 18 mois, ou une autorisation d'urbanisme définitive. En principe, aucune indemnité n'est due, sauf dommage direct, matériel et certain (art. L. 105-1 ; réponse ministérielle du [Sénat](https://www.senat.fr/questions/base/2023/qSEQ230908384.html)). À Gardanne, l'enquête publique de la modification n° 2 du PLUi est envisagée au printemps 2027 ([Métropole](https://ampmetropole.fr/missions/amenagement-du-territoire-et-urbanisme/planification-et-urbanisme/pays-daix/), page consultée le 27/12/2026) : seule la version en vigueur le jour de la signature compte.
 
 ## Questions fréquentes
 
@@ -153,6 +154,9 @@ Un terrain est constructible quand les règles d'urbanisme permettent d'y constr
 
 ### Terrain viabilisé : c'est quoi ?
 Selon Service-Public, un terrain viabilisé est raccordable à la voirie et aux réseaux divers : eau potable, assainissement, électricité, téléphone. Raccordable ne signifie pas raccordé : demandez jusqu'où va la viabilisation et qui réalise le branchement de la maison. Voir [l'article sur la viabilisation](/blog/viabilisation-terrain-raccordements/).
+
+### Que veut dire « terrain avec CU » dans une annonce ?
+Le terrain a un certificat d'urbanisme. Un CU d'information donne les règles applicables, les taxes et les servitudes ; un CU opérationnel dit aussi si un projet précis est réalisable. Il est valable 18 mois et ne remplace pas le permis de construire (Service-Public). Demandez à lire le document, sa date et sa réponse. Voir [à quoi sert un certificat d'urbanisme](/blog/certificat-d-urbanisme-terrain-a-batir/).
 
 ### Un terrain constructible est-il forcément viabilisé ?
 Non. La constructibilité vient des règles d'urbanisme, la viabilisation des réseaux. Si des travaux sur les réseaux publics sont nécessaires, le permis ne peut pas être accordé tant que leur délai et leur maître d'ouvrage ne sont pas connus (art. L. 111-11). En lotissement, le lot doit être vendu viabilisé.
@@ -174,7 +178,7 @@ Oui : les lots seront livrés viabilisés et bornés, proposés par l'aménageur
 :::
 
 :::source Sources
-- Service-Public, consultées le 09/10/2026 : [obligations du vendeur d'un terrain en lotissement](https://www.service-public.gouv.fr/particuliers/vosdroits/F2484) (vérifiée le 14/10/2026, relue le 11/11/2026), [certificat d'urbanisme](https://www.service-public.gouv.fr/particuliers/vosdroits/F1633) (02/07/2025), [permis de construire](https://www.service-public.gouv.fr/particuliers/vosdroits/F1986) (13/02/2026), [cadastre](https://www.service-public.gouv.fr/particuliers/vosdroits/F14226) (13/03/2025), [assainissement](https://www.service-public.gouv.fr/particuliers/vosdroits/F447) (12/12/2025).
+- Service-Public, consultées le 09/10/2026 : [obligations du vendeur d'un terrain en lotissement](https://www.service-public.gouv.fr/particuliers/vosdroits/F2484) (vérifiée le 14/10/2026, relue le 27/12/2026), [certificat d'urbanisme](https://www.service-public.gouv.fr/particuliers/vosdroits/F1633) (02/07/2025, relue le 27/12/2026), [permis de construire](https://www.service-public.gouv.fr/particuliers/vosdroits/F1986) (13/02/2026), [cadastre](https://www.service-public.gouv.fr/particuliers/vosdroits/F14226) (13/03/2025), [assainissement](https://www.service-public.gouv.fr/particuliers/vosdroits/F447) (12/12/2025).
 - Taxe foncière, Service-Public, consultée le 09/10/2026 : [propriétés non bâties](https://entreprendre.service-public.gouv.fr/vosdroits/F31638) (vérifiée le 21/02/2026) et [propriétés bâties](https://www.service-public.gouv.fr/particuliers/vosdroits/F59) (25/09/2026).
 - [Achat d'un immeuble à bâtir](https://www.impots.gouv.fr/particulier/achat-dun-immeuble-batir), impots.gouv.fr, modifié le 07/01/2026, consulté le 09/10/2026.
 - [La vente d'un terrain à bâtir](https://www.notaires.fr/fr/article/la-vente-dun-terrain-batir), notaires.fr, mis à jour le 18/08/2026, consulté le 09/10/2026.

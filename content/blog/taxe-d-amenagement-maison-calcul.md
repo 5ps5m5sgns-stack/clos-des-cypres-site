@@ -18,19 +18,20 @@ ouverture: a
 photos: piscine-terrasse-vue-de-haut=pleine@45% 40%
 ---
 
-La **taxe d'aménagement** se calcule ainsi : surface taxable × valeur forfaitaire × (taux communal + taux départemental). En 2026, hors Île-de-France, la valeur forfaitaire est de **892 € par m²**, avec un abattement de 50 % sur les 100 premiers m² d'une résidence principale. À Gardanne, les taux publiés pour 2026 donnent 6,55 % au total. Cette taxe, due après la construction, n'est pas dans les frais de notaire : elle se prévoit dans le budget. Les huit [terrains libres de constructeur](/lots) du Clos des Cyprès, à Biver, sont à Gardanne ; le plan, la disponibilité et le prix des lots vous sont communiqués lors de notre échange.
+La **taxe d'aménagement** se calcule ainsi : surface taxable × valeur forfaitaire × (taux communal + taux départemental). En 2026, hors Île-de-France, la valeur forfaitaire est de **892 € par m²**, avec un abattement de 50 % sur les 100 premiers m² d'une résidence principale. À Gardanne, les taux publiés pour 2026 donnent 6,55 % au total, soit environ 4 090 € pour une maison neuve de 120 m². Cette taxe, due après la construction, n'est pas dans les frais de notaire : elle se prévoit dans le budget.
 
-Règles en vigueur au 29/10/2026. Cet article est une information générale, pas un conseil fiscal : seule la mairie et l'administration fiscale font foi pour votre dossier.
+Ces taux concernent aussi les huit [terrains libres de constructeur](/lots) du Clos des Cyprès, à Biver, sur la commune de Gardanne. Règles de la taxe d'aménagement relues le 27/12/2026. Cet article est une information générale, pas un conseil fiscal : seules la mairie et l'administration fiscale font foi pour votre dossier.
 
 :::callout L'essentiel
 - **Formule** : surface taxable × valeur forfaitaire × (taux communal + taux départemental), et un abattement de 50 % sur les 100 premiers m² de la résidence principale (Service-Public, page vérifiée le 01/01/2026).
 - **Valeur 2026** : 892 € par m² hors Île-de-France ; 251 € par m² de piscine.
 - **Taux à Gardanne (2026)** : 5 % communal et 1,55 % départemental, soit 6,55 %, d'après les délibérations publiées. Les taux se revotent : confirmez-les en mairie.
+- **Année à retenir** : celle où le permis de construire est délivré, pour les valeurs comme pour les taux.
 - **Déclaration** dans les 90 jours après l'achèvement des travaux, sur l'espace sécurisé des impôts ; **paiement** en une ou deux fois selon le montant.
 - **Taxe foncière** : une maison neuve peut être exonérée pendant deux ans pour la part communale et intercommunale, si elle est déclarée à temps.
 :::
 
-## Comment se calcule la taxe d'aménagement d'une maison ?
+## Comment se calcule la taxe d'aménagement d'une maison neuve ?
 
 Service-Public donne la formule officielle : (surface taxable × valeur forfaitaire × taux communal) + (surface taxable × valeur forfaitaire × taux départemental). Chaque terme se calcule séparément, puis on les additionne. En Île-de-France, un terme régional s'ajoute ; ce n'est pas le cas à Gardanne.
 
@@ -47,13 +48,19 @@ Tableau : Les valeurs à connaître pour 2026, hors Île-de-France
 
 **La surface taxable n'est pas la surface habitable.** Elle compte les surfaces de plancher closes et couvertes dont la hauteur sous plafond dépasse 1,80 m, sur tous les niveaux (code général des impôts, art. 1635 quater H). Un garage fermé, un étage sous toiture aménagé ou une véranda fermée entrent donc dans le calcul. Les annexes comme le garage ou l'abri de jardin bénéficient de l'abattement avec la résidence principale, dans la limite des 100 premiers m² au total.
 
+### Quelle année compte : celle du permis ou celle des travaux ?
+
+Celle du permis. Les valeurs au mètre carré, les taux, les abattements et les exonérations sont ceux en vigueur **à la date de délivrance du permis de construire initial**, même si la taxe est réclamée après les travaux. Un permis modificatif ne change pas cette date ; la surface taxée, elle, s'apprécie à l'achèvement (BOFiP, BOI-IF-TU-10-40-10).
+
+La valeur forfaitaire est révisée chaque année selon l'indice du coût de la construction. Un permis délivré en 2027 suivra donc la valeur de 2027, et non les 892 € de cette page. Pour un lot, voir [quand le permis de construire peut être accordé en lotissement](/blog/permis-de-construire-lotissement-avant-livraison/).
+
 ## Quel est le taux de la taxe d'aménagement à Gardanne ?
 
 D'après les délibérations de taxe d'aménagement publiées sur data.economie.gouv.fr, le taux de la part communale est de **5 %** (en vigueur depuis le 1er janvier 2026) et celui du département des Bouches-du-Rhône de **1,55 %** (en vigueur depuis le 1er janvier 2022) : **6,55 %** au total. Ces taux peuvent changer chaque année. Avant de chiffrer votre projet, demandez le taux en vigueur au service urbanisme de la mairie, ou utilisez le [simulateur des taxes d'urbanisme](https://www.impots.gouv.fr/simulateur-des-taxes-urbanisme) de l'administration fiscale.
 
 ## Exemples de calcul à Gardanne : 100 m², 120 m², 150 m² et piscine
 
-Hypothèses de tous les exemples : résidence principale, sans exonération, sans stationnement extérieur taxé, **hors redevance d'archéologie préventive**, taux de 6,55 %. Ce sont des estimations ; seul l'avis de la direction des finances publiques fait foi.
+Hypothèses de tous les exemples : résidence principale, sans exonération, sans stationnement extérieur taxé, **hors taxe d'archéologie préventive**, taux de 6,55 %. Ce sont des estimations ; seul l'avis de la direction des finances publiques fait foi.
 
 Tableau : Estimation de la taxe d'aménagement à Gardanne en 2026
 
@@ -63,6 +70,12 @@ Tableau : Estimation de la taxe d'aménagement à Gardanne en 2026
 | Maison de 120 m² | (100 × 446 € + 20 × 892 €) × 6,55 % | environ 4 090 € |
 | Maison de 150 m² | (100 × 446 € + 50 × 892 €) × 6,55 % | environ 5 840 € |
 | Piscine de 32 m² (8 m sur 4 m) | 32 × 251 € × 6,55 % | environ 526 € |
+
+### Faut-il ajouter la taxe d'archéologie préventive ?
+
+Oui, dès que les travaux touchent le sous-sol, quelle que soit la profondeur : c'est le cas d'une maison avec des fondations. Son taux est de **0,40 %**, sur la même valeur forfaitaire et avec le même abattement (Service-Public). Dans nos exemples, elle ajoute environ 178 € pour 100 m², 250 € pour 120 m² et 357 € pour 150 m².
+
+### Pourquoi la taxe augmente-t-elle vite après 100 m² ?
 
 L'abattement de 50 % ne s'applique qu'aux 100 premiers m² : au-delà, chaque mètre carré est taxé à 892 €. Pour comparer ces montants aux autres postes d'un projet, voir le [budget pour construire une maison près d'Aix-en-Provence](/blog/budget-terrain-maison-pres-aix-gardanne/) ; pour la piscine et ses règles, [quelle surface de terrain pour une maison avec piscine](/blog/surface-terrain-maison-piscine/).
 
@@ -79,7 +92,7 @@ Service-Public distingue deux familles.
 
 ## Quand et comment déclarer, puis payer la taxe d'aménagement ?
 
-**La déclaration.** Pour un projet de moins de 3 000 m² de surface de plancher, elle se fait **dans les 90 jours après l'achèvement des travaux**, sur l'espace sécurisé des impôts, ou avec le formulaire à envoyer au centre des impôts fonciers (Service-Public). Sur impots.gouv.fr, après l'obtention du permis, vous pouvez déposer une demande préalable dans « Mes biens immobiliers » en indiquant le type de travaux et la date prévue d'achèvement ; une fois les travaux finis, vous complétez la déclaration, qui sert aussi à calculer la redevance d'archéologie préventive. Cette déclaration n'est pas la déclaration d'achèvement et de conformité des travaux (DAACT), que l'on dépose en mairie. Cette déclaration conditionne aussi l'exonération de taxe foncière de deux ans après l'achèvement : voir [la taxe foncière d'une maison neuve](/blog/taxe-fonciere-maison-neuve-exoneration-declaration-90-jours/).
+**La déclaration.** Pour un projet de moins de 3 000 m² de surface de plancher, elle se fait **dans les 90 jours après l'achèvement des travaux**, sur l'espace sécurisé des impôts, ou avec le formulaire à envoyer au centre des impôts fonciers (Service-Public). Sur impots.gouv.fr, après l'obtention du permis, vous pouvez déposer une demande préalable dans « Mes biens immobiliers » en indiquant le type de travaux et la date prévue d'achèvement ; une fois les travaux finis, vous complétez la déclaration, qui sert aussi à calculer la taxe d'archéologie préventive. Cette déclaration n'est pas la déclaration d'achèvement et de conformité des travaux (DAACT), que l'on dépose en mairie. Cette déclaration conditionne aussi l'exonération de taxe foncière de deux ans après l'achèvement : voir [la taxe foncière d'une maison neuve](/blog/taxe-fonciere-maison-neuve-exoneration-declaration-90-jours/).
 
 **Le paiement.** Pour un projet de moins de 3 000 m² (Service-Public) :
 
@@ -120,6 +133,9 @@ Surface taxable × valeur forfaitaire × (taux communal + taux départemental). 
 ### Quel est le taux de la taxe d'aménagement à Gardanne ?
 D'après les délibérations publiées pour 2026, 5 % pour la commune et 1,55 % pour le département, soit 6,55 % au total. Confirmez-le en mairie : les taux se revotent chaque année.
 
+### Quelle valeur s'applique si le permis est délivré en 2027 ?
+Celle de 2027, avec les taux en vigueur ce jour-là : l'administration retient la date de délivrance du permis initial (BOFiP). La valeur de 892 € par m² concerne les permis délivrés en 2026.
+
 ### Quand faut-il déclarer la taxe d'aménagement ?
 Dans les 90 jours après l'achèvement des travaux, pour un projet de moins de 3 000 m² de surface de plancher, sur l'espace sécurisé des impôts ou avec le formulaire papier (Service-Public).
 
@@ -134,8 +150,8 @@ Elle peut l'être pendant deux ans pour la part communale et intercommunale, sau
 :::
 
 :::source Sources
-- Service-Public, consulté le 29/10/2026 : [Taxe d'aménagement](https://www.service-public.gouv.fr/particuliers/vosdroits/F23263) (vérifié le 01/01/2026).
+- Service-Public, consulté le 27/12/2026 : [Taxe d'aménagement](https://www.service-public.gouv.fr/particuliers/vosdroits/F23263) (vérifié le 01/01/2026) ; [Taxe d'archéologie préventive](https://entreprendre.service-public.gouv.fr/vosdroits/F22286) (vérifié le 20/11/2026).
 - Administration fiscale, consultée le 29/10/2026 : [J'ai fait construire une maison : puis-je bénéficier d'une exonération de taxe foncière ?](https://www.impots.gouv.fr/particulier/questions/jai-fait-construire-une-maison-puis-je-beneficier-dune-exoneration-de-la-0) ; [Je fais construire un logement : que dois-je déclarer ?](https://www.impots.gouv.fr/particulier/questions/je-fais-construire-un-logement-que-dois-je-declarer-et-sur-quel-formulaire) ; [simulateur des taxes d'urbanisme](https://www.impots.gouv.fr/simulateur-des-taxes-urbanisme).
-- Bulletin officiel des finances publiques, consulté le 27/12/2026 : [BOI-IF-TU-10-30-10](https://bofip.impots.gouv.fr/bofip/14042-PGP.html/identifiant=BOI-IF-TU-10-30-10-20260826) (assiette de la taxe, art. 1635 quater H du code général des impôts, version du 26/08/2026) ; [BOI-IF-TU-10-20-40](https://bofip.impots.gouv.fr/bofip/13979-PGP.html/identifiant=BOI-IF-TU-10-20-40-20251231) (exonérations facultatives, art. 1635 quater E, version du 31/12/2025).
+- Bulletin officiel des finances publiques, consulté le 27/12/2026 : [BOI-IF-TU-10-30-10](https://bofip.impots.gouv.fr/bofip/14042-PGP.html/identifiant=BOI-IF-TU-10-30-10-20260826) (assiette de la taxe, art. 1635 quater H du code général des impôts, version du 26/08/2026) ; [BOI-IF-TU-10-40-10](https://bofip.impots.gouv.fr/bofip/14047-PGP.html/identifiant=BOI-IF-TU-10-40-10-20260826) (date à retenir pour les valeurs et les taux, art. 1635 quater F, version du 26/08/2026) ; [BOI-IF-TU-10-20-40](https://bofip.impots.gouv.fr/bofip/13979-PGP.html/identifiant=BOI-IF-TU-10-20-40-20251231) (exonérations facultatives, art. 1635 quater E, version du 31/12/2025).
 - [Délibérations de taxe d'aménagement](https://data.economie.gouv.fr/explore/dataset/delta_deliberation_tam_17_01_23/), data.economie.gouv.fr, consulté le 27/12/2026 : Gardanne, part communale 5 % et exonération de 40 % des logements financés par un PTZ (date d'effet 01/01/2026) ; Bouches-du-Rhône, part départementale 1,55 % (date d'effet 01/01/2022).
 :::

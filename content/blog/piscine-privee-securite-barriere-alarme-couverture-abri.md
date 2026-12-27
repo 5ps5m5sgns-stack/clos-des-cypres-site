@@ -22,12 +22,13 @@ photos: ouverture-piscine-pinede-saint-cannat=pleine@50% 70%
 cadrage: 50% 62%
 ---
 
-La **sécurité d'une piscine privée** est obligatoire : une piscine enterrée et privative doit être équipée d'**un** dispositif de sécurité contre la noyade, à choisir parmi quatre : une barrière de protection, une alarme, une couverture de sécurité ou un abri (code de la construction et de l'habitation, art. L. 134-10). Sans dispositif, l'amende est de 45 000 €.
+La **sécurité d'une piscine privée** est obligatoire : une piscine de plein air, enterrée ou semi-enterrée, doit être équipée d'**un** dispositif de sécurité contre la noyade, à choisir parmi quatre : une barrière de protection, une alarme, une couverture de sécurité ou un abri (code de la construction et de l'habitation, art. L. 134-10). Une alarme conforme suffit donc, comme une barrière. Sans dispositif, l'amende est de 45 000 €.
 
-Ces règles concernent les piscines des maisons construites sur les terrains en lotissement, comme les huit [terrains du Clos des Cyprès](/lots), à Biver. Les règles citées sont celles de la fiche Service-Public vérifiée le 13/02/2026, relue le 11/11/2026. Cet article est une information générale, pas un conseil juridique.
+Ces règles concernent les piscines des maisons construites sur les terrains en lotissement, comme les huit [terrains du Clos des Cyprès](/lots), à Biver. Les règles citées sont celles de la fiche Service-Public vérifiée le 13/02/2026, relue le 27/12/2026. Cet article est une information générale, pas un conseil juridique.
 
 :::callout L'essentiel
-- Obligation : un dispositif de sécurité pour toute piscine enterrée privative, neuve ou existante, à usage individuel ou collectif.
+- Obligation : un dispositif de sécurité pour toute piscine privée de plein air, enterrée ou semi-enterrée, neuve ou existante, à usage individuel ou collectif.
+- Non concernées : les piscines situées dans un bâtiment, posées sur le sol, gonflables ou démontables.
 - Choix : un seul dispositif parmi barrière (NF P90-306), alarme (NF P90-307), couverture de sécurité (NF P90-308) et abri (NF P90-309).
 - Information : le vendeur ou l'installateur remet une note technique d'information au propriétaire.
 - Sanction : amende de 45 000 € en l'absence de dispositif.
@@ -36,7 +37,9 @@ Ces règles concernent les piscines des maisons construites sur les terrains en 
 
 ## Sécurité d'une piscine privée : quelle obligation, pour quelles piscines ?
 
-Selon Service-Public, l'obligation vise les piscines **enterrées** et **privatives**. Elle s'applique aux piscines neuves comme aux piscines existantes, qu'elles servent à une famille ou, par exemple, à une résidence, tant qu'elles restent privatives. La fiche ne traite pas des piscines hors-sol : pour elles, renseignez-vous auprès du fabricant et de la mairie.
+Selon Service-Public, l'obligation vise les piscines **enterrées**, **non couvertes** et **privatives**. Elle s'applique aux piscines neuves comme aux piscines existantes, qu'elles servent à une famille ou, par exemple, à une résidence, tant qu'elles restent privatives.
+
+Le ministère chargé du logement précise la limite : sont concernés les bassins de plein air **enterrés ou semi-enterrés**. Les piscines situées dans un bâtiment et celles qui sont posées sur le sol, gonflables ou démontables, ne le sont pas. La surveillance des enfants reste indispensable autour de tous les bassins.
 
 L'obligation tient en une phrase : il faut installer **un seul** des quatre dispositifs ci-dessous. Le propriétaire peut les installer lui-même, ou passer par le vendeur ou un installateur.
 
@@ -64,6 +67,16 @@ Le texte n'en impose qu'un. Le choix dépend du terrain et de l'usage :
 
 Service-Public recommande aussi de disposer près de la piscine d'une perche, d'une bouée et d'un téléphone pour alerter les secours. Aucun dispositif ne remplace la surveillance permanente d'un adulte.
 
+## Une alarme de piscine suffit-elle pour une piscine privée ?
+
+Oui : l'alarme est l'un des quatre dispositifs admis, et un seul est exigé. Elle doit remplir trois conditions (Service-Public) :
+
+- **détecter** tout franchissement par un enfant de moins de 5 ans et déclencher une **sirène** ;
+- avoir des **commandes** d'activation et de désactivation qu'un enfant de moins de 5 ans ne peut pas utiliser ;
+- ne pas se déclencher **sans raison**.
+
+Une alarme conforme à la norme NF P90-307 est considérée comme répondant à ces exigences : cherchez la référence sur l'emballage. Le ministère rappelle qu'une alarme ne protège que si elle est en état de fonctionnement normal, et qu'une barrière, une couverture ou un abri ne protègent que verrouillés. L'alarme prévient, elle ne ferme pas le bassin : il faut un adulte assez proche pour intervenir.
+
 ## Qui installe le dispositif, et quelle note remettre ?
 
 Le dispositif peut être installé par le propriétaire, le vendeur ou un installateur. Le vendeur ou l'installateur doit remettre au propriétaire une **note technique d'information** : caractéristiques, fonctionnement et entretien du dispositif, et mesures générales de prévention contre la noyade (Service-Public). Conservez cette note.
@@ -85,10 +98,11 @@ Les huit terrains du Clos des Cyprès sont libres de constructeur. Le plan, la d
 
 ## Piscine avant l'achat du terrain : ce qu'il faut ajouter à la liste
 
-La sécurité vient en plus des autres règles d'une piscine. Avant de choisir un terrain, trois sujets se traitent à part :
+La sécurité vient en plus des autres règles d'une piscine. Avant de choisir un terrain, quatre sujets se traitent à part :
 
+- **Le terrain** : place, sol, pente et zones à risques décident si le bassin est possible. Voir [comment savoir si un terrain est piscinable](/blog/terrain-piscinable-verifier-avant-achat/).
 - **L'urbanisme** : déclaration préalable ou permis selon la taille du bassin, emprise, reculs. Voir [la surface de terrain pour une maison avec piscine](/blog/surface-terrain-maison-piscine/).
-- **La clôture** : une barrière de sécurité normalisée n'est pas une clôture d'urbanisme. Le règlement du lotissement et le PLUi encadrent la clôture ; la barrière NF P90-306 protège le bassin. Voir [haie, arbres et clôture en limite de propriété](/blog/haie-arbres-cloture-limite-terrain-distances/).
+- **La clôture** : une barrière de sécurité normalisée n'est pas une clôture d'urbanisme. Le règlement du lotissement et le PLUi encadrent la clôture ; la barrière NF P90-306 protège le bassin. Voir [la clôture à Gardanne : hauteur et déclaration](/blog/cloture-gardanne-regles-plui-declaration-prealable/) et [haie, arbres et clôture en limite de propriété](/blog/haie-arbres-cloture-limite-terrain-distances/).
 - **La taxe** : une piscine entre dans la taxe d'aménagement. Voir [la taxe d'aménagement d'une maison](/blog/taxe-d-amenagement-maison-calcul/).
 
 ## Avant de poser une piscine : la liste
@@ -103,7 +117,7 @@ La sécurité vient en plus des autres règles d'une piscine. Avant de choisir u
 
 :::faq
 ### La sécurité d'une piscine est-elle obligatoire chez un particulier ?
-Oui, pour toute piscine enterrée privative : un dispositif de sécurité contre la noyade est obligatoire, qu'elle soit neuve ou existante (Service-Public ; code de la construction et de l'habitation, art. L. 134-10).
+Oui, pour toute piscine privée de plein air, enterrée ou semi-enterrée : un dispositif de sécurité contre la noyade est obligatoire, qu'elle soit neuve ou existante (Service-Public ; code de la construction et de l'habitation, art. L. 134-10).
 
 ### Faut-il installer les quatre dispositifs ?
 Non, un seul suffit : barrière, alarme, couverture de sécurité ou abri (Service-Public).
@@ -121,13 +135,17 @@ Oui : le dispositif doit être installé et opérationnel avant l'arrivée du lo
 Les deux répondent à l'obligation si elles sont conformes à leur norme. La barrière empêche un enfant de moins de 5 ans de passer sans l'aide d'un adulte ; l'alarme ne bloque rien, elle signale le franchissement, à condition d'être activée. Aucune ne remplace la surveillance d'un adulte.
 
 ### Une piscine hors-sol doit-elle avoir un dispositif de sécurité ?
-L'obligation décrite par Service-Public vise les piscines enterrées et privatives. La fiche ne traite pas des piscines hors-sol : renseignez-vous auprès du fabricant et de la mairie.
+Non, pas au titre de cette obligation : les piscines posées sur le sol, gonflables ou démontables ne sont pas concernées (ministère chargé du logement). Un bassin semi-enterré l'est. Une piscine hors-sol demande la même surveillance d'un adulte.
+
+### Un spa ou un jacuzzi est-il concerné ?
+Oui, s'il est installé en plein air et enterré ou semi-enterré : le ministère le considère comme un bassin destiné à la baignade, sans seuil de taille. Un spa simplement posé sur le sol suit la règle des piscines posées sur le sol. Les mares et les bassins d'ornement ne sont pas visés.
 
 ### Peut-on installer soi-même une barrière ou une alarme de piscine ?
 Oui, le propriétaire peut installer le dispositif lui-même. Vérifiez la norme sur l'emballage : NF P90-306 pour une barrière, NF P90-307 pour une alarme (Service-Public).
 :::
 
 :::source Sources
-- Service-Public, consulté le 11/11/2026 : [Dispositif de sécurité des piscines privées](https://www.service-public.gouv.fr/particuliers/vosdroits/F1722) (vérifié le 13/02/2026).
+- Service-Public, consulté le 27/12/2026 : [Dispositif de sécurité des piscines privées](https://www.service-public.gouv.fr/particuliers/vosdroits/F1722) (vérifié le 13/02/2026).
+- Ministère chargé du logement, consultés le 27/12/2026 : [Sécurité face aux accidents de la vie courante : piscines](https://www.ecologie.gouv.fr/politiques-publiques/securite-face-aux-accidents-vie-courante-piscines-portes-automatiques-garage) (mise à jour le 15/06/2022) et [Protection des piscines, questions-réponses](https://www.ecologie.gouv.fr/politiques-publiques/protection-piscines-portes-garages) (27/10/2016). Ces pages citent l'ancienne numérotation du code (art. L. 128-1 à L. 128-3).
 - Textes cités par Service-Public, à consulter sur [Légifrance](https://www.legifrance.gouv.fr/) : code de la construction et de l'habitation, art. L. 134-10, D. 134-51 à D. 134-54 et L. 183-13.
 :::

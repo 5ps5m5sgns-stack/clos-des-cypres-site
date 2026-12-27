@@ -3,6 +3,7 @@ title: Promesse de vente terrain lotissement : jusqu'à l'acte
 description: Promesse de vente terrain lotissement : promesse ou compromis, indemnité d'immobilisation, rétractation, conditions suspensives, puis acte chez le notaire.
 slug: promesse-de-vente-terrain-lotissement
 date: 2026-10-14
+updated: 2026-12-27
 category: acheter-un-terrain
 tags: promesse de vente, compromis de vente, indemnité d'immobilisation, délai de rétractation, conditions suspensives, lotissement
 keyword: promesse de vente terrain lotissement
@@ -79,7 +80,7 @@ Une promesse de plus de 18 mois consentie par une personne physique doit en outr
 - le délai démarre le lendemain de la première présentation de la lettre ; un dernier jour férié ou de week-end le prolonge au premier jour ouvrable ;
 - la rétractation se notifie au vendeur par lettre recommandée, et l'indemnité est rendue sous 21 jours.
 
-Ce droit ne vaut que sous permis d'aménager : sous simple déclaration préalable, nul ne peut se rétracter. Le contrat de construction de maison individuelle suit son propre régime (l'article L. 231-4 renvoie à la rétractation de l'article L. 271-1).
+Ce droit ne vaut que sous permis d'aménager : sous simple déclaration préalable, nul ne peut se rétracter. Les autres écarts sont dans [lotissement ou terrain isolé : avantages et inconvénients](/blog/lotissement-ou-terrain-isole-avantages-inconvenients/). Le contrat de construction de maison individuelle suit son propre régime (l'article L. 231-4 renvoie à la rétractation de l'article L. 271-1).
 
 ## Promesse de vente terrain lotissement : quelles conditions suspensives prévoir ?
 
@@ -117,7 +118,7 @@ La promesse décrit aussi le lot, son [bornage](/blog/bornage-terrain-geometre/)
 
 ![Maisons aux toits de tuiles entourées de jardins et de cyprès, devant une plaine boisée du pays d'Aix](/images-optimized/blog/promesse-de-vente-terrain-lotissement/maisons-cabries-panorama-pays-d-aix.avif "Illustration : le quartier récent de Cabriès (Bouches-du-Rhône), vu des remparts. Ce n'est pas le Clos des Cyprès. § Photo : [René Hourdry](https://commons.wikimedia.org/wiki/User:Renhour48), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0), [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Cabri%C3%A8s_Panorama_1.jpg), recadrée"){1600x1067}
 
-Lisez ces pièces avant de signer : le [règlement et le cahier des charges](/blog/reglement-lotissement-cahier-des-charges/) fixent ce que vous pourrez construire. L'annonce du terrain doit aussi signaler une obligation éventuelle de [débroussaillement](/blog/debroussaillement-obligatoire-terrain-provence/).
+Lisez ces pièces avant de signer : le [règlement et le cahier des charges](/blog/reglement-lotissement-cahier-des-charges/) fixent ce que vous pourrez construire. Si vous prévoyez une piscine, vérifiez avant de signer que [le terrain est piscinable](/blog/terrain-piscinable-verifier-avant-achat/). L'annonce du terrain doit aussi signaler une obligation éventuelle de [débroussaillement](/blog/debroussaillement-obligatoire-terrain-provence/).
 
 ## Compromis de vente terrain : les étapes jusqu'à l'acte, et qui fait quoi ?
 
@@ -157,6 +158,9 @@ Hors lotissement, il n'y en a pas (Service-Public). Pour un lot sous permis d'am
 ### Peut-on signer un compromis de vente pour un terrain en lotissement ?
 Selon Service-Public, après le permis d'aménager, seule une promesse unilatérale peut être signée ; le compromis est décrit pour les terrains hors lotissement. Faites confirmer par le notaire la forme de l'avant-contrat proposé.
 
+### Le vendeur peut-il se rétracter après la promesse ?
+Non. Selon Service-Public, seul l'acquéreur d'un lot sous permis d'aménager peut se rétracter, pendant dix jours ; le vendeur, lui, est engagé dès la signature.
+
 ### Quel dépôt de garantie ou quelle indemnité d'immobilisation pour un terrain ?
 Pour un lot sous permis d'aménager : une indemnité de 5 % du prix au plus, en compte bloqué (art. L. 442-8 et R. 442-12). Hors lotissement, la somme est libre ; Service-Public indique 5 % à 10 % en principe.
 
@@ -166,12 +170,15 @@ Le prêt (un mois minimum), l'obtention du permis de construire et l'absence de 
 ### Quel délai entre la promesse et l'acte de vente d'un terrain ?
 Hors lotissement, Service-Public cite trois mois pour lever l'option, et trois à quatre mois jusqu'à l'acte après un compromis. En lotissement, le délai est libre : l'acte suit en principe l'achèvement des équipements collectifs. Au Clos des Cyprès, il est prévu à la livraison, en mars 2027, sous réserve du chantier.
 
+### Peut-on prolonger une promesse de vente ?
+Oui, si les deux parties sont d'accord avant la fin du délai prévu : elles signent un avenant, qui décale la date de l'acte de vente (Service-Public).
+
 ### Peut-on acheter un terrain avant la viabilisation ?
 La promesse, oui, dès le permis d'aménager. L'acte, en principe après l'achèvement des équipements collectifs, sauf autorisation de vendre avant travaux avec garantie ou somme consignée (art. R. 442-13). Au Clos des Cyprès, les terrains sont livrés viabilisés et l'acte se signe à la livraison.
 :::
 
 :::source Sources
-- Service-Public, consultés le 14/10/2026 : [promesse de vente en lotissement](https://www.service-public.gouv.fr/particuliers/vosdroits/F16455) (vérifiée le 06/10/2026), [obligations du vendeur en lotissement](https://www.service-public.gouv.fr/particuliers/vosdroits/F2484) (20/06/2025), [acte de vente en lotissement](https://www.service-public.gouv.fr/particuliers/vosdroits/F12702) (08/10/2026) et [promesse de vente d'un terrain isolé à bâtir](https://www.service-public.gouv.fr/particuliers/vosdroits/F2057) (24/06/2025).
+- Service-Public, consultés le 14/10/2026 : [promesse de vente en lotissement](https://www.service-public.gouv.fr/particuliers/vosdroits/F16455) (vérifiée le 06/10/2026), [obligations du vendeur en lotissement](https://www.service-public.gouv.fr/particuliers/vosdroits/F2484) (14/10/2026, relue le 27/12/2026), [acte de vente en lotissement](https://www.service-public.gouv.fr/particuliers/vosdroits/F12702) (08/10/2026) et [promesse de vente d'un terrain isolé à bâtir](https://www.service-public.gouv.fr/particuliers/vosdroits/F2057) (24/06/2025).
 - Code de l'urbanisme (Légifrance), consulté le 14/10/2026 : [L. 442-4](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006815993), [L. 442-7](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006815996), [L. 442-8](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000037667953), [R. 442-11](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000047280445), [R. 442-12](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006819520), [R. 442-13](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006819794), [R. 442-14](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006819486), [R. 442-15](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006820124), [R. 442-18](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000025430929), [R. 423-23](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006819920), [R. 462-1](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000054550601) et [R. 600-2](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006820365).
 - Légifrance, consulté le 14/10/2026 : code de la construction et de l'habitation, [L. 231-4](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006824494), [L. 271-1](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000037667917), [L. 290-1](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000020466368) et [L. 290-2](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000025577176) ; code de la consommation, [L. 313-1](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000032316060) et [L. 313-41](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000032433227) ; code civil, [art. 1304](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000032041879), [1304-3](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000032029498), [1304-6](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000032029504) et [1589-2](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006441326).
 - ANIL, consulté le 14/10/2026 : [absence de droit de rétractation pour un terrain à bâtir](https://www.anil.org/jurisprudences-absence-droit-retractation-vente-terrain-batir/) (Cour de cassation, 3e chambre civile, 4 février 2016, n° 15-11140).

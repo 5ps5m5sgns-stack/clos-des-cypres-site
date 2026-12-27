@@ -3,6 +3,7 @@ title: Histoire de Biver à Gardanne : un quartier né d'un puits
 description: Histoire de Biver à Gardanne : puits creusé en 1891, galerie de la Mer, ingénieur Ernest Biver, terrils des Molx, sainte Barbe, mine fermée en 2003.
 slug: histoire-de-biver-gardanne-puits-terrils-sainte-barbe
 date: 2026-11-11
+updated: 2026-12-27
 category: vivre-a-gardanne-biver
 tags: Biver, Gardanne, histoire, mine de lignite, puits Biver, Ernest Biver, terrils, sainte Barbe, galerie de la Mer, bassin minier de Provence
 keyword: histoire de Biver
@@ -21,7 +22,7 @@ cadrage: 27% 50%
 photos: terrils-et-hameau-de-biver=bord-droit, statue-sainte-barbe-biver=encadree
 ---
 
-**L'histoire de Biver** commence avec un puits de mine : en 1891-1892, une société de charbonnages creuse à Gardanne le puits Biver, profond de 275 m. Autour de lui, des alignements de maisonnettes logent les mineurs au début du XXe siècle. Le puits s'arrête en mai 1950, la mine de Gardanne ferme en 2003, et il reste au quartier ses terrils, ses noms de quartiers évocateurs et la statue de sainte Barbe.
+**L'histoire de Biver** commence avec un puits de mine : en 1891-1892, une société de charbonnages creuse à Gardanne le puits Biver, profond de 275 m. Autour de lui, des alignements de maisonnettes logent les mineurs au début du XXe siècle. Le puits s'arrête en mai 1950, la mine de Gardanne ferme en 2003, et il reste au quartier ses terrils, ses noms de quartiers évocateurs et la statue de sainte Barbe. Biver n'est pas une ville à part : c'est un quartier de la commune de Gardanne, dans les Bouches-du-Rhône (code postal 13120).
 
 Le Clos des Cyprès, à Biver, compte huit [terrains à bâtir](/lots) libres de constructeur ; le plan, la disponibilité et le prix des lots sont communiqués lors de notre échange. Cet article raconte le quartier d'après des sources scientifiques et publiques datées (CNRS, GEODERIS, mairie de Gardanne, préfecture). Il ne dit rien du risque d'un lot en particulier : pour cela, voir [ce qu'il faut vérifier avant d'acheter à Gardanne](/blog/verifier-avant-dacheter-terrain-biver-gardanne/).
 
@@ -89,7 +90,9 @@ Au centre de Biver se dresse une statue de sainte Barbe. D'après la plaque de s
 
 ## Après la mine : Gardanne depuis 2003
 
-La mine ferme en 2003 et la commune rachète le foncier du site. Celui du puits Yvon-Morandat, 14 hectares, a été réaménagé en pôle d'activités consacré au développement durable et à l'innovation, avec un label écoquartier (Banque des Territoires, 7 avril 2021). Pour la vie quotidienne d'aujourd'hui (écoles à environ 400 m, commerces, gare TER), voir [vivre à Gardanne et à Biver](/blog/vivre-a-gardanne-et-biver/) et [les écoles de Gardanne et de Biver](/blog/ecoles-gardanne-biver-liste-officielle/).
+La mine ferme en 2003 et la commune rachète le foncier du site. Celui du puits Yvon-Morandat, 14 hectares, a été réaménagé en pôle d'activités consacré au développement durable et à l'innovation, avec un label écoquartier (Banque des Territoires, 7 avril 2021). L'office de tourisme de Gardanne propose aussi, sur réservation, une visite guidée « sur les traces de la mine » dans la cité minière de Biver (mairie de Gardanne).
+
+Pour la vie quotidienne d'aujourd'hui (écoles à environ 400 m, commerces, gare TER), voir [vivre à Gardanne et à Biver](/blog/vivre-a-gardanne-et-biver/) et [les écoles de Gardanne et de Biver](/blog/ecoles-gardanne-biver-liste-officielle/). La carte et les distances depuis le lotissement sont sur la page [Biver et ses environs](/environnement).
 
 ## Passé minier : que vérifier avant d'acheter ?
 
@@ -98,6 +101,12 @@ Le passé minier du bassin justifie de vérifier chaque parcelle. La préfecture
 ## Questions fréquentes
 
 :::faq
+### Biver est-il une ville ou une commune ?
+Ni l'une ni l'autre : Biver est un quartier de Gardanne, commune des Bouches-du-Rhône. Les démarches (état civil, urbanisme, inscription à l'école) se font donc à la mairie de Gardanne. On parle aussi du « hameau de Biver », nom repris dans l'adresse de ses deux écoles élémentaires (annuaire de l'éducation).
+
+### Quel est le code postal de Biver ?
+Le code postal de Biver est 13120, le même que celui de Gardanne. Le code INSEE de la commune est 13041 (Base adresse nationale).
+
 ### D'où vient le nom de Biver ?
 Du puits Biver, creusé en 1891-1892 à Gardanne et nommé d'après son concepteur, l'ingénieur Ernest Biver. Le quartier s'est formé autour du puits au début du XXe siècle (OHM Bassin minier de Provence ; mairie de Gardanne).
 
@@ -117,7 +126,8 @@ Le passé minier du bassin impose de vérifier la parcelle. La préfecture publi
 :::source Sources
 - Jacques Autran, Thierry Lochard, Raymond Monteau, [L'exploitation dans le bassin minier de Provence : quartiers, puits et galeries](https://ohm-provence.in2p3.fr/images/IMG/pdf/tohm_quartiers_puits_web.pdf), TOHM 2, CNRS – OHM Bassin minier de Provence, 2014, consulté le 11/11/2026.
 - GEODERIS, [Bassin lignitifère de Provence : révision des aléas échauffement, tassement et glissement sur les dépôts liés à l'exploitation minière sur les communes de Gardanne, Gréasque, La Bouilladisse, Mimet et Simiane-Collongue](https://www.bouches-du-rhone.gouv.fr/index.php/contenu/telechargement/43957/249373/file/Rapport_etude_depots2_2021-039DE.pdf), rapport 2021/039DE du 18/03/2021, consulté le 11/11/2026.
-- Mairie de Gardanne, [Patrimoine et balades](https://www.ville-gardanne.fr/culture-et-tourisme/tourisme/patrimoine-et-balades/) (section « Le Quartier Biver »), consultée le 11/11/2026.
+- Mairie de Gardanne, [Patrimoine et balades](https://www.ville-gardanne.fr/culture-et-tourisme/tourisme/patrimoine-et-balades/) (sections « Le Quartier Biver » et « Visites guidées »), consultée le 27/12/2026.
+- [Base adresse nationale](https://adresse.data.gouv.fr/) (Biver, 13120 Gardanne), et ministère de l'Éducation nationale, [Annuaire de l'éducation](https://data.education.gouv.fr/explore/dataset/fr-en-annuaire-education/) (commune de Gardanne), consultés le 27/12/2026.
 - Banque des Territoires, [Une ancienne mine reconvertie en pôle économique durable et innovant à Gardanne (13)](https://www.banquedesterritoires.fr/une-ancienne-mine-reconvertie-en-pole-economique-durable-et-innovant-gardanne-13), 7 avril 2021, consulté le 11/11/2026.
 - Préfecture des Bouches-du-Rhône, [Gardanne : plans de prévention des risques naturels ou miniers approuvés](https://www.bouches-du-rhone.gouv.fr/Actions-de-l-Etat/Environnement-risques-naturels-et-technologiques/La-prevention/Les-plans-de-prevention-des-risques-naturels-ou-miniers-approuves-dans-les-Bouches-du-Rhone/GARDANNE) (page mise à jour le 26/04/2023), consultée le 11/11/2026.
 - Service-Public, [Quelles sont les obligations du vendeur d'un terrain en lotissement ?](https://www.service-public.gouv.fr/particuliers/vosdroits/F2484) (page vérifiée le 14/10/2026), consultée le 11/11/2026.

@@ -52,7 +52,9 @@ Les délais d'instruction viennent du code de l'urbanisme (art. R. 423-23 pour l
 
 ## Quel plan d'urbanisme s'applique à Gardanne ?
 
-Gardanne n'a plus de PLU communal. Le PLUi du Pays d'Aix, approuvé le 5 décembre 2024 par la Métropole Aix-Marseille-Provence, est opposable depuis le 19 décembre 2024 ([mairie de Gardanne](https://www.ville-gardanne.fr/vivre-a-gardanne/urbanisme/plan-local-durbanisme/)). Sa modification n° 1 a été approuvée le 15 décembre 2025 ; une modification n° 2 était en concertation jusqu'au 31 août 2026. Seule compte la version en vigueur le jour du dépôt.
+Gardanne n'a plus de PLU communal. Le PLUi du Pays d'Aix, approuvé le 5 décembre 2024 par la Métropole Aix-Marseille-Provence, est opposable depuis le 19 décembre 2024 ([mairie de Gardanne](https://www.ville-gardanne.fr/vivre-a-gardanne/urbanisme/plan-local-durbanisme/)). Sa modification n° 1 a été approuvée le 15 décembre 2025.
+
+Trois autres procédures sont en cours ([Métropole Aix-Marseille-Provence](https://ampmetropole.fr/missions/amenagement-du-territoire-et-urbanisme/planification-et-urbanisme/pays-daix/), page consultée le 27/12/2026) : la révision allégée n° 1, à présenter au conseil de la Métropole au premier trimestre 2027 ; la modification n° 2, dont l'enquête publique est envisagée au printemps 2027 ; la modification simple n° 3, prescrite le 10 novembre 2026. Seule compte la version en vigueur le jour du dépôt.
 
 La [carte interactive de la Métropole](https://experience.arcgis.com/experience/63f2a06902094415afb1c6e22d36ea12) donne la zone de chaque parcelle. À Gardanne, on trouve notamment des zones urbaines UA, UB, UC, UD, UE et UF, et des zones agricoles et naturelles où une maison neuve est en principe très limitée. Exemple de règle utile pour un projet de maison : en zone UD, à dominante pavillonnaire, au moins 20 % du terrain reste en pleine terre, 30 % dans les secteurs UDa, UDa1 et UDb (règlement, partie B, article UD 6.1). Les clôtures suivent aussi des règles précises : voir [clôture à Gardanne : hauteur, PLUi et déclaration préalable](/blog/cloture-gardanne-regles-plui-declaration-prealable/).
 
@@ -63,7 +65,8 @@ L'état des risques de l'adresse fait foi ; il est remis par le vendeur, même p
 - **le retrait-gonflement des argiles** : la commune est en exposition forte ou moyenne. Le vendeur d'un terrain constructible fournit une étude géotechnique préalable (G1) ; la maison est ensuite conçue avec une étude G2 ou selon des techniques de construction fixées par arrêté. Voir [l'étude de sol d'un terrain à bâtir](/blog/etude-de-sol-terrain-a-batir/) ;
 - **le risque minier** : un plan de prévention approuvé le 9 mars 2023 délimite des zones d'interdiction et de prescriptions ;
 - **le feu de forêt** : dans le périmètre soumis aux obligations de débroussaillement, une parcelle en zone urbaine ou en lotissement est débroussaillée sur toute sa surface, et 50 m autour d'un chantier (arrêté préfectoral du 15 octobre 2025) ;
-- **l'inondation par ruissellement**, selon les secteurs repérés au plan 4.2-D du PLUi, et le séisme (zone 3, modérée).
+- **l'inondation par ruissellement**, selon les secteurs repérés au plan 4.2-D du PLUi. La Métropole met aussi en ligne [des cartes d'aléas](https://ampmetropole.fr/missions/amenagement-du-territoire-et-urbanisme/planification-et-urbanisme/pays-daix/) qui couvrent Gardanne et qu'elle présente comme l'étude de référence sur le ruissellement ;
+- **le séisme** (zone 3, modérée).
 
 Le détail, commune par commune et risque par risque, est dans [terrain constructible à Gardanne : ce qu'il faut vérifier](/blog/verifier-avant-dacheter-terrain-biver-gardanne/).
 
@@ -72,11 +75,15 @@ Le détail, commune par commune et risque par risque, est dans [terrain construc
 Biver fait partie de la commune de Gardanne : toutes les demandes vont à la mairie de Gardanne.
 
 - **En ligne** : la commune reçoit les demandes d'urbanisme par voie électronique depuis le 1er janvier 2022, sur le [guichet unique de l'urbanisme](https://urbanisme.ville-gardanne.fr/guichet-unique) ([mairie de Gardanne](https://www.ville-gardanne.fr/vivre-a-gardanne/urbanisme/depot-des-demandes-durbanisme-en-ligne/)).
-- **Sur place** : direction de l'urbanisme, bâtiment Saint-Roch, avenue de Nice, 13120 Gardanne, 04 42 51 79 62, de 8 h 30 à 12 h et de 13 h 30 à 17 h, sauf les mardis et jeudis (horaires relevés le 14/12/2026).
+- **Sur place** : au service urbanisme de la mairie (adresse et horaires ci-dessous).
 
-Le dossier de permis d'une maison individuelle comprend les pièces PCMI1 à PCMI8 et l'attestation RE2020 ; au-delà de 150 m² de surface de plancher, le projet doit être établi par un architecte. La liste complète est dans [le dossier de permis de construire d'une maison](/blog/permis-de-construire-maison-individuelle-dossier/).
+Le dossier de permis d'une maison individuelle comprend les pièces PCMI1 à PCMI8 et l'attestation [RE2020 de la maison individuelle](/blog/re2020-maison-individuelle-ce-qui-change/) ; au-delà de 150 m² de surface de plancher, le projet doit être établi par un architecte. Sur un lot issu d'un permis d'aménager, les pièces PCMI6 à PCMI8 ne sont pas exigées. La liste complète est dans [le dossier de permis de construire d'une maison](/blog/permis-de-construire-maison-individuelle-dossier/).
 
 **Dans un lotissement**, le permis d'un lot peut être accordé à l'achèvement des travaux d'aménagement, ou plus tôt si le lotisseur a obtenu l'autorisation de vendre avant travaux et certifie l'achèvement des équipements du lot (code de l'urbanisme, art. R. 442-18). Le détail est dans [le permis de construire en lotissement avant la livraison](/blog/permis-de-construire-lotissement-avant-livraison/). Au Clos des Cyprès, la livraison des lots viabilisés est prévue en mars 2027 ; le calendrier du permis se précise avec l'aménageur et le notaire.
+
+### Service urbanisme de Gardanne : adresse, téléphone et horaires
+
+Le service urbanisme de Gardanne se trouve au bâtiment Saint-Roch, avenue de Nice, 13120 Gardanne. Téléphone : 04 42 51 79 62. Il ouvre de 8 h 30 à 12 h et de 13 h 30 à 17 h, sauf les mardis et jeudis ([mairie de Gardanne](https://www.ville-gardanne.fr/vivre-a-gardanne/urbanisme/demarches-dautorisation-durbanisme/), horaires relevés le 27/12/2026). Il traite les certificats d'urbanisme, les déclarations préalables et les permis de toute la commune, Biver compris.
 
 :::cta Faire construire à Biver ?
 Les huit terrains du Clos des Cyprès, de 500 à 1 133 m², sont libres de constructeur : vous choisissez votre architecte ou votre constructeur. Le plan, la disponibilité et le prix vous sont communiqués lors de notre échange.
@@ -112,6 +119,9 @@ Gardanne n'a plus de PLU communal : le PLUi du Pays d'Aix, approuvé le 5 décem
 ### Où déposer un permis de construire à Gardanne ?
 À la mairie de Gardanne, Biver compris : en ligne sur le guichet unique de l'urbanisme (urbanisme.ville-gardanne.fr), ou au service urbanisme, bâtiment Saint-Roch, avenue de Nice (04 42 51 79 62), fermé les mardis et jeudis.
 
+### Quels sont les horaires du service urbanisme de Gardanne ?
+De 8 h 30 à 12 h et de 13 h 30 à 17 h, sauf les mardis et jeudis (horaires relevés le 27/12/2026 sur le site de la mairie). Le service est au bâtiment Saint-Roch, avenue de Nice, 13120 Gardanne, téléphone 04 42 51 79 62. Le guichet unique en ligne reçoit aussi les demandes.
+
 ### Combien de temps pour obtenir un permis de construire à Gardanne ?
 Deux mois d'instruction pour une maison individuelle à partir d'un dossier complet, trois mois en secteur protégé (code de l'urbanisme, art. R. 423-23 et suivants). Si des pièces manquent, la mairie a un mois pour les demander. Comptez ensuite deux mois d'affichage sur le terrain pour purger le recours des tiers.
 
@@ -131,6 +141,7 @@ La Régie des Eaux du Pays d'Aix, pour l'eau potable et l'assainissement collect
 :::source Sources
 - Mairie de Gardanne, consultée le 14/12/2026 : [plan local d'urbanisme](https://www.ville-gardanne.fr/vivre-a-gardanne/urbanisme/plan-local-durbanisme/), [dépôt des demandes d'urbanisme en ligne](https://www.ville-gardanne.fr/vivre-a-gardanne/urbanisme/depot-des-demandes-durbanisme-en-ligne/), [guichet unique de l'urbanisme](https://urbanisme.ville-gardanne.fr/guichet-unique) ; [Régie des eaux](https://www.ville-gardanne.fr/ma-mairie/intercommunalite/regie-des-eaux/), consultée le 09/10/2026.
 - PLUi du Pays d'Aix, Métropole Aix-Marseille-Provence, modification n° 1 approuvée le 15/12/2025, consulté le 14/12/2026 : [règlement écrit, partie A](https://plui.ampmetropole.fr/assets/documents/PLUi_CT2_4_1A_REGLEMENT_dispo_communes.pdf), [règlement écrit, partie B](https://plui.ampmetropole.fr/assets/documents/PLUi_CT2_4_1B_REGLEMENT_dispo_zones_generales.pdf) ; [carte interactive](https://experience.arcgis.com/experience/63f2a06902094415afb1c6e22d36ea12).
+- [PLUi du Pays d'Aix : procédures en cours et cartes d'aléas inondation](https://ampmetropole.fr/missions/amenagement-du-territoire-et-urbanisme/planification-et-urbanisme/pays-daix/), Métropole Aix-Marseille-Provence, et [démarches d'autorisation d'urbanisme](https://www.ville-gardanne.fr/vivre-a-gardanne/urbanisme/demarches-dautorisation-durbanisme/), mairie de Gardanne, consultés le 27/12/2026.
 - Géorisques, consulté le 09/10/2026 : [retrait-gonflement des argiles](https://www.georisques.gouv.fr/minformer-sur-un-risque/retrait-gonflement-des-argiles), [plan de prévention des risques miniers de Gardanne](https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprm/13DDTM20200186).
 - [Arrêté préfectoral du 15 octobre 2025 relatif au débroussaillement](https://mairie-eguilles.fr/wp-content/uploads/2025/10/Arrete-OLD-15-octobre-2025.pdf), préfecture des Bouches-du-Rhône (copie diffusée par la mairie d'Éguilles), consulté le 09/10/2026.
 - [Participation pour le financement de l'assainissement collectif : modalités](https://deliberations.ampmetropole.fr/documents/metropole/deliberations/2023/10/12/ANNEXE/59766_59766_pfac_a1.pdf), annexe à la délibération de la Métropole Aix-Marseille-Provence, reçue au contrôle de légalité le 17/10/2023, consultée le 09/10/2026.

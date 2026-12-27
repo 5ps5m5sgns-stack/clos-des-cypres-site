@@ -21,9 +21,9 @@ photos: mur-de-cloture-pierre-beaurecueil=pleine@50% 40%
 cadrage: 50% 50%
 ---
 
-Pour une **clôture à Gardanne**, Biver compris, le PLUi du Pays d'Aix fixe la hauteur : **2 mètres au plus** au total dans les zones urbaines, et un mur bahut de **1,20 mètre au plus** le long de la rue, surmonté d'un élément ajouré. La déclaration préalable n'est exigée que dans certains cas, mais un mur de 2 mètres ou plus y est toujours soumis. Ces règles valent pour toute parcelle de la commune, y compris les [huit terrains du Clos des Cyprès](/lots), où le règlement du lotissement s'ajoute.
+Pour une **clôture à Gardanne**, Biver compris, le PLUi du Pays d'Aix fixe la hauteur : **2 mètres au plus** au total dans les zones urbaines, et un mur bahut de **1,20 mètre au plus** le long de la rue, surmonté d'un élément ajouré. La clôture persienne n'y est pas citée : côté rue, tout dépend de l'espacement de ses lames. La déclaration préalable n'est exigée que dans certains cas, mais un mur de 2 mètres ou plus y est toujours soumis. Ces règles valent pour toute parcelle de la commune, y compris les [huit terrains du Clos des Cyprès](/lots), où le règlement du lotissement s'ajoute.
 
-Règles lues le 14/12/2026 dans le PLUi (modification n° 1 approuvée le 15/12/2025) ; une modification n° 2 était en concertation jusqu'au 31/08/2026. Seule compte la version en vigueur le jour de votre demande : le service urbanisme reste l'interlocuteur pour votre projet.
+Règles lues le 14/12/2026 dans le PLUi (modification n° 1 approuvée le 15/12/2025). Au 27/12/2026, le [site du PLUi](https://plui.ampmetropole.fr/plui/Gardanne) annonce deux autres modifications engagées, n° 2 et n° 3, sans date d'approbation. Seule compte la version en vigueur le jour de votre demande : le service urbanisme reste l'interlocuteur pour votre projet.
 
 :::callout L'essentiel
 - **Hauteur** : 2 m au plus, parties pleine et ajourée comprises, mesurée depuis le terrain naturel (zones urbaines UA, UB, UC, UD notamment).
@@ -62,11 +62,11 @@ Le long de la rue, le règlement recommande un mur bahut surmonté d'un élémen
 
 ![Mur de clôture en pierres claires et ocre jointoyées, coiffé d'un couronnement lisse](/images-optimized/blog/cloture-gardanne-regles-plui-declaration-prealable/mur-de-cloture-pierre-beaurecueil.avif "Illustration : un mur de clôture en pierre à Beaurecueil (Bouches-du-Rhône). Un mur plein n'est pas admis partout : la règle dépend de la zone du PLUi. § Photo : [François GOGLINS](https://commons.wikimedia.org/wiki/User:Fran%C3%A7ois_GOGLINS), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0), [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Beaurecueil-FR-13-mur_de_cloture-01.jpg), recadrée"){1600x1067}
 
-### Une clôture persienne ou un brise-vue est-il autorisé ?
+### Clôture persienne ou brise-vue à Gardanne : est-ce autorisé ?
 
 Le règlement ne cite ni les persiennes, ni les panneaux à lames, ni les brise-vue : il raisonne en clôture « ajourée », « transparente » ou « pleine ». Côté rue, un panneau à lames fermées risque d'être regardé comme une partie pleine, soumise à la limite du mur bahut ; des lames espacées peuvent passer pour un élément ajouré. C'est l'instructeur qui tranche. Avant de commander, montrez la fiche du modèle au service urbanisme. Certaines zones du PLUi interdisent aussi les bâches et canisses qui obstruent les grilles : lisez l'article 5.3 de votre zone.
 
-En limite séparative, entre deux voisins, le règlement de zone ne fixe que la hauteur totale ; les règles d'aspect et les ouvertures en pied de clôture s'appliquent toujours. Pour une haie, les distances du code civil sont expliquées dans [haie en limite de propriété : distances, clôture et mur](/blog/haie-arbres-cloture-limite-terrain-distances/).
+En limite séparative, entre deux voisins, le règlement de zone ne fixe que la hauteur totale ; les règles d'aspect et les ouvertures en pied de clôture s'appliquent toujours. Pour une haie, les distances du code civil sont expliquées dans [haie en limite de propriété : distances, clôture et mur](/blog/haie-arbres-cloture-limite-terrain-distances/). La clôture ne dispense pas non plus des distances à respecter pour [une fenêtre ou une terrasse en limite de propriété](/blog/fenetre-limite-propriete-distances-vues-voisin/).
 
 ## Faut-il une déclaration préalable pour une clôture à Gardanne ?
 
@@ -102,7 +102,7 @@ Le droit civil s'applique aussi. Tout propriétaire peut clore son terrain, mais
 
 Dans un lotissement, la clôture respecte aussi le règlement et le cahier des charges remis à l'achat ([Service-Public](https://www.service-public.gouv.fr/particuliers/vosdroits/F3131)). Ils fixent souvent un modèle commun (hauteur, couleur, haie) et peuvent être plus stricts que le PLUi, jamais plus souples. Le détail est dans [règlement de lotissement et cahier des charges](/blog/reglement-lotissement-cahier-des-charges/).
 
-Au Clos des Cyprès, à Biver, les documents du lotissement vous sont présentés lors de notre échange. Les lots sont libres de constructeur : vous intégrez la clôture et le portail au projet de votre architecte ou de votre constructeur, dès le permis de construire.
+Au Clos des Cyprès, à Biver, les documents du lotissement vous sont présentés lors de notre échange. Les lots sont libres de constructeur : vous intégrez la clôture et le portail au projet de votre architecte ou de votre constructeur, dès le [permis de construire en lotissement](/blog/permis-de-construire-lotissement-avant-livraison/).
 
 :::cta Un terrain à bâtir à Biver ?
 Les huit lots du Clos des Cyprès, de 500 à 1 133 m², sont proposés par l'aménageur PONTHIEU DH. Le plan, la disponibilité et le prix vous sont communiqués lors de notre échange.
@@ -148,6 +148,7 @@ Celles du PLUi, plus celles du règlement et du cahier des charges du lotissemen
 
 :::source Sources
 - PLUi du Pays d'Aix, Métropole Aix-Marseille-Provence, modification n° 1 approuvée le 15/12/2025, consulté le 14/12/2026 : [règlement écrit, partie B (zones urbaines, articles 5.3 et titre IV A)](https://plui.ampmetropole.fr/assets/documents/PLUi_CT2_4_1B_REGLEMENT_dispo_zones_generales.pdf) ; [règlement écrit, partie A (risque inondation, titre III)](https://plui.ampmetropole.fr/assets/documents/PLUi_CT2_4_1A_REGLEMENT_dispo_communes.pdf).
+- Métropole Aix-Marseille-Provence, [PLUi du Pays d'Aix, page de Gardanne](https://plui.ampmetropole.fr/plui/Gardanne) (historique et procédures en cours), consultée le 27/12/2026.
 - Mairie de Gardanne, consultée le 14/12/2026 : [plan local d'urbanisme](https://www.ville-gardanne.fr/vivre-a-gardanne/urbanisme/plan-local-durbanisme/), [dépôt des demandes d'urbanisme en ligne](https://www.ville-gardanne.fr/vivre-a-gardanne/urbanisme/depot-des-demandes-durbanisme-en-ligne/).
 - Service-Public, consulté le 14/12/2026 : [règles pour construire ou installer une clôture](https://www.service-public.gouv.fr/particuliers/vosdroits/F3131) (vérifié le 05/12/2025) ; [déclaration préalable de travaux](https://www.service-public.gouv.fr/particuliers/vosdroits/F17578) (vérifié le 22/10/2026).
 - Légifrance : [code de l'urbanisme, art. R. 421-12](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000034355392) (en vigueur depuis le 01/04/2017) ; [art. R. 421-9](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000037799137/) (en vigueur depuis le 16/11/2024), lus le 10/11/2026 pour notre article sur les haies.

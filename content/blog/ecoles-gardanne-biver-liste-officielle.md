@@ -3,6 +3,7 @@ title: Écoles à Gardanne et Biver : la liste officielle
 description: Écoles à Gardanne et Biver : maternelles, élémentaires, collèges et lycées de l'annuaire de l'Éducation nationale, distances depuis le lotissement.
 slug: ecoles-gardanne-biver-liste-officielle
 date: 2026-11-11
+updated: 2026-12-27
 category: vivre-a-gardanne-biver
 tags: écoles Gardanne, école Biver, maternelle, élémentaire, collège, lycée, inscription scolaire, carte scolaire, annuaire de l'éducation
 keyword: écoles à Gardanne et Biver
@@ -22,13 +23,13 @@ emprunts: comment-inscrire-un-enfant-a-l-ecole-publique=vivre-a-gardanne-et-bive
 
 Les **écoles à Gardanne et Biver** se lisent dans l'annuaire de l'Éducation nationale : la commune compte six écoles maternelles, huit écoles élémentaires (dont une privée), deux collèges et deux lycées. À Biver même, une école maternelle et deux écoles élémentaires se trouvent à environ 400 m du Clos des Cyprès, à vol d'oiseau.
 
-Le Clos des Cyprès, à Biver, compte huit [terrains à bâtir](/lots). Les établissements viennent de l'annuaire de l'éducation (données publiques, lignes mises à jour le 11/11/2026). Les distances sont calculées à vol d'oiseau depuis les coordonnées publiées sur ce site. L'école de secteur d'un terrain n'est pas déduite ici : seul le conseil municipal la fixe. Cet article est une information générale.
+Le Clos des Cyprès, à Biver, compte huit [terrains à bâtir](/lots). Les établissements viennent de l'annuaire de l'éducation (données publiques, lignes mises à jour le 23/12/2026). Les distances sont calculées à vol d'oiseau depuis les coordonnées publiées sur ce site. L'école de secteur d'un terrain n'est pas déduite ici : seul le conseil municipal fixe les secteurs. Cet article est une information générale.
 
 :::callout L'essentiel
 - À Biver : l'école maternelle Les Terrils bleus (400 m) et les écoles élémentaires Paul Cézanne (400 m) et Frédéric Mistral (440 m).
 - Collèges de Gardanne : Pesquier (1,5 km) et Gabriel Péri (2,5 km).
 - Lycées : polyvalent Marie-Madeleine Fourcade (2,9 km) et lycée agricole d'Aix-Valabre (3,4 km).
-- L'inscription en école publique se fait en mairie, au plus tard en juin avant la rentrée ; l'école d'affectation dépend du secteur fixé par le conseil municipal.
+- L'inscription en école publique se fait au service éducation de la mairie (17 rue Borély, 04 42 65 77 30), au plus tard en juin avant la rentrée ; l'école d'affectation dépend du secteur fixé par le conseil municipal.
 :::
 
 ## Écoles à Gardanne et Biver : les établissements de l'annuaire officiel
@@ -59,6 +60,8 @@ Tableau : Écoles élémentaires de Gardanne, distance depuis le Clos des Cyprè
 | Lucie Aubrac | Avenue Raoul Décoppet | 3,1 km |
 | École primaire privée Saint Joseph (privée) | Quartier la Garde, route de Trets | 3,7 km |
 
+Saint Joseph est une école primaire : selon l'annuaire, elle accueille aussi des classes de maternelle.
+
 Tableau : Collèges et lycées de Gardanne, distance depuis le Clos des Cyprès (à vol d'oiseau)
 
 | Établissement | Adresse | Distance |
@@ -80,11 +83,15 @@ L'inscription en école publique se fait **en mairie**, puis à l'école (Servic
 3. **Recevoir le certificat d'inscription**, qui indique l'école d'affectation.
 4. **Se présenter à l'école** avec le certificat et le justificatif de vaccinations : la direction finalise l'inscription.
 
-L'inscription en école publique est gratuite. Elle est obligatoire dès 3 ans, à la rentrée de l'année civile où l'enfant atteint cet âge, sauf instruction dans la famille (Service-Public, fiche vérifiée le 06/11/2025). L'école élémentaire est obligatoire dès 6 ans (fiche vérifiée le 10/01/2025).
+:::callout Où inscrire son enfant à Gardanne ?
+Au **service éducation** de la mairie, 17 rue Borély, 13120 Gardanne, téléphone 04 42 65 77 30. Horaires affichés par la mairie : lundi, mercredi et vendredi de 8 h à 12 h 30, mardi de 13 h 30 à 17 h 30, fermé le jeudi (relevés le 27/12/2026).
+:::
+
+L'inscription en école publique est gratuite. Elle est obligatoire dès 3 ans, à la rentrée de l'année civile où l'enfant atteint cet âge, sauf instruction dans la famille (Service-Public, fiche vérifiée le 06/11/2025). L'école élémentaire est obligatoire dès 6 ans (fiche vérifiée le 19/11/2026).
 
 ## Carte scolaire : l'école de secteur et la dérogation
 
-L'école publique d'un enfant dépend du **secteur** de son domicile : la sectorisation est fixée par délibération du conseil municipal, et c'est la mairie qui indique l'école de secteur (Service-Public). Pour savoir quelle école serait celle d'un terrain de Biver, il faut donc interroger la mairie de Gardanne avec l'adresse précise : ce site ne le déduit pas des distances.
+L'école publique d'un enfant dépend du **secteur** de son domicile : la sectorisation est fixée par délibération du conseil municipal, et c'est la mairie qui indique l'école de secteur (Service-Public). À Gardanne, chaque école a son périmètre scolaire, et seul le domicile légal détermine l'école, dans la limite de sa capacité d'accueil (mairie de Gardanne). Pour savoir quelle école serait celle d'un terrain de Biver, il faut donc interroger la mairie de Gardanne avec l'adresse précise : ce site ne le déduit pas des distances.
 
 Une **dérogation** pour une autre école de la commune se demande à la mairie. Elle n'est pas automatique. Si elle est accordée, l'inscription doit être définitive, et il faut prévenir le directeur de l'école d'origine (Service-Public).
 
@@ -99,7 +106,7 @@ Les huit terrains du Clos des Cyprès sont libres de constructeur. Le plan, la d
 
 L'affectation en collège et en lycée suit des procédures différentes de celles de l'école primaire. Aucune règle n'est donnée ici pour un terrain donné : renseignez-vous auprès de l'établissement concerné, de la mairie ou de la direction des services départementaux de l'Éducation nationale (DSDEN) des Bouches-du-Rhône.
 
-Pour la vie quotidienne autour de l'école (commerces, trajets, gare TER), voir [vivre à Gardanne et à Biver](/blog/vivre-a-gardanne-et-biver/) et [la page « Vivre à Biver »](/environnement).
+Pour la vie quotidienne autour de l'école (commerces, trajets, gare TER), voir [vivre à Gardanne et à Biver](/blog/vivre-a-gardanne-et-biver/) et [la page « Vivre à Biver »](/environnement). Le quartier lui-même est né d'une mine : son passé est raconté dans [l'histoire de Biver](/blog/histoire-de-biver-gardanne-puits-terrils-sainte-barbe/).
 
 ## Avant d'acheter : les questions à poser
 
@@ -116,8 +123,14 @@ D'autres vérifications sur le terrain lui-même sont dans [terrain constructibl
 ### Y a-t-il une école à Biver ?
 Oui : l'annuaire de l'Éducation nationale liste, au hameau de Biver, l'école maternelle Les Terrils bleus et les écoles élémentaires Paul Cézanne et Frédéric Mistral, toutes publiques, à environ 400 à 440 m du Clos des Cyprès à vol d'oiseau.
 
+### Y a-t-il un collège à Biver ?
+Non : l'annuaire n'en liste aucun au hameau de Biver. Le plus proche du Clos des Cyprès est le collège Pesquier, rue Charles Pauriol à Gardanne, à environ 1,5 km à vol d'oiseau. Le collège de rattachement d'une adresse se vérifie auprès de l'établissement ou de la DSDEN.
+
+### Où inscrire son enfant à l'école à Gardanne ?
+Au service éducation de la mairie, 17 rue Borély (04 42 65 77 30), pour les écoles publiques de Gardanne et de Biver. L'admission est ensuite prononcée par la direction de l'école (mairie de Gardanne).
+
 ### Combien d'écoles publiques compte Gardanne ?
-Six écoles maternelles et sept écoles élémentaires publiques, deux collèges et deux lycées, d'après l'annuaire de l'Éducation nationale consulté le 11/11/2026. Une école élémentaire privée, Saint Joseph, s'y ajoute.
+Six écoles maternelles et sept écoles élémentaires publiques, deux collèges et deux lycées, d'après l'annuaire de l'Éducation nationale consulté le 27/12/2026. Une école primaire privée, Saint Joseph, s'y ajoute.
 
 ### Quels collèges à Gardanne ?
 Le collège Pesquier et le collège Gabriel Péri, selon l'annuaire de l'Éducation nationale.
@@ -130,6 +143,7 @@ Au plus tard au mois de juin précédant la rentrée, en mairie ; les inscriptio
 :::
 
 :::source Sources
-- Ministère de l'Éducation nationale, [Annuaire de l'éducation](https://data.education.gouv.fr/explore/dataset/fr-en-annuaire-education/) (jeu de données « fr-en-annuaire-education », commune de Gardanne, code INSEE 13041), consulté le 11/11/2026 ; lignes mises à jour le 11/11/2026.
-- Service-Public, consultés le 11/11/2026 : [Inscription à l'école maternelle](https://www.service-public.gouv.fr/particuliers/vosdroits/F1864) (vérifié le 06/11/2025) ; [Inscrire son enfant à l'école primaire (élémentaire)](https://www.service-public.gouv.fr/particuliers/vosdroits/F1865) (vérifié le 10/01/2025).
+- Ministère de l'Éducation nationale, [Annuaire de l'éducation](https://data.education.gouv.fr/explore/dataset/fr-en-annuaire-education/) (jeu de données « fr-en-annuaire-education », commune de Gardanne, code INSEE 13041), consulté le 27/12/2026 ; lignes mises à jour le 23/12/2026.
+- Mairie de Gardanne, [Les écoles](https://www.ville-gardanne.fr/vivre-a-gardanne/enfance-et-jeunesse/education/les-ecoles/), consulté le 27/12/2026.
+- Service-Public, consultés le 27/12/2026 : [Inscription à l'école maternelle](https://www.service-public.gouv.fr/particuliers/vosdroits/F1864) (vérifié le 06/11/2025) ; [Inscrire son enfant à l'école primaire (élémentaire)](https://www.service-public.gouv.fr/particuliers/vosdroits/F1865) (vérifié le 19/11/2026).
 :::

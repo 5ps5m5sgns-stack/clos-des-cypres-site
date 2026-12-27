@@ -68,7 +68,7 @@ Tableau : Permis d'aménager, règlement, cahier des charges : qui régit quoi
 | Règlement du lotissement | Complète le PLU par des règles d'urbanisme plus strictes | Caduc dix ans après l'autorisation si un PLU couvre le lotissement (art. L. 442-9) |
 | Cahier des charges | Contrat entre les colotis : servitudes, entretien, restrictions | Ses clauses contractuelles ne tombent pas avec cette caducité |
 
-Ces trois documents s'ajoutent au plan local d'urbanisme. À Gardanne, le PLUi du Pays d'Aix, approuvé le 5 décembre 2024, est opposable depuis le 19 décembre 2024 (ville de Gardanne) : il se lit avec le règlement et le cahier des charges, jamais à leur place. Le vendeur doit enfin livrer un lot délimité par un acte de bornage (Service-Public).
+Ces trois documents s'ajoutent au plan local d'urbanisme. À Gardanne, le PLUi du Pays d'Aix, approuvé le 5 décembre 2024, est opposable depuis le 19 décembre 2024 (ville de Gardanne) : il se lit avec le règlement et le cahier des charges, jamais à leur place. Le vendeur doit enfin livrer un lot délimité par un acte de [bornage](/blog/bornage-terrain-geometre/) (Service-Public). Si vous pensez déjà à la limite avec la rue ou les voisins, lisez aussi les [règles de clôture à Gardanne](/blog/cloture-gardanne-regles-plui-declaration-prealable/).
 
 ![Borne en béton jaune surmontée d'un petit tube métallique, à la limite d'une propriété, entre le lierre et les feuilles mortes](/images-optimized/blog/guide-acheter-terrain-lotissement-gardanne-biver/borne-cadastrale-limite-propriete.avif "Illustration : une borne cadastrale marque une limite de propriété (Saint-Cyr-sur-Menthon, Ain). § Photo : [Chabe01](https://commons.wikimedia.org/wiki/User:Chabe01), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0), [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Borne_Cadastrale_Route_Coudes_-_Saint-Cyr-sur-Menthon_%28FR01%29_-_2020-11-07_-_3.jpg), recadrée"){1200x800}
 
@@ -82,7 +82,7 @@ Une question sur le dossier de vente, le règlement ou le calendrier des travaux
 
 ## Promesse de vente d'un terrain en lotissement : rétractation et condition suspensive
 
-Aucune promesse de vente ni aucun acompte avant la délivrance du permis d'aménager (art. L. 442-4). Ensuite, le lotisseur peut consentir une **promesse unilatérale de vente** : elle indique la consistance du lot, sa délimitation, son prix et son délai de livraison (art. L. 442-8). Il s'engage à vendre ; vous restez libre d'acheter ou non.
+Aucune promesse de vente ni aucun acompte avant la délivrance du permis d'aménager (art. L. 442-4). Ensuite, le lotisseur peut consentir une **promesse unilatérale de vente** : elle indique la consistance du lot, sa délimitation, son prix et son délai de livraison (art. L. 442-8). Il s'engage à vendre ; vous restez libre d'acheter ou non. Le contenu de l'avant-contrat, clause par clause, est dans [la promesse de vente d'un terrain en lotissement](/blog/promesse-de-vente-terrain-lotissement/).
 
 ### Dix jours pour se rétracter
 
@@ -128,8 +128,8 @@ Le permis de construire d'une maison sur un lot peut être accordé à l'achève
 Oui : parmi les règles du code de l'urbanisme sur les lotissements (art. L. 442-1 à L. 442-14), aucune n'impose à l'acquéreur de construire dans un délai. Trois points demandent pourtant de la prudence :
 
 - le cahier des charges ou l'acte de vente peut prévoir une obligation de construire dans un délai : lisez-les avant de signer et faites-le confirmer par le notaire ;
-- vous restez propriétaire, avec les charges du terrain : entretien, cotisations à l'association syndicale s'il y en a une, débroussaillement là où le code forestier l'impose (art. L. 134-6) ;
-- la protection contre les règles d'urbanisme nouvelles a une fin : elle joue dès la délivrance du permis d'aménager et s'arrête cinq ans après l'achèvement des travaux (art. L. 442-14 ; Conseil d'État, 21 octobre 2026). Ce délai ne repart pas à votre achat.
+- vous restez propriétaire, avec les charges du terrain : entretien, cotisations à l'association syndicale s'il y en a une, [débroussaillement là où le code forestier l'impose](/blog/debroussaillement-obligatoire-terrain-provence/) (art. L. 134-6) ;
+- la protection contre les règles d'urbanisme nouvelles a une fin : elle joue dès la délivrance du permis d'aménager et s'arrête cinq ans après l'achèvement des travaux d'aménagement (art. L. 442-14 ; Conseil d'État, 21 octobre 2026). Ce délai ne repart pas à votre achat.
 
 ## Droits des colotis, revente, deux lots : ce qu'il faut savoir
 

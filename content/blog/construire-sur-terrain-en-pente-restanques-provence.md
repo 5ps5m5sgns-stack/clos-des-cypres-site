@@ -3,7 +3,7 @@ title: Construire sur un terrain en pente en Provence : restanques
 description: Construire sur un terrain en pente en Provence : restanques, murs de soutènement, déblais et remblais du PLUi, étude de sol G2, piscine et accès.
 slug: construire-sur-terrain-en-pente-restanques-provence
 date: 2026-10-05
-updated: 2026-10-09
+updated: 2026-12-27
 category: construire-en-provence
 tags: terrain en pente, restanques, mur de soutènement, étude de sol, terrassement, piscine
 keyword: construire sur un terrain en pente en Provence
@@ -24,13 +24,14 @@ photos: mur-soutenement-pierre-oliviers-menton=pleine@50% 60%
 - La pente se traite avant l'achat : relevé du géomètre, étude de sol G2 et implantation comptent plus que le pourcentage seul.
 - Le PLUi du Pays d'Aix ne chiffre pas les déblais et remblais ; au-delà de 2 m sur 100 m² ou plus, une déclaration préalable est exigée.
 - Une restanque est un mur de pierres sèches fait pour retenir de la terre cultivée, pas pour porter une maison : faites-la expertiser.
+- Un vrai mur de soutènement est dispensé de formalité au titre du code de l'urbanisme, sauf en secteur patrimonial ; le PLUi s'applique toujours.
 - Le mur appartient en principe à celui dont il soutient les terres, sauf titre contraire.
 - Piscine, terrasse et accès demandent des plates-formes : comptez-les dans la surface utile.
 :::
 
 ## Construire sur un terrain en pente en Provence : qu'est-ce que la pente change ?
 
-Règles en vigueur au 09/10/2026 ; cet article ne remplace ni un géotechnicien ou un architecte, ni le notaire. La pente modifie le niveau de la maison, l'accès, le terrassement, les soutènements, l'écoulement des eaux et les fondations. Les repères du tableau sont indicatifs : aucune règle ne fixe de catégories et les professionnels n'emploient pas tous les mêmes seuils. Pour convertir, 10 % de pente font 1 m de dénivelé pour 10 m (environ 5,7°) ; 20 %, 2 m pour 10 m (environ 11,3°).
+Règles lues le 09/10/2026 ; celles sur les murs de soutènement et les terrasses ont été revues le 27/12/2026 ; cet article ne remplace ni un géotechnicien ou un architecte, ni le notaire. La pente modifie le niveau de la maison, l'accès, le terrassement, les soutènements, l'écoulement des eaux et les fondations. Les repères du tableau sont indicatifs : aucune règle ne fixe de catégories et les professionnels n'emploient pas tous les mêmes seuils. Pour convertir, 10 % de pente font 1 m de dénivelé pour 10 m (environ 5,7°) ; 20 %, 2 m pour 10 m (environ 11,3°).
 
 Tableau : Type de pente, contraintes habituelles et questions à poser
 
@@ -84,7 +85,9 @@ Le PLUi du Pays d'Aix (approuvé le 5 décembre 2024, modification n° 1 approuv
 ![Mur de soutènement en pierre claire qui retient une terrasse plantée de vieux oliviers](/images-optimized/blog/construire-sur-terrain-en-pente-restanques-provence/mur-soutenement-pierre-oliviers-menton.avif "Illustration : terrasses d'oliviers et murs de soutènement renforcés au parc du Pian, à Menton (Alpes-Maritimes). § Photo : [Tangopaso](https://commons.wikimedia.org/wiki/User:Tangopaso), [domaine public](https://creativecommons.org/publicdomain/mark/1.0/), [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Terraces_in_parc_du_Pian.jpg), recadrée"){1600x1067}
 
 - **Hauteur de la maison.** Mesurée depuis le terrain naturel (le sol existant au dépôt de la demande, même modifié par des travaux autorisés) si la maison est remblayée ou sans terrassement, depuis le terrain aménagé si elle est creusée : ni remblayer ni creuser ne permet de monter plus haut. En lotissement, demandez à l'aménageur les niveaux actuels du lot.
-- **Formalités.** Un mur de moins de 2 m de hauteur au-dessus du sol est en principe dispensé de formalité, sauf clôture soumise à déclaration (code de l'urbanisme, art. R. 421-2 et R. 421-12). Un déblai ou un remblai de plus de 2 m de hauteur ou de profondeur sur 100 m² ou plus exige une déclaration préalable, sauf s'il est nécessaire à un permis de construire (art. R. 421-23). Dans tous les cas, le PLUi s'applique (art. L. 152-1).
+- **Mur de soutènement.** Il est dispensé de toute formalité au titre du code de l'urbanisme, sans seuil de hauteur dans le texte, sauf dans un site patrimonial remarquable ou aux abords d'un monument historique (art. R. 421-3). Il doit vraiment retenir des terres : un muret qui porte un grillage est une clôture, avec [ses propres règles à Gardanne](/blog/cloture-gardanne-regles-plui-declaration-prealable/). Si une clôture surmonte le mur, chaque ouvrage suit son régime (réponse ministérielle du 2 septembre 2025).
+- **Autres murs.** Un mur qui ne soutient pas de terres demande une déclaration préalable à partir de 2 m de hauteur (art. R. 421-9).
+- **Déblais et remblais.** Un déblai ou un remblai de plus de 2 m de hauteur ou de profondeur sur 100 m² ou plus exige une déclaration préalable, sauf s'il est nécessaire à un permis de construire (art. R. 421-23). Un mur dispensé peut donc s'accompagner d'un remblai qui, lui, se déclare. Dans tous les cas, le PLUi s'applique (art. L. 152-1).
 - **Repère d'ailleurs.** Pour les sites protégés de sa région, la DRAC Auvergne-Rhône-Alpes recommande de limiter déblais et remblais à 1 m : ce n'est pas une règle du Pays d'Aix.
 - **Accès.** Tout nouvel accès crée devant le portail un espace d'attente de pente maximale 5 % (art. 8.1) ; la rampe d'un stationnement en sous-sol ne dépasse pas 5 % sur ses 5 premiers mètres (art. 7.1). Là où s'applique le risque feu de forêt, une construction hors opération d'aménagement d'ensemble exige une voie de desserte de pente inférieure à 15 %.
 - **Eaux de pluie.** Le fonds inférieur reçoit les eaux qui s'écoulent naturellement ; le propriétaire du fonds supérieur ne peut rien faire qui aggrave cette servitude, sous peine d'indemnité (code civil, art. 640 et 641). Selon la zone du PLUi, toute surface nouvellement imperméabilisée de 50 m² ou plus se compense (rétention de 10 m³ pour 100 m²).
@@ -101,7 +104,7 @@ Dans les textes consultés, la pente seule n'impose aucune étude : l'obligation
 
 ![Terrasses en gradins bordées de balustrades blanches, face à un golfe bordé de pins](/images-optimized/blog/construire-sur-terrain-en-pente-restanques-provence/terrasses-golfe-saint-tropez.avif "Illustration : terrasses en gradins d'un hôtel de Gassin (Var), face au golfe de Saint-Tropez. § Photo : [Logret de Carlin](https://commons.wikimedia.org/wiki/User:Logret_de_Carlin), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0), [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Vue_depuis_la_Villa_Belrose_%C3%A0_Gassin.jpg), recadrée"){1200x800}
 
-**Terrasse.** Une terrasse de plain-pied (non surélevée ou très peu) est dispensée d'autorisation d'urbanisme, sauf en secteur protégé (déclaration préalable). Surélevée, elle demande une déclaration préalable jusqu'à 40 m² en zone urbaine d'un PLU, un permis de construire au-delà (Service-Public). Sur une pente, une terrasse portée par un mur côté aval peut cesser d'être de plain-pied : faites confirmer le régime en mairie.
+**Terrasse.** Une terrasse de plain-pied (non surélevée ou très peu) est dispensée d'autorisation d'urbanisme, sauf en secteur protégé (déclaration préalable). Surélevée et accolée à la maison, elle demande une déclaration préalable jusqu'à 40 m² en zone urbaine d'un PLU, un permis de construire au-delà ; indépendante de la maison, le seuil est de 20 m² (Service-Public). Sur une pente, une terrasse portée par un mur côté aval peut cesser d'être de plain-pied : faites confirmer le régime en mairie. Une terrasse haute peut aussi donner sur le jardin d'en bas : vérifiez [les distances de vue chez le voisin](/blog/fenetre-limite-propriete-distances-vues-voisin/).
 
 **Accès.** Prévoyez la rampe, l'espace d'attente devant le portail et le passage des engins. Une pente réduit la surface utilisable : comptez les plates-formes de la maison, de la terrasse, du bassin et de l'accès.
 
@@ -115,7 +118,7 @@ Avant de signer, vérifiez trois points.
 2. **La visite**, à plusieurs heures de la journée : accès, murs existants, écoulement de l'eau après la pluie.
 3. **Les documents du terrain**, dans l'ordre décrit par [terrain constructible à Gardanne : ce qu'il faut vérifier](/blog/verifier-avant-dacheter-terrain-biver-gardanne/).
 
-La place de ces études dans le parcours est détaillée dans [construire sa maison : les étapes, du terrain aux clés](/blog/construire-sa-maison-etapes-du-terrain-aux-cles/). Pour un [terrain à bâtir à Gardanne](/terrain-a-batir-gardanne), regardez chaque lot individuellement : les informations propres à chacun vous sont présentées lors de l'échange téléphonique.
+Le dossier de permis montre aussi la pente : le plan en coupe fait apparaître le profil du terrain avant et après les travaux, comme l'explique [le dossier de permis de construire d'une maison](/blog/permis-de-construire-maison-individuelle-dossier/). La place de ces études dans le parcours est détaillée dans [construire sa maison : les étapes, du terrain aux clés](/blog/construire-sa-maison-etapes-du-terrain-aux-cles/). Pour un [terrain à bâtir à Gardanne](/terrain-a-batir-gardanne), regardez chaque lot individuellement : les informations propres à chacun vous sont présentées lors de l'échange téléphonique.
 
 ## Questions fréquentes
 
@@ -133,10 +136,10 @@ Oui, à condition d'en juger l'état. Ces murs de pierres sèches retenaient de 
 Pas du seul fait de la pente. L'obligation légale vient du retrait-gonflement des argiles : en zone d'exposition moyenne ou forte, le vendeur fournit une étude préalable, puis le maître d'ouvrage une étude équivalente ou de conception avant le contrat de construction. Sur une pente, la G2 reste le moyen de dimensionner fondations et soutènements.
 
 ### Un mur de soutènement demande-t-il une autorisation ?
-Un mur de moins de 2 m de hauteur au-dessus du sol est en principe dispensé de formalité, sauf clôture soumise à déclaration (art. R. 421-2 et R. 421-12). Un déblai ou un remblai de plus de 2 m sur 100 m² ou plus demande une déclaration préalable, hors travaux nécessaires à un permis de construire (art. R. 421-23). Le PLUi s'applique dans tous les cas.
+Non au titre du code de l'urbanisme, sauf dans un site patrimonial remarquable ou aux abords d'un monument historique (art. R. 421-3). Le mur doit vraiment retenir des terres. En revanche, un déblai ou un remblai de plus de 2 m sur 100 m² ou plus demande une déclaration préalable, hors travaux nécessaires à un permis de construire (art. R. 421-23). Le PLUi s'applique dans tous les cas.
 
 ### Peut-on construire une terrasse sur un terrain en pente ?
-Oui. Une terrasse de plain-pied est dispensée d'autorisation d'urbanisme, sauf en secteur protégé. Surélevée, elle demande une déclaration préalable jusqu'à 40 m² en zone urbaine d'un PLU, un permis de construire au-delà (Service-Public). Sur une pente, une terrasse portée par un mur côté aval peut ne plus être de plain-pied : faites confirmer le régime en mairie.
+Oui. Une terrasse de plain-pied est dispensée d'autorisation d'urbanisme, sauf en secteur protégé. Surélevée, elle demande une déclaration préalable, puis un permis de construire au-delà de 40 m² si elle est accolée à la maison en zone urbaine d'un PLU, ou de 20 m² si elle en est indépendante (Service-Public). Sur une pente, une terrasse portée par un mur côté aval peut ne plus être de plain-pied : faites confirmer le régime en mairie.
 
 ### Peut-on construire une piscine sur un terrain en pente ?
 Oui, sur une plate-forme stable, créée par déblai, remblai ou mur de soutènement. Faites inclure la piscine dans l'étude G2 et prévoyez l'accès des engins. Les règles du PLUi dépendent de la zone et les formalités, de la taille du bassin : renseignez-vous en mairie.
@@ -151,6 +154,7 @@ Oui, sur une plate-forme stable, créée par déblai, remblai ou mur de soutène
 - Code civil, [art. 640](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006429847) et [art. 641](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000039367267), et [Cour de cassation, 3e chambre civile, 8 décembre 2004, n° 03-15.541](https://www.legifrance.gouv.fr/juri/id/JURITEXT000007050238/), Légifrance, consultés le 09/10/2026.
 - [Question écrite n° 43675](https://questions.assemblee-nationale.fr/dyn/15/questions/QANR5L15QE43675.pdf), Assemblée nationale, publiée le 18/01/2022 et retirée sans réponse, consultée le 09/10/2026.
 - Code de la construction et de l'habitation, [section « Risques liés aux sols argileux »](https://www.legifrance.gouv.fr/codes/section_lc/LEGITEXT000006074096/LEGISCTA000041565555/) (art. L. 132-4), [art. L. 132-5](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000041588033), [art. L. 132-6](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000041565667) et [art. R. 132-6](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000043818711), Légifrance ; arrêté du 9 janvier 2026 : [Banque des Territoires](https://www.banquedesterritoires.fr/retrait-gonflement-des-sols-argileux-la-carte-des-zones-exposees-mise-jour) et [CAPEB](https://www.capeb.fr/actualites/retrait-gonflement-des-argiles-renforcement-de-la-carte-dexposition-2026), consultés le 09/10/2026.
-- [Terrasse : quelle autorisation d'urbanisme ?](https://www.service-public.gouv.fr/particuliers/vosdroits/F36774), Service-Public.fr, consulté le 09/10/2026.
+- [Terrasse : quelle autorisation d'urbanisme ?](https://www.service-public.gouv.fr/particuliers/vosdroits/F36774), Service-Public.fr (vérifié le 20/11/2025), relu le 27/12/2026.
+- Murs de soutènement : [question n° 759](https://www.assemblee-nationale.fr/dyn/17/questions/QANR5L17QE759), Assemblée nationale, réponse du ministère publiée le 02/09/2025 (art. R. 421-3), et [notice explicative Cerfa n° 51434](https://www.formulaires.service-public.gouv.fr/cerfas/16700/notice/51434), consultées le 27/12/2026.
 - [L'art de la construction en pierre sèche](https://ich.unesco.org/fr/RL/l-art-de-la-construction-en-pierre-seche-connaissances-et-savoir-faire-01393), Unesco ; [Restanque](https://fr.wikipedia.org/wiki/Restanque), Wikipédia (source secondaire) ; [Maison sur terrain en pente : solutions de fondations](https://diffusion-controle.com/maison-terrain-pente-solutions-fondations-denivele/), diffusion & contrôle (bureau de contrôle technique), consultés le 09/10/2026.
 :::

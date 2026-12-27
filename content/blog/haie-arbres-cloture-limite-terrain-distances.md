@@ -51,7 +51,7 @@ Pour mesurer depuis la bonne ligne, il faut connaître la limite exacte du terra
 
 ## Que peut exiger le voisin si une haie est trop près ?
 
-Selon la décision n° 2014-394 QPC du 7 mai 2014 du Conseil constitutionnel, le voisin peut exiger l'arrachage ou la réduction des plantations qui ne respectent pas les distances, sans avoir à justifier d'un préjudice. Le propriétaire choisit entre l'arrachage et la réduction, et peut s'opposer à la demande en invoquant un titre, la destination du père de famille ou la prescription de trente ans. Planter trop près de la limite expose donc à devoir tailler court ou arracher, parfois des années plus tard.
+Selon la décision n° 2014-394 QPC du 7 mai 2014 du Conseil constitutionnel, le voisin peut exiger l'arrachage ou la réduction des plantations qui ne respectent pas les distances, sans avoir à justifier d'un préjudice. Avant de saisir le juge, une démarche amiable est obligatoire : conciliation, médiation ou procédure participative (Service-Public). Le propriétaire choisit entre l'arrachage et la réduction, et peut s'opposer à la demande en invoquant un titre, la destination du père de famille ou la prescription de trente ans. Planter trop près de la limite expose donc à devoir tailler court ou arracher, parfois des années plus tard.
 
 :::callout Une règle locale peut changer la distance
 L'article 671 renvoie d'abord aux règlements particuliers et aux usages locaux. Pour une parcelle de Biver, commune de Gardanne, regardez dans cet ordre : le règlement du lotissement s'il en existe un, le PLUi du Pays d'Aix, puis les usages locaux. Les 2 mètres et les 0,50 mètre ne s'appliquent qu'à défaut de règle locale.
@@ -93,7 +93,7 @@ Les huit terrains du Clos des Cyprès sont libres de constructeur. Le plan, la d
 
 ## Haies et débroussaillement en Provence
 
-Dans un secteur soumis aux obligations légales de débroussaillement, la densité d'une haie et l'entretien des plantations près de la maison se pensent avec ces obligations. Le sujet est traité dans [le débroussaillement obligatoire d'un terrain en Provence](/blog/debroussaillement-obligatoire-terrain-provence/).
+Dans un secteur soumis aux obligations légales de débroussaillement, la densité d'une haie et l'entretien des plantations près de la maison se pensent avec ces obligations. Le sujet est traité dans [le débroussaillement obligatoire d'un terrain en Provence](/blog/debroussaillement-obligatoire-terrain-provence/). Une haie persistante au nord coupe aussi le vent : pour la placer avec la maison, voir [orienter sa maison face au mistral et au soleil](/blog/orienter-maison-provence-mistral-soleil/).
 
 ## Avant de planter ou de clôturer : la liste
 
@@ -109,11 +109,17 @@ Dans un secteur soumis aux obligations légales de débroussaillement, la densit
 ### Quelle distance respecter pour une haie en limite de propriété ?
 À défaut de règle locale, 2 mètres de la ligne séparative si la haie dépasse 2 mètres de haut, 0,50 mètre si elle ne dépasse pas 2 mètres (code civil, art. 671).
 
+### Quelle hauteur maximale pour une haie en limite de propriété ?
+À défaut de règle locale, 2 mètres si la haie est plantée entre 0,50 mètre et 2 mètres de la limite. Au-delà de 2 mètres de la limite, la hauteur n'est pas restreinte. Elle se mesure du sol à la cime (Service-Public).
+
 ### La distance se mesure-t-elle depuis le tronc ou depuis le bord de la haie ?
 Elle se mesure de la ligne séparative à l'axe médian du tronc (Cour de cassation, 3e chambre civile, 1er avril 2009, n° 08-11.876).
 
 ### Mon voisin peut-il m'obliger à couper ma haie ?
 Oui, si elle ne respecte pas les distances : il peut demander l'arrachage ou la réduction sans justifier d'un préjudice (Conseil constitutionnel, décision n° 2014-394 QPC du 7 mai 2014).
+
+### Le voisin peut-il couper lui-même les branches qui dépassent ?
+Non : il peut vous obliger à les couper, mais pas le faire à votre place. En revanche, il peut couper les racines et les ronces qui avancent chez lui, à la limite exacte de sa propriété (Service-Public).
 
 ### Faut-il une déclaration préalable pour une clôture ?
 Dans quatre cas : site patrimonial remarquable ou abords de monuments historiques, site inscrit ou classé, secteur délimité par le PLU, commune ayant décidé de soumettre les clôtures à déclaration (code de l'urbanisme, art. R. 421-12). Renseignez-vous en mairie.
@@ -125,10 +131,11 @@ Un mur dont la hauteur atteint 2 mètres ou plus est soumis à déclaration pré
 À défaut de règle locale, à 2 mètres au moins s'il dépasse 2 mètres de haut, à 0,50 mètre s'il reste plus bas (code civil, art. 671). Regardez d'abord le règlement du lotissement et le PLUi, qui peuvent fixer autre chose.
 
 ### Une haie plantée depuis plus de trente ans doit-elle être coupée ?
-Le propriétaire peut s'opposer à la demande du voisin en invoquant la prescription de trente ans, un titre ou la destination du père de famille (Conseil constitutionnel, décision n° 2014-394 QPC du 7 mai 2014). Un notaire peut vous dire si votre haie est dans ce cas.
+Pas forcément. Le propriétaire peut s'opposer à la demande du voisin en invoquant la prescription de trente ans, un titre ou la destination du père de famille (Conseil constitutionnel, décision n° 2014-394 QPC du 7 mai 2014). Pour une haie trop haute, les trente ans courent du jour où elle a dépassé la hauteur autorisée, pas du jour de la plantation (Service-Public). Un notaire peut vous dire si votre haie est dans ce cas.
 :::
 
 :::source Sources
 - Légifrance, consulté le 10/11/2026 : [code civil, art. 671](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006430133) (en vigueur) ; [code de l'urbanisme, art. R. 421-12](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000034355392) (en vigueur depuis le 01/04/2017) ; [code de l'urbanisme, art. R. 421-9](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000037799137/) (en vigueur depuis le 16/11/2024).
 - Légifrance : [Cour de cassation, 3e chambre civile, 1er avril 2009, n° 08-11.876](https://www.legifrance.gouv.fr/juri/id/JURITEXT000020483771/) ; [Conseil constitutionnel, décision n° 2014-394 QPC du 7 mai 2014](https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000028910778).
+- Service-Public, consulté le 27/12/2026 : [Plantation de végétaux (haies, arbres, bambous)](https://www.service-public.gouv.fr/particuliers/vosdroits/F614) (vérifié le 12/12/2025).
 :::

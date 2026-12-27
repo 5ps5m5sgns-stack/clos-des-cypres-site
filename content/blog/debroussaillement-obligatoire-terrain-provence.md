@@ -3,6 +3,7 @@ title: Débroussaillement obligatoire : terrain à bâtir en Provence
 description: Débroussaillement obligatoire en Provence : qui débroussaille, sur 50 ou 100 m, chez les voisins, et ce que change la vente d'un terrain à bâtir.
 slug: debroussaillement-obligatoire-terrain-provence
 date: 2026-10-14
+updated: 2026-12-27
 category: acheter-un-terrain
 tags: débroussaillement, OLD, code forestier, feu de forêt, terrain à bâtir, Gardanne
 keyword: débroussaillement obligatoire
@@ -20,7 +21,7 @@ ouverture: a
 photos: herbes-seches-pins-avant-debroussaillage=pleine@50% 60%
 ---
 
-Le **débroussaillement obligatoire** concerne les terrains situés dans un massif forestier classé à risque d'incendie ou à moins de 200 mètres de celui-ci. Dans les Bouches-du-Rhône, le propriétaire débroussaille 50 mètres autour de sa construction (100 mètres si le maire l'a décidé), et la totalité d'un terrain situé en zone urbaine ou en lotissement, bâti ou non. Le terrain du [Clos des Cyprès](/lots), à Biver, est situé dans une zone soumise aux obligations légales de débroussaillement (OLD, art. L. 134-6 du code forestier) : voici ce que cela change pour un acheteur. Pour les distances de plantation en limite de propriété, voir [haie en limite de propriété](/blog/haie-arbres-cloture-limite-terrain-distances/).
+Le **débroussaillement obligatoire** (on dit aussi débroussaillage) concerne les terrains situés dans un massif forestier classé à risque d'incendie ou à moins de 200 mètres de celui-ci. Dans les Bouches-du-Rhône, le propriétaire débroussaille 50 mètres autour de sa construction (100 mètres si le maire l'a décidé), et la totalité d'un terrain situé en zone urbaine ou en lotissement, bâti ou non. Le terrain du [Clos des Cyprès](/lots), à Biver, est situé dans une zone soumise aux obligations légales de débroussaillement (OLD, art. L. 134-6 du code forestier) : voici ce que cela change pour un acheteur. Pour les distances de plantation en limite de propriété, voir [haie en limite de propriété](/blog/haie-arbres-cloture-limite-terrain-distances/).
 
 :::callout L'essentiel
 - L'obligation vise les terrains à moins de 200 m des bois, forêts, landes, maquis et garrigues classés. La carte de la préfecture permet de vérifier une adresse.
@@ -68,7 +69,12 @@ Débroussailler n'est ni une coupe rase ni un défrichement : il s'agit de rompr
 - **arbres** : houppiers conservés à 3 mètres des constructions et entre eux, avec des exceptions (arbre isolé, petits bouquets d'arbres à 20 mètres de la construction) ; élagage des branches basses (jusqu'à 2 mètres du sol pour un arbre de plus de 6 mètres, premier tiers de la hauteur en dessous) ;
 - **bois morts** de moins de 30 cm de diamètre : coupés ;
 - **résidus** : broyés, compostés, portés en décharge autorisée ou, à défaut, brûlés dans le respect de la réglementation sur l'emploi du feu ;
+- **haies** : une haie peut être conservée si elle reste à 3 mètres des constructions et des autres arbres ou arbustes maintenus, et à 5 mètres d'un boisement ;
 - **entretien** : la repousse ne doit pas dépasser 40 cm de haut.
+
+### Débroussaillage mécanique ou à la main : que permet l'arrêté ?
+
+Les deux sont possibles. L'arrêté encadre seulement le « broyage en plein mécanique », c'est-à-dire le travail au gyrobroyeur ou au broyeur lourd autoporté sur des surfaces continues (art. 2). Dans les massifs forestiers exposés, il est interdit du 15 mars au 15 août sur plus de 5 000 m², hors entretien courant (art. 3.2). Les débroussailleuses à main et les tondeuses ne sont pas concernées par cette définition. Dans tous les cas, on travaille en partant de la construction vers l'espace naturel.
 
 ![Sous-bois dense de pins d'Alep, avec des arbustes, un arbre mort et des branches sèches au premier plan](/images-optimized/blog/debroussaillement-obligatoire-terrain-provence/sous-bois-pins-alep-bois-mort.avif "Illustration : pins d'Alep, arbustes et bois mort à Pinet (Hérault). Le débroussaillement vise à rompre ce type de continuité entre les végétaux. § Photo : [Christian Ferrer](https://commons.wikimedia.org/wiki/User:Christian_Ferrer), [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0), [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Aleppo_Pines_forest,_Pinet,_H%C3%A9rault.jpg), recadrée"){1600x1067}
 
@@ -140,8 +146,8 @@ L'arrêté ne fixe pas de date limite de déclaration ou de réalisation : l'obl
 1. Lisez l'état des risques annexé et situez le terrain sur la carte de la préfecture et sur Géorisques.
 2. Demandez l'attestation sur l'honneur du vendeur et faites-la relire par le notaire.
 3. Repérez sur le [plan cadastral](https://www.cadastre.gouv.fr/scpc/rechercherPlan.do) où les 50 mètres tombent : chez quels voisins, sur quelles voies.
-4. Anticipez le débroussaillement du chantier : 50 mètres autour de lui, à votre charge, dès l'ouverture ([les étapes, du terrain aux clés](/blog/construire-sa-maison-etapes-du-terrain-aux-cles/)).
-5. Lisez le règlement et le cahier des charges du lotissement avant de signer.
+4. Anticipez le débroussaillement du chantier : 50 mètres autour de lui, à votre charge, dès l'ouverture ([les étapes, du terrain aux clés](/blog/construire-sa-maison-etapes-du-terrain-aux-cles/) et [les démarches pour faire construire à Gardanne](/blog/faire-construire-a-gardanne-plui-demarches-delais/)).
+5. Lisez le règlement et le cahier des charges du lotissement avant de signer, puis les [règles de clôture à Gardanne](/blog/cloture-gardanne-regles-plui-declaration-prealable/) si vous prévoyez une haie ou un grillage en limite.
 6. Demandez à votre assureur si l'obligation de débroussaillement joue sur la franchise, et gardez les preuves des travaux (factures, photos datées).
 
 Le dossier global se trouve dans le [guide pour acheter un terrain en lotissement à Gardanne](/blog/guide-acheter-terrain-lotissement-gardanne-biver/).
@@ -179,7 +185,7 @@ Une mise en demeure du maire, des travaux d'office à vos frais, une amende admi
 :::source Sources
 - Légifrance, code forestier, consulté le 14/10/2026 : [art. L. 131-10 à L. 131-16-1](https://www.legifrance.gouv.fr/codes/section_lc/LEGITEXT000025244092/LEGISCTA000025245889/), [art. L. 131-12](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000025245895), [art. L. 134-5 à L. 134-18](https://www.legifrance.gouv.fr/codes/section_lc/LEGITEXT000025244092/LEGISCTA000025245994/), dont [L. 134-6](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000047810678), [L. 134-9](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000041411342) et [L. 134-16](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000047811202), [L. 135-2](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000025246031) et [L. 163-5](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000047810716).
 - Légifrance, code forestier (partie réglementaire), consulté le 14/10/2026 : [art. R. 131-13 à R. 131-16](https://www.legifrance.gouv.fr/codes/section_lc/LEGITEXT000025244092/LEGISCTA000026127487/2026-01-01) (dont R. 131-14), [art. R. 134-4 à D. 134-7](https://www.legifrance.gouv.fr/codes/section_lc/LEGITEXT000025244092/LEGISCTA000026127586/), [D. 134-7](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000049350704) (en vigueur depuis le 31/03/2024) et [R. 163-3](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000026127987).
-- Préfecture des Bouches-du-Rhône, consulté le 14/10/2026 : [Les obligations légales de débroussaillement (OLD)](https://www.bouches-du-rhone.gouv.fr/Actions-de-l-Etat/Agriculture-foret-et-developpement-rural/Foret/Debroussaillement/Les-Obligations-Legales-de-Debroussaillement-OLD) (page mise à jour le 18/09/2026) et [arrêté préfectoral du 15 octobre 2025](https://www.bouches-du-rhone.gouv.fr/contenu/telechargement/61954/436422/file/recueil-13-2025-310-recueil-des-actes-administratifs-special%20du%2017%20octobre%202025.pdf) (recueil des actes administratifs n° 13-2025-310).
+- Préfecture des Bouches-du-Rhône, consulté le 14/10/2026 : [Les obligations légales de débroussaillement (OLD)](https://www.bouches-du-rhone.gouv.fr/Actions-de-l-Etat/Agriculture-foret-et-developpement-rural/Foret/Debroussaillement/Les-Obligations-Legales-de-Debroussaillement-OLD) (page mise à jour le 18/09/2026) et [arrêté préfectoral du 15 octobre 2025](https://www.bouches-du-rhone.gouv.fr/contenu/telechargement/61954/436422/file/recueil-13-2025-310-recueil-des-actes-administratifs-special%20du%2017%20octobre%202025.pdf) (recueil des actes administratifs n° 13-2025-310), relus le 27/12/2026.
 - Ministère de la Transition écologique, consultés le 14/10/2026 : [fiche presse « Les obligations légales de débroussaillement en France »](https://www.ecologie.gouv.fr/sites/default/files/documents/06.01.2026_OLD_Fiche-Presse-2026_0.pdf) (6 janvier 2026) et [Débroussailler : comment protéger votre habitation](https://www.ecologie.gouv.fr/ayons-bons-reflexes-face-aux-feux-foret-vegetation/debroussailler-comment-proteger-votre-habitation) (mise à jour le 20/04/2026).
 - Service-Public, consulté le 14/10/2026 : [Débroussaillement : dans quel cas est-il obligatoire ?](https://www.service-public.gouv.fr/particuliers/vosdroits/F33298) (mise à jour le 07/01/2025), [information des acquéreurs et locataires en 2025](https://www.service-public.gouv.fr/particuliers/actualites/A17910) (mise à jour le 08/01/2025) et [outil de recherche des zones concernées](https://www.service-public.gouv.fr/particuliers/vosdroits/R65036).
 - Géorisques, données interrogées pour Gardanne (code INSEE 13041) le 14/10/2026 : [risques recensés](https://www.georisques.gouv.fr/api/v1/gaspar/risques?code_insee=13041) et [plans de prévention](https://www.georisques.gouv.fr/api/v1/gaspar/pprn?codeInsee=13041).

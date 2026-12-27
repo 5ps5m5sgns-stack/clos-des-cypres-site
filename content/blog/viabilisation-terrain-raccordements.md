@@ -3,6 +3,7 @@ title: Viabilisation d'un terrain : réseaux, démarches, qui paie
 description: Viabilisation d'un terrain : voirie, eau, assainissement, électricité (Enedis), fibre. Ce qu'inclut un terrain viabilisé, qui paie, devis, délais.
 slug: viabilisation-terrain-raccordements
 date: 2026-10-09
+updated: 2026-12-27
 category: acheter-un-terrain
 tags: viabilisation, terrain viabilisé, raccordements, lotissement, Enedis, assainissement
 keyword: viabilisation d'un terrain
@@ -52,11 +53,11 @@ Pour le Clos des Cyprès, la page du lotissement indique des terrains livrés vi
 
 ![Rue de lotissement avec bordures neuves, murets en parpaings en cours de montage et balises de chantier, devant des maisons à toit de tuiles](/images-optimized/blog/viabilisation-terrain-raccordements/voirie-lotissement-bordures-coffrets.avif "Illustration : bordures, murets en parpaings et voirie en cours d'aménagement dans un lotissement à Calvisson (Gard), en octobre 2025. Il ne s'agit pas du Clos des Cyprès. § Photo : [Daniel VILLAFRUELA.](https://commons.wikimedia.org/wiki/User:Daniel_VILLAFRUELA), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0), [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Calvisson-Viabilisation_de_la_derni%C3%A8re_parcelle-20251003.jpg), recadrée"){1050x700}
 
-## Terrain viabilisé en lotissement ou terrain isolé : qui paie ?
+## Viabilisation d'un lotissement ou d'un terrain isolé : qui paie ?
 
 **En lotissement, c'est le lotisseur.** Le code de l'urbanisme permet d'exiger du bénéficiaire d'un permis d'aménager la réalisation et le financement des travaux nécessaires à la viabilité du lotissement, y compris le branchement de ses équipements sur les équipements publics existants (art. L. 332-15). Le lot vendu doit être constructible, viabilisé et borné (Service-Public). Le branchement de votre maison se règle en principe avec votre constructeur : voyez le cahier des charges et les documents de vente.
 
-**Hors lotissement, rien n'est automatique.** L'autorité qui délivre le permis peut exiger du bénéficiaire les travaux nécessaires à la viabilité et à l'équipement de la construction (art. L. 332-15). Pour l'eau, le financement du branchement ne peut lui être imposé que s'il n'excède pas cent mètres et ne dessert que son projet. Et si des travaux sur les réseaux publics d'eau, d'assainissement ou d'électricité sont nécessaires, le permis ne peut pas être accordé tant que l'autorité ne peut pas dire quand et par qui ils seront faits (art. L. 111-11). Le [certificat d'urbanisme](/blog/certificat-d-urbanisme-terrain-a-batir/) indique l'état des équipements publics et les taxes et participations applicables (Service-Public).
+**Hors lotissement, rien n'est automatique**, et c'est l'une des grandes différences entre [un lot et un terrain isolé](/blog/lotissement-ou-terrain-isole-avantages-inconvenients/). L'autorité qui délivre le permis peut exiger du bénéficiaire les travaux nécessaires à la viabilité et à l'équipement de la construction (art. L. 332-15). Pour l'eau, le financement du branchement ne peut lui être imposé que s'il n'excède pas cent mètres et ne dessert que son projet. Et si des travaux sur les réseaux publics d'eau, d'assainissement ou d'électricité sont nécessaires, le permis ne peut pas être accordé tant que l'autorité ne peut pas dire quand et par qui ils seront faits (art. L. 111-11). Le [certificat d'urbanisme](/blog/certificat-d-urbanisme-terrain-a-batir/) indique l'état des équipements publics et les taxes et participations applicables (Service-Public).
 
 Tableau : Qui finance quoi, en lotissement et sur un terrain isolé
 
@@ -70,7 +71,7 @@ Tableau : Qui finance quoi, en lotissement et sur un terrain isolé
 
 ### Taxe d'aménagement et PFAC : deux participations distinctes
 
-La **taxe d'aménagement** finance les équipements publics : voirie, réseaux, écoles, équipements culturels ou sportifs (ecologie.gouv.fr). Elle se déclare après les travaux ; calcul et taux à Gardanne sont dans notre [budget pour construire une maison près d'Aix-en-Provence](/blog/budget-terrain-maison-pres-aix-gardanne/).
+La **taxe d'aménagement** finance les équipements publics : voirie, réseaux, écoles, équipements culturels ou sportifs (ecologie.gouv.fr). Elle se déclare après les travaux : la formule et les abattements sont expliqués dans [le calcul de la taxe d'aménagement](/blog/taxe-d-amenagement-maison-calcul/), les taux à Gardanne dans notre [budget pour construire une maison près d'Aix-en-Provence](/blog/budget-terrain-maison-pres-aix-gardanne/).
 
 La **participation pour le financement de l'assainissement collectif (PFAC)** est due par les propriétaires tenus de se raccorder au réseau d'eaux usées (Service-Public). Sur le territoire de la Métropole Aix-Marseille-Provence, elle est harmonisée depuis le 1er janvier 2024 : le montant de base est de 30 € par m² de surface de plancher. Elle est exigible au raccordement, même si l'autorisation d'urbanisme n'en parle pas, et n'est pas soumise à la TVA (délibération d'octobre 2023). Pour une maison fictive de 120 m², cela donne 3 600 €. Confirmez le montant en vigueur, et qui le règle, auprès de la Régie.
 
@@ -139,7 +140,7 @@ Un lotissement viabilisé réduit les inconnues sans les supprimer. Ajoutez ces 
 
 ## Quels délais prévoir pour les raccordements ?
 
-Les demandes se lancent en parallèle, dès que le terrain et le permis sont acquis :
+Les demandes se lancent en parallèle, dès que le terrain et le permis sont acquis. Dans un lotissement en travaux, vérifiez d'abord [quand le permis de construire peut être accordé](/blog/permis-de-construire-lotissement-avant-livraison/). L'ordre à suivre :
 
 1. **Avant d'acheter** : lisez le dossier de vente et, hors lotissement, demandez un certificat d'urbanisme. Les étapes d'achat sont détaillées dans [acheter un terrain en lotissement à Gardanne](/blog/guide-acheter-terrain-lotissement-gardanne-biver/).
 2. **Dès le permis** : demande de raccordement à Enedis, qui estime le devis à 2 à 6 semaines, les travaux à 6 à 18 semaines et la mise en service à 1 à 2 semaines, selon la complexité.
@@ -168,6 +169,9 @@ Au Clos des Cyprès, ces points sont présentés lors de notre échange, avec le
 :::faq
 ### Qu'est-ce qu'un terrain viabilisé, et est-il raccordé ?
 Un terrain viabilisé est raccordable à la voirie et aux réseaux divers : eau potable, assainissement, électricité, téléphone (Service-Public). Raccordable ne veut pas dire raccordé : selon l'opération, les réseaux s'arrêtent en limite de terrain et le branchement de la maison reste à faire. Les documents de vente disent jusqu'où va la viabilisation.
+
+### Que comprend la viabilisation d'un lotissement ?
+La voie d'accès et les réseaux amenés jusqu'aux lots : eau potable, eaux usées et pluviales, électricité, téléphone et, selon l'opération, gaz ou fibre. Le lotisseur réalise et finance ces travaux ; le branchement de la maison revient en général à l'acquéreur. Le cahier des charges et les documents de vente disent où les réseaux s'arrêtent.
 
 ### Qui paie la viabilisation d'un terrain ?
 En lotissement, le lotisseur réalise et finance les travaux de viabilité (art. L. 332-15 du code de l'urbanisme) ; le branchement de la maison revient en général à l'acquéreur. Hors lotissement, l'autorité qui délivre le permis peut exiger du bénéficiaire les travaux nécessaires. Taxe d'aménagement et PFAC s'ajoutent selon les cas.

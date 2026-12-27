@@ -80,7 +80,7 @@ La contribution de sécurité immobilière de 0,10 % s'ajoute dans les trois cas
 
 Jusqu'au 31 mars 2025, le taux départemental était plafonné à 4,50 %, soit 5,81 % de droits au total. La loi de finances pour 2025 permet aux départements de le porter à 5 % pour les actes passés du 1er avril 2025 au 31 mars 2028, et la plupart l'ont fait. Les Bouches-du-Rhône ont voté ce relèvement : le taux plein y atteint 6,3185 %, que l'on arrondit à 6,32 %. Le notaire vous indique le taux applicable à votre acte.
 
-Le relèvement ne s'applique pas lorsque le bien acquis est une première propriété destinée à devenir la résidence principale de l'acquéreur (BOFiP). Demandez au notaire si votre achat de terrain pour y construire entre dans ce cas.
+Le relèvement ne s'applique pas lorsque le bien acquis est une première propriété destinée à devenir la résidence principale de l'acquéreur (BOFiP). Le total des droits reste alors à 5,81 % environ. Il faut, en règle générale, ne pas avoir été propriétaire de sa résidence principale au cours des deux dernières années. Pour un achat en indivision, la règle s'apprécie pour chaque acquéreur, sur sa part ; un couple marié sous un régime de communauté doit remplir la condition à deux. La doctrine lue ne cite pas le cas du terrain acheté pour y construire : demandez au notaire s'il s'applique à votre achat. Côté crédit, voir [financer l'achat d'un terrain à bâtir](/blog/financer-achat-terrain-a-batir-pret/).
 
 ### Terrain vendu par un professionnel : TVA sur le prix total ou sur la marge ?
 
@@ -130,7 +130,7 @@ Tableau : Qui paie ou fournit quoi lors de l'achat d'un terrain à bâtir
 | Réseaux jusqu'en limite du lot | L'aménageur, dans un lotissement | En principe, les équipements collectifs sont achevés avant la signature de l'acte. Au Clos des Cyprès, les réseaux sont annoncés en limite de chaque lot |
 | Branchement de la maison | En général l'acquéreur | Voir l'article sur la [viabilisation d'un terrain](/blog/viabilisation-terrain-raccordements/) |
 
-Pour le bornage, la loi n'impose pas de payeur unique à la vente. Hors lotissement, il n'est pas automatiquement obligatoire : la promesse et l'acte d'un terrain destiné à une habitation doivent seulement indiquer si le descriptif en résulte. Dans un lotissement, la mention du bornage est obligatoire. Quel que soit le terrain, demandez que la promesse précise ce que le prix comprend.
+Pour le bornage, la loi n'impose pas de payeur unique à la vente. Hors lotissement, il n'est pas automatiquement obligatoire : la promesse et l'acte d'un terrain destiné à une habitation doivent seulement indiquer si le descriptif en résulte. Dans un lotissement, la mention du bornage est obligatoire. Quel que soit le terrain, demandez que la promesse précise ce que le prix comprend. Pour aller plus loin : [le bornage d'un terrain à bâtir, obligatoire ou non](/blog/bornage-terrain-geometre/) et [l'étude de sol G1 ou G2](/blog/etude-de-sol-terrain-a-batir/).
 
 ![Un mas en pierre au bord d'un champ de céréales, avec un alignement de cyprès à gauche et un ciel bleu](/images-optimized/blog/frais-de-notaire-terrain-a-batir/mas-cypres-champ-provence.avif "Illustration : un mas provençal et ses cyprès au bord d'un champ, sans lien avec le Clos des Cyprès. § Photo : [Arnaud 25](https://commons.wikimedia.org/wiki/User:Arnaud_25), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0), [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Mas_04.jpg), recadrée"){1200x800}
 
@@ -161,6 +161,9 @@ Quand un professionnel vend le terrain en facturant la TVA sur le prix total, le
 ### Quel est le taux des frais de notaire d'un terrain constructible en 2026 ?
 Au taux plein, les droits atteignent 6,3185 % dans les Bouches-du-Rhône, dont le taux départemental est passé à 5 % pour les actes passés jusqu'au 31 mars 2028. Le taux réduit est de 0,715 %. La contribution de sécurité immobilière de 0,10 % s'ajoute, ainsi que les émoluments. Leur barème est fixé par un arrêté du 25 février 2026, applicable aux actes signés du 1er mars 2026 au 29 février 2028 (Service-Public).
 
+### Un premier achat réduit-il les frais de notaire d'un terrain ?
+Le relèvement du taux départemental à 5 % ne s'applique pas à une première propriété destinée à devenir la résidence principale : les droits restent alors à 5,81 % environ au lieu de 6,32 % (BOFiP). Le notaire vous dira si votre achat de terrain à bâtir remplit les conditions.
+
 ### Les frais de notaire d'un terrain nu sont-ils différents ?
 Pas s'il est constructible : un terrain nu constructible est un terrain à bâtir au sens fiscal, quelle que soit l'intention de l'acheteur. Un terrain nu non constructible, par exemple agricole, n'entre pas dans le régime de TVA des terrains à bâtir. Dans les deux cas, le notaire chiffre les frais d'après l'historique du terrain et la qualité du vendeur.
 
@@ -182,7 +185,7 @@ Le prix, les modalités et le régime fiscal de chaque lot sont communiqués lor
 - Service-Public.fr, consulté le 09/10/2026 : [Frais de notaire](https://www.service-public.gouv.fr/particuliers/vosdroits/F17701) (vérifié le 05/08/2026) ; [Acte de vente d'un terrain situé dans un lotissement](https://www.service-public.gouv.fr/particuliers/vosdroits/F12702) (vérifié le 08/10/2026) ; [Bornage de terrains](https://www.service-public.gouv.fr/particuliers/vosdroits/F3037) (vérifié le 12/09/2025).
 - Service-Public, [tarifs réglementés des notaires](https://www.service-public.gouv.fr/particuliers/actualites/A18834) (arrêté du 25/02/2026), consulté le 27/12/2026.
 - [Achat d'un immeuble à bâtir](https://www.impots.gouv.fr/particulier/achat-dun-immeuble-batir), impots.gouv.fr, modifié le 07/01/2026, consulté le 09/10/2026.
-- Bulletin officiel des finances publiques, consulté le 09/10/2026 : [BOI-ENR-DMTOI-10-20](https://bofip.impots.gouv.fr/doctrine/BOI-ENR-DMTOI-10-20) (droits de mutation, version en vigueur du 17/06/2026) ; [BOI-TVA-IMM-10-10-10-20](https://bofip.impots.gouv.fr/doctrine/BOI-TVA-IMM-10-10-10-20) (définition du terrain à bâtir).
+- Bulletin officiel des finances publiques, consulté le 09/10/2026 : [BOI-ENR-DMTOI-10-20](https://bofip.impots.gouv.fr/doctrine/BOI-ENR-DMTOI-10-20) (droits de mutation, version en vigueur du 17/06/2026, relue le 27/12/2026) ; [BOI-TVA-IMM-10-10-10-20](https://bofip.impots.gouv.fr/doctrine/BOI-TVA-IMM-10-10-10-20) (définition du terrain à bâtir).
 - Légifrance, consulté le 09/10/2026 : [article L115-4 du code de l'urbanisme](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000031210397) (mention du bornage) ; [articles L132-4 à L132-9 du code de la construction et de l'habitation](https://www.legifrance.gouv.fr/codes/section_lc/LEGITEXT000006074096/LEGISCTA000041565555/) (étude géotechnique fournie par le vendeur).
 - [Trois départements sur quatre ont augmenté le taux des droits de mutation](https://www.banquedesterritoires.fr/trois-departements-sur-quatre-ont-augmente-le-taux-des-droits-de-mutation), Banque des Territoires, 06/05/2025, consulté le 09/10/2026.
 :::

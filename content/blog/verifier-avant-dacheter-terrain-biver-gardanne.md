@@ -3,7 +3,7 @@ title: Terrain constructible à Gardanne : ce qu'il faut vérifier
 description: Terrain constructible à Gardanne : PLUi du Pays d'Aix, zone UB, argiles, zone inondable, débroussaillement, servitudes. La check-list avant d'acheter.
 slug: verifier-avant-dacheter-terrain-biver-gardanne
 date: 2026-10-05
-updated: 2026-10-09
+updated: 2026-12-27
 category: acheter-un-terrain
 tags: terrain constructible, PLUi, zone UB, Géorisques, argiles, débroussaillement
 keyword: terrain constructible à Gardanne
@@ -52,6 +52,8 @@ Tableau : Les points à contrôler avant d'acheter un terrain à Gardanne ou à 
 | Réseaux, pente, accès | Visite ; plan du géomètre | Raccordements, terrassement | Géomètre ; constructeur |
 | Règlement de lotissement | Dossier de l'aménageur | Implantation, clôtures, aspect | Aménageur ; notaire |
 
+Deux projets fréquents ont leurs propres règles : [la clôture à Gardanne](/blog/cloture-gardanne-regles-plui-declaration-prealable/) et la piscine, avec [les points à vérifier pour un terrain piscinable](/blog/terrain-piscinable-verifier-avant-achat/).
+
 ### Le certificat d'urbanisme, en bref
 
 Le certificat d'urbanisme (CU) confirme ces règles par écrit. Il est gratuit : un mois pour le CU d'information, deux mois pour le CU opérationnel, qui dit si votre projet est réalisable. Valable 18 mois, il fige les règles et le taux des taxes pour l'autorisation déposée dans ce délai ([Service-Public](https://www.service-public.gouv.fr/particuliers/vosdroits/F1633)). À Gardanne, la demande se dépose [en ligne](https://www.ville-gardanne.fr/vivre-a-gardanne/urbanisme/depot-des-demandes-durbanisme-en-ligne/) ou au service urbanisme. Détail : [le certificat d'urbanisme avant d'acheter un terrain](/blog/certificat-d-urbanisme-terrain-a-batir/).
@@ -60,7 +62,7 @@ Le certificat d'urbanisme (CU) confirme ces règles par écrit. Il est gratuit :
 
 ## PLU de Gardanne : que dit le PLUi du Pays d'Aix ?
 
-Gardanne n'a plus de PLU communal. Le plan local d'urbanisme intercommunal (PLUi) du Pays d'Aix, approuvé le 5 décembre 2024 par la Métropole Aix-Marseille-Provence, est opposable depuis le 19 décembre 2024 et s'est substitué à l'ancien PLU ([mairie de Gardanne](https://www.ville-gardanne.fr/vivre-a-gardanne/urbanisme/plan-local-durbanisme/)). Sa modification n° 1, approuvée le 15 décembre 2025, figure dans le [règlement en ligne](https://plui.ampmetropole.fr/assets/documents/PLUi_CT2_4_1A_REGLEMENT_dispo_communes.pdf). Une modification n° 2 était en concertation jusqu'au 31 août 2026. Seule compte la version en vigueur à la date de votre demande.
+Gardanne n'a plus de PLU communal. Le plan local d'urbanisme intercommunal (PLUi) du Pays d'Aix, approuvé le 5 décembre 2024 par la Métropole Aix-Marseille-Provence, est opposable depuis le 19 décembre 2024 et s'est substitué à l'ancien PLU ([mairie de Gardanne](https://www.ville-gardanne.fr/vivre-a-gardanne/urbanisme/plan-local-durbanisme/)). Sa modification n° 1, approuvée le 15 décembre 2025, figure dans le [règlement en ligne](https://plui.ampmetropole.fr/assets/documents/PLUi_CT2_4_1A_REGLEMENT_dispo_communes.pdf). L'enquête publique de la modification n° 2 est envisagée au printemps 2027 ([Métropole Aix-Marseille-Provence](https://ampmetropole.fr/missions/amenagement-du-territoire-et-urbanisme/planification-et-urbanisme/pays-daix/), page consultée le 27/12/2026). Seule compte la version en vigueur à la date de votre demande.
 
 Trois accès au plan : la [carte interactive de la Métropole](https://experience.arcgis.com/experience/63f2a06902094415afb1c6e22d36ea12), qui donne les règles parcelle par parcelle, le Géoportail de l'urbanisme et le service urbanisme de la mairie. L'emprise au sol et la hauteur maximales se lisent souvent sur les planches graphiques (4.2-B et 4.2-C), les risques sur les planches 4.2-D à 4.2-F. Un espace boisé classé interdit tout changement d'affectation ou mode d'occupation du sol de nature à compromettre les boisements (code de l'urbanisme, art. L. 113-2). Une fois le terrain choisi, la suite est dans [faire construire à Gardanne : PLUi, démarches et délais](/blog/faire-construire-a-gardanne-plui-demarches-delais/).
 
@@ -119,7 +121,7 @@ Le PLUi ajoute des règles dans les secteurs de la planche 4.2-E. En zone R, un 
 
 **Réseaux.** Un terrain à bâtir n'est pas forcément viabilisé : voir [terrain à bâtir, constructible, viabilisé : les différences](/blog/terrain-a-batir-constructible-viabilise-differences/). Vérifiez que l'eau, l'assainissement, l'électricité et les télécommunications arrivent en limite de terrain, et qui paie le branchement.
 
-**Accès, pente et bornage.** Visitez à plusieurs heures de la journée : voie d'accès, pente, murs de soutènement. L'acte de vente doit mentionner si un bornage a été réalisé ; un géomètre aide à implanter la maison.
+**Accès, pente et bornage.** Visitez à plusieurs heures de la journée : voie d'accès, pente, murs de soutènement. Pour un terrain vendu dans un lotissement, le bornage est obligatoire (code de l'urbanisme, art. L. 115-4) ; ailleurs, l'acte de vente doit mentionner si un bornage a été réalisé. Détail : [le bornage d'un terrain](/blog/bornage-terrain-geometre/).
 
 ### Dans un lotissement, quels documents demander à l'aménageur ?
 
@@ -134,7 +136,7 @@ Le Clos des Cyprès, à Biver, réunit huit terrains à bâtir libres de constru
 
 ## Acheter un terrain : que savoir avant de signer, et que fait le notaire ?
 
-La vente d'un terrain à bâtir se conclut par un acte authentique signé devant notaire. Il vérifie l'état hypothécaire, l'urbanisme, la situation cadastrale et les droits de préemption, puis annexe l'état des risques et, en zone argileuse, l'étude de sol ([Service-Public](https://www.service-public.gouv.fr/particuliers/vosdroits/F258)). Acheteur et vendeur peuvent prendre le même notaire ou chacun le leur ; les frais sont alors partagés.
+La vente d'un terrain à bâtir se conclut par un acte authentique signé devant notaire. Il vérifie l'état hypothécaire, l'urbanisme, la situation cadastrale et les droits de préemption, puis annexe l'état des risques et, en zone argileuse, l'étude de sol ([Service-Public](https://www.service-public.gouv.fr/particuliers/vosdroits/F258)). Acheteur et vendeur peuvent prendre le même notaire ou chacun le leur : le montant des frais reste le même, les deux notaires se le partagent.
 
 Tableau : Du terrain au permis, les étapes d'une construction de maison à Gardanne
 
@@ -150,7 +152,7 @@ Tableau : Du terrain au permis, les étapes d'une construction de maison à Gard
 
 ## Où trouver un terrain à vendre ou à bâtir à Gardanne et à Biver ?
 
-Un terrain à bâtir se trouve en lotissement neuf, vendu par un aménageur, ou en division de parcelle, vendu par un particulier. Les contrôles sont les mêmes : même dans un lotissement autorisé, il faut vérifier la constructibilité, la viabilisation et le bornage ([Service-Public](https://www.service-public.gouv.fr/particuliers/vosdroits/F34339)). À Biver, le Clos des Cyprès propose [huit terrains à bâtir](/lots), à environ 25 minutes d'Aix-en-Provence et 30 minutes de Marseille en voiture. Pour juger du quotidien : [vivre à Gardanne et à Biver](/blog/vivre-a-gardanne-et-biver/).
+Un terrain à bâtir se trouve en lotissement neuf, vendu par un aménageur, ou en division de parcelle, vendu par un particulier. Les deux solutions sont comparées dans [lotissement ou terrain isolé](/blog/lotissement-ou-terrain-isole-avantages-inconvenients/). Les contrôles sont les mêmes : même dans un lotissement autorisé, il faut vérifier la constructibilité, la viabilisation et le bornage ([Service-Public](https://www.service-public.gouv.fr/particuliers/vosdroits/F34339)). À Biver, le Clos des Cyprès propose [huit terrains à bâtir](/lots), à environ 25 minutes d'Aix-en-Provence et 30 minutes de Marseille en voiture. Pour juger du quotidien : [vivre à Gardanne et à Biver](/blog/vivre-a-gardanne-et-biver/).
 
 ## Questions fréquentes
 
@@ -180,7 +182,7 @@ Oui : la vente d'un terrain à bâtir se conclut par un acte authentique signé 
 - [Géoportail de l'urbanisme](https://www.geoportail-urbanisme.gouv.fr/), IGN et ministère chargé de l'urbanisme, zonage de Gardanne interrogé via l'[API Carto](https://apicarto.ign.fr/api/doc/gpu) le 09/10/2026.
 - Géorisques, ministère de la Transition écologique, consulté le 09/10/2026 : [argiles](https://www.georisques.gouv.fr/minformer-sur-un-risque/retrait-gonflement-des-argiles), [débroussaillement](https://www.georisques.gouv.fr/me-preparer-me-proteger/OLD-obligations-legales-de-debroussaillement), [information des acquéreurs](https://www.georisques.gouv.fr/information-des-acquereurs-et-locataires), [plan de prévention minier](https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprm/13DDTM20200186), [plan de prévention argiles](https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/13DDTM20160166), données de la commune via l'[API Géorisques](https://www.georisques.gouv.fr/doc-api).
 - [Arrêté préfectoral du 15 octobre 2025 relatif au débroussaillement](https://mairie-eguilles.fr/wp-content/uploads/2025/10/Arrete-OLD-15-octobre-2025.pdf), préfecture des Bouches-du-Rhône (copie diffusée par la mairie d'Éguilles), consulté le 09/10/2026.
-- Service-Public.fr, consulté le 09/10/2026 : [certificat d'urbanisme](https://www.service-public.gouv.fr/particuliers/vosdroits/F1633) (vérifié le 02/07/2025), [terrain en lotissement](https://www.service-public.gouv.fr/particuliers/vosdroits/F34339) (vérifié le 30/04/2025), [acte de vente d'un terrain à bâtir](https://www.service-public.gouv.fr/particuliers/vosdroits/F258) (vérifié le 09/05/2025), [information sur le débroussaillement](https://www.service-public.gouv.fr/particuliers/actualites/A17910).
+- Service-Public.fr, consulté le 09/10/2026 : [certificat d'urbanisme](https://www.service-public.gouv.fr/particuliers/vosdroits/F1633) (vérifié le 02/07/2025), [terrain en lotissement](https://www.service-public.gouv.fr/particuliers/vosdroits/F34339) (vérifié le 11/12/2026, relu le 27/12/2026), [acte de vente d'un terrain à bâtir](https://www.service-public.gouv.fr/particuliers/vosdroits/F258) (vérifié le 27/11/2026, relu le 27/12/2026), [information sur le débroussaillement](https://www.service-public.gouv.fr/particuliers/actualites/A17910).
 - [La vente d'un terrain à bâtir](https://www.notaires.fr/en/node/39458), Notaires de France, mise à jour le 18/08/2026, consulté le 09/10/2026.
 - Légifrance, consulté le 09/10/2026 : [Code forestier, art. L. 134-6](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000025245998/), [Code de l'urbanisme, art. L. 113-2](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000033973769), [Code de la construction et de l'habitation, art. L. 132-4 à L. 132-8](https://www.legifrance.gouv.fr/codes/section_lc/LEGITEXT000006074096/LEGISCTA000041565555/), [Code de l'environnement, art. L. 125-5](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000043978268).
 :::

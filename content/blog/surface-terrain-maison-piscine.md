@@ -1,5 +1,5 @@
 ---
-title: Quelle surface de terrain pour une maison avec piscine ? Calcul
+title: Surface de terrain pour une maison avec piscine : le calcul
 description: Surface de terrain pour une maison avec piscine : exemple chiffré sur 500 m², reculs, pleine terre et distance aux voisins. Aucun minimum légal.
 slug: surface-terrain-maison-piscine
 date: 2026-10-06
@@ -20,7 +20,7 @@ format: chiffres
 photos: piscine-jardin-pinede-provence=pleine@50% 70%
 ---
 
-Il n'existe pas de **surface de terrain pour une maison avec piscine** valable partout : un PLU ne peut plus fixer de taille minimale de terrain, ce sont l'emprise au sol, les reculs, la pleine terre et le stationnement de la zone qui bornent le projet. Voici la méthode de calcul, puis les autorisations et la taxe. Les huit [terrains du Clos des Cyprès](/lots) vont de 500 à 1 133 m².
+Il n'existe pas de **surface de terrain pour une maison avec piscine** valable partout : un PLU ne peut plus fixer de taille minimale de terrain. Dans notre exemple, une maison de plain-pied de 120 m² au sol, sa terrasse, un bassin de 32 m² et ses abords, l'allée et deux places occupent 260 m², soit 52 % d'un terrain de 500 m². L'emprise au sol, les reculs, la pleine terre et le stationnement de la zone disent ensuite si le projet passe. Voici la méthode, puis les autorisations et la taxe. Les huit [terrains du Clos des Cyprès](/lots) vont de 500 à 1 133 m².
 
 Les règles et les montants cités sont ceux en vigueur au 09/10/2026. Cet article est une information générale : il ne remplace ni le règlement de la zone, ni l'avis de la mairie, ni celui du notaire.
 
@@ -59,7 +59,7 @@ Tableau : Exemple fictif de calcul sur 500 m² (sans valeur de norme)
 | **Total construit ou aménagé** | **260 m²** | 52 % du terrain |
 | **Reste non construit** | **240 m²** | À comparer aux 150 m² (30 %) de pleine terre exigés en zone UC |
 
-Sur 800 m², le même programme laisse 540 m² non construits, et 740 m² sur 1 000 m². Le piège, ce sont les reculs : en zone UC du PLUi du Pays d'Aix, une construction se tient à 4 m de la voie et à 4 m des limites séparatives. Sur un terrain de 20 m × 25 m (500 m²), avec 4 m de recul sur les quatre côtés, la zone d'implantation de la maison tombe à 12 m × 17 m, soit 204 m². Cette zone UC n'est qu'un exemple de lecture : celle de votre terrain peut avoir d'autres valeurs.
+Sur 800 m², le même programme laisse 540 m² non construits, et 740 m² sur 1 000 m². Le piège, ce sont les reculs : en zone UC du PLUi du Pays d'Aix, une construction se tient à 4 m de la voie et à 4 m des limites séparatives. Sur un terrain de 20 m × 25 m (500 m²), avec 4 m de recul sur les quatre côtés, la zone d'implantation de la maison tombe à 12 m × 17 m, soit 204 m². La place qui reste au sud compte autant que la surface : voir [orienter sa maison en Provence](/blog/orienter-maison-provence-mistral-soleil/). Cette zone UC n'est qu'un exemple de lecture : celle de votre terrain peut avoir d'autres valeurs.
 
 ## Emprise au sol, reculs, pleine terre : que limite le PLU ?
 
@@ -77,9 +77,9 @@ L'emprise au sol est « la projection verticale du volume de la construction, to
 
 Le PLUi évolue : l'enquête publique sur la révision allégée n° 1 s'est tenue du 21/09 au 22/10/2026, et la Métropole annonce une présentation à son conseil au premier trimestre 2027. L'enquête publique d'une modification n° 2 est envisagée au printemps 2027 (Métropole, page consultée le 27/12/2026). Lisez la version en vigueur le jour de votre dépôt.
 
-### L'emprise au sol d'une piscine compte-t-elle dans le PLU ?
+### Emprise au sol d'une piscine enterrée : compte-t-elle dans le PLU ?
 
-Cela dépend de la définition du règlement. Pour le Service-Public, une piscine constitue de l'emprise au sol, alors qu'une terrasse de plain-pied sans fondations profondes en est exclue. Mais un PLU précise ses propres définitions. Celui du Pays d'Aix exclut le bassin des piscines non couvertes de l'emprise au sol, compte les terrasses de plus de 0,60 m de haut, traite le local technique d'une piscine comme une annexe et retire piscines et terrasses des « espaces libres ». Pour un bassin sous abri ou un local technique construit, demandez à la mairie comment le règlement les compte.
+Pour une piscine enterrée comme pour une autre, cela dépend de la définition du règlement. Pour le Service-Public, une piscine constitue de l'emprise au sol, alors qu'une terrasse de plain-pied sans fondations profondes en est exclue. Mais un PLU précise ses propres définitions. Celui du Pays d'Aix exclut le bassin des piscines non couvertes de l'emprise au sol, compte les terrasses de plus de 0,60 m de haut, traite le local technique d'une piscine comme une annexe et retire piscines et terrasses des « espaces libres ». Pour un bassin sous abri ou un local technique construit, demandez à la mairie comment le règlement les compte.
 
 :::cta Un projet de maison avec piscine à Biver ?
 Pour situer votre projet sur l'un des huit terrains, de 500 à 1 133 m², parlons-en : les règles applicables à chaque lot vous sont présentées lors de notre échange, sans engagement.
@@ -125,7 +125,7 @@ Ces valeurs ne concernent que le bassin non couvert : lisez le texte de votre zo
 
 ## Piscine et règlement de lotissement : que vérifier avant d'acheter ?
 
-Dans un lotissement, le règlement de lotissement complète le PLU : il fixe les règles que doivent respecter les futures constructions (implantation, matériaux, couleurs). Le cahier des charges règle, lui, les droits et obligations entre colotis, par exemple sur les plantations (Service-Public). Le permis d'aménager et le cahier des charges sont remis à la signature de la promesse ou de l'acte et doivent avoir été communiqués avant (art. L. 442-7) : lisez-les avant de signer. Les étapes d'achat sont dans l'article sur l'[achat d'un terrain en lotissement à Gardanne](/blog/guide-acheter-terrain-lotissement-gardanne-biver/).
+Dans un lotissement, le règlement de lotissement complète le PLU : il fixe les règles que doivent respecter les futures constructions (implantation, matériaux, couleurs). Le cahier des charges règle, lui, les droits et obligations entre colotis, par exemple sur les plantations (Service-Public). La différence entre ces deux documents est détaillée dans [règlement de lotissement et cahier des charges](/blog/reglement-lotissement-cahier-des-charges/). Le permis d'aménager et le cahier des charges sont remis à la signature de la promesse ou de l'acte et doivent avoir été communiqués avant (art. L. 442-7) : lisez-les avant de signer. Les étapes d'achat sont dans l'article sur l'[achat d'un terrain en lotissement à Gardanne](/blog/guide-acheter-terrain-lotissement-gardanne-biver/).
 
 Au Clos des Cyprès, le règlement de lotissement, l'état des risques et les études techniques vous sont présentés lors de notre échange téléphonique ; nous ne répondons pas ici pour un lot précis. Sur un [terrain libre de constructeur](/blog/terrain-libre-de-constructeur-definition/), vous choisissez votre architecte ou votre constructeur : confiez-lui ce calcul de surface.
 
@@ -169,7 +169,7 @@ Une maison de 100 m² de surface de plancher n'occupe pas 100 m² au sol : la su
 - [Installation ou construction d'une piscine privative](https://www.service-public.gouv.fr/particuliers/vosdroits/F31404), Service-Public, vérifiée le 11/12/2026, consultée le 27/12/2026.
 - [Taxe d'aménagement : quels montants en 2026 ?](https://www.service-public.gouv.fr/particuliers/actualites/A15416), Service-Public, publié le 07/01/2026, consulté le 09/10/2026.
 - [Surface de plancher, emprise au sol et surface taxable](https://www.service-public.gouv.fr/particuliers/vosdroits/F2868), Service-Public, vérifiée le 06/11/2026, consultée le 09/10/2026 puis relue le 11/11/2026.
-- [Terrain en lotissement](https://www.service-public.gouv.fr/particuliers/vosdroits/F34339), Service-Public, vérifiée le 30/04/2025, consultée le 09/10/2026.
+- [Terrain en lotissement](https://www.service-public.gouv.fr/particuliers/vosdroits/F34339), Service-Public, vérifiée le 11/12/2026, consultée le 27/12/2026.
 - Code de l'urbanisme, Légifrance, consulté le 09/10/2026 : [R. 420-1](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000028678466) (emprise au sol), [R. 421-2](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000034355439) et [R. 421-9](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000037799137) (piscines), [R. 151-39](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000031720561), [R. 151-43](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000031720549), [L. 442-7](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006815996).
 - Règlement écrit du PLUi du Pays d'Aix, Métropole Aix-Marseille-Provence, modification n°1 approuvée le 15/12/2025, consulté le 09/10/2026 : [partie A, dispositions communes](https://plui.ampmetropole.fr/assets/documents/PLUi_CT2_4_1A_REGLEMENT_dispo_communes.pdf), [partie B, zones générales](https://plui.ampmetropole.fr/assets/documents/PLUi_CT2_4_1B_REGLEMENT_dispo_zones_generales.pdf) et [avis d'enquête publique de la révision allégée n°1](https://ampmetropole.fr/wp-content/uploads/2026/08/AVIS_ENQUETE_PUBLIQUE.pdf).
 - [PLUi du Pays d'Aix : procédures en cours](https://ampmetropole.fr/missions/amenagement-du-territoire-et-urbanisme/planification-et-urbanisme/pays-daix/), Métropole Aix-Marseille-Provence, consulté le 27/12/2026.

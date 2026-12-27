@@ -3,7 +3,7 @@ title: Construire sa maison : les étapes, du terrain aux clés
 description: Construire sa maison en neuf étapes : permis et délais d'instruction, CCMI et garanties, réception, DAACT. Qui intervient et quels documents.
 slug: construire-sa-maison-etapes-du-terrain-aux-cles
 date: 2026-10-06
-updated: 2026-10-09
+updated: 2026-12-27
 category: construire-en-provence
 tags: construire sa maison, étapes, permis de construire, CCMI, réception des travaux, DAACT
 keyword: construire sa maison
@@ -18,7 +18,7 @@ photos: plan-etage-maison-dessin-architecte-1753=encadree, charpente-fermettes-m
 
 Pour **construire sa maison**, comptez neuf étapes : projet et budget, terrain, faisabilité, choix de qui construit, financement, permis de construire, chantier, réception, puis déclaration d'achèvement. Chacune a ses interlocuteurs, ses documents et ses délais, détaillés ici avec les textes officiels. Si vous cherchez un [terrain à bâtir à Gardanne](/terrain-a-batir-gardanne), le Clos des Cyprès propose huit [terrains libres de constructeur](/lots) à Biver.
 
-Règles en vigueur au 09/10/2026. Information générale : elle ne remplace pas l'avis de votre notaire, de votre architecte ou de votre constructeur. Les mots techniques sont définis dans le [lexique du terrain à bâtir et de la construction](/blog/lexique-terrain-a-batir-construction-maison/).
+Règles en vigueur au 09/10/2026 ; permis de construire et CCMI relus le 27/12/2026. Information générale : elle ne remplace pas l'avis de votre notaire, de votre architecte ou de votre constructeur. Les mots techniques sont définis dans le [lexique du terrain à bâtir et de la construction](/blog/lexique-terrain-a-batir-construction-maison/).
 
 :::callout L'essentiel
 - Neuf étapes, dans cet ordre : projet et budget, terrain, faisabilité, qui construit, financement, permis, chantier, réception, DAACT.
@@ -43,7 +43,7 @@ Tableau : Les neuf étapes pour construire sa maison : intervenants, documents e
 | 5. Financement | Banque, assureur | Offre de prêt | À confirmer avec la banque |
 | 6. Permis | Mairie ; vous (dépôt, affichage) | Permis de construire | 2 mois d'instruction, 3 en secteur protégé |
 | 7. Chantier | Constructeur ou entreprises ; vous | Assurance dommages-ouvrage, déclaration d'ouverture de chantier | Fixée par le contrat |
-| 8. Réception | Vous, constructeur, professionnel si vous le souhaitez | Procès-verbal de réception | 8 jours pour signaler les désordres apparents (CCMI) |
+| 8. Réception | Vous, constructeur, professionnel si vous le souhaitez | Procès-verbal de réception | 8 jours pour signaler les désordres apparents (CCMI, réception sans professionnel) |
 | 9. Achèvement | Mairie, administration fiscale | DAACT, déclaration aux impôts | 3 mois de contrôle ; 90 jours pour les impôts |
 
 ## Terrain + maison : que régler avant le permis ?
@@ -64,7 +64,7 @@ Pour un projet de plus de 150 m² de surface de plancher, les plans doivent êtr
 
 ## Permis de construire d'une maison : quels délais d'instruction ?
 
-Un permis de construire est obligatoire pour construire un bâtiment de plus de 20 m². Pour une maison individuelle, le délai d'instruction de droit commun est de **deux mois** (article R. 423-23 du code de l'urbanisme). Les pièces à fournir sont détaillées dans [le dossier de permis de construire d'une maison](/blog/permis-de-construire-maison-individuelle-dossier/). Si votre terrain est à Gardanne ou à Biver, [les démarches et les délais pour y faire construire](/blog/faire-construire-a-gardanne-plui-demarches-delais/) indiquent où déposer la demande.
+Un permis de construire est obligatoire pour construire un bâtiment de plus de 20 m². Pour une maison individuelle, le délai d'instruction de droit commun est de **deux mois** (article R. 423-23 du code de l'urbanisme). Les pièces à fournir sont détaillées dans [le dossier de permis de construire d'une maison](/blog/permis-de-construire-maison-individuelle-dossier/). Si votre terrain est à Gardanne ou à Biver, [les démarches et les délais pour y faire construire](/blog/faire-construire-a-gardanne-plui-demarches-delais/) indiquent où déposer la demande. Dans un lotissement, la mairie ne peut pas accorder le permis à n'importe quel moment : voir [le permis de construire en lotissement avant la livraison du terrain](/blog/permis-de-construire-lotissement-avant-livraison/).
 
 Tableau : Délai d'instruction d'un permis de construire pour une maison individuelle
 
@@ -142,7 +142,7 @@ Tableau : Versements maximums cumulés selon l'avancement du chantier (CCMI)
 
 ## Combien de temps pour construire une maison ?
 
-Les textes ne fixent pas de durée de chantier. Ils fixent les délais autour du chantier : deux mois pour un certificat d'urbanisme opérationnel, deux mois ou plus d'instruction du permis, deux mois d'affichage continu pour faire courir le délai de recours, puis trois mois de contrôle de conformité à la fin. La durée des travaux est inscrite dans votre contrat : en CCMI, avec des pénalités de retard d'au moins 1/3 000 du prix par jour. Nous n'avons pas trouvé de moyenne officielle récente pour un chantier de maison : méfiez-vous d'une durée « moyenne » sans source.
+Avant l'ouverture du chantier, comptez au moins **quatre mois** à partir d'un dossier de permis complet si vous attendez la fin du recours des tiers : deux mois d'instruction, puis deux mois d'affichage continu. S'y ajoutent, en amont, deux mois si vous demandez un certificat d'urbanisme opérationnel et, à la fin, trois mois de contrôle de conformité. Aucun texte ne fixe la durée du chantier lui-même. Elle est inscrite dans votre contrat : en CCMI, avec des pénalités de retard d'au moins 1/3 000 du prix par jour. Nous n'avons pas trouvé de moyenne officielle récente pour un chantier de maison : méfiez-vous d'une durée « moyenne » sans source.
 
 L'assurance dommages-ouvrage doit être souscrite avant le début des travaux (Service-Public). La déclaration d'ouverture de chantier est adressée à la mairie dès le début des travaux.
 
@@ -154,7 +154,7 @@ L'assurance dommages-ouvrage doit être souscrite avant le début des travaux (S
 
 À la réception, vous examinez la maison avec le constructeur. Vous l'acceptez sans réserve si tout est conforme, avec réserves si vous repérez des désordres, des malfaçons ou des éléments non conformes au contrat. Un procès-verbal est rempli ce jour-là : c'est là que vous notez vos réserves. Vous pouvez vous faire accompagner par un professionnel du bâtiment assuré (architecte, contrôleur technique).
 
-En CCMI, vous avez 8 jours calendaires après la réception et la remise des clés pour signaler des désordres apparents par lettre recommandée, ou payer le solde, qui représente au plus 5 % du prix. Si vous formulez des réserves, vous consignez cette somme auprès de la Caisse des dépôts ou d'un notaire, et vous la versez à la levée des réserves, quand les désordres sont réparés (Service-Public).
+En CCMI, si vous réceptionnez **seul** la maison, vous avez 8 jours calendaires après la réception et la remise des clés pour signaler des désordres apparents par lettre recommandée, ou payer le solde, qui représente au plus 5 % du prix. Si un professionnel vous **accompagne**, le solde est dû à la fin de la réception en l'absence de réserve. Dans les deux cas, si vous formulez des réserves, vous consignez cette somme auprès de la Caisse des dépôts ou d'un notaire, et vous la versez à la levée des réserves, quand les désordres sont réparés (Service-Public).
 
 ### Garantie décennale et dommages-ouvrage
 
@@ -197,8 +197,8 @@ Pas nécessairement. Avec un CCMI, l'achat du terrain et la construction font l'
 :::
 
 :::source
-- [Permis de construire](https://www.service-public.gouv.fr/particuliers/vosdroits/F1986), Service-Public (vérifié le 13/02/2026), consulté le 09/10/2026.
-- [Construire sa maison : quel contrat passer ?](https://www.service-public.gouv.fr/particuliers/vosdroits/F34554), Service-Public (vérifié le 10/07/2026), consulté le 09/10/2026.
+- [Permis de construire](https://www.service-public.gouv.fr/particuliers/vosdroits/F1986), Service-Public (vérifié le 13/02/2026), consulté le 27/12/2026.
+- [Construire sa maison : quel contrat passer ?](https://www.service-public.gouv.fr/particuliers/vosdroits/F34554), Service-Public (vérifié le 10/07/2026), consulté le 27/12/2026.
 - [Garanties après la réception des travaux](https://www.service-public.gouv.fr/particuliers/vosdroits/F2958) (vérifiées le 25/09/2026) et [Assurance dommages-ouvrage](https://www.service-public.gouv.fr/particuliers/vosdroits/F2032) (vérifiée le 17/09/2026), Service-Public, consultés le 09/10/2026.
 - [Déclaration attestant l'achèvement et la conformité des travaux](https://www.service-public.gouv.fr/particuliers/vosdroits/F1997) (vérifiée le 07/07/2026) et [Nouvelle construction : effet sur les impôts locaux](https://www.service-public.gouv.fr/particuliers/vosdroits/F2799) (vérifié le 16/04/2026), Service-Public, consultés le 09/10/2026.
 - [Certificat d'urbanisme](https://www.service-public.gouv.fr/particuliers/vosdroits/F1633) (vérifié le 02/07/2025), [Faire appel à un architecte](https://www.service-public.gouv.fr/particuliers/vosdroits/F20568) (vérifié le 07/09/2026) et [Durée de validité d'une autorisation d'urbanisme](https://www.service-public.gouv.fr/particuliers/vosdroits/F2082), Service-Public, consultés le 09/10/2026.

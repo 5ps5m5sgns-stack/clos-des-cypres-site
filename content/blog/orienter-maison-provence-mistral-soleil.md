@@ -1,5 +1,5 @@
 ---
-title: Orienter sa maison en Provence : mistral, soleil, confort d'été
+title: Orienter sa maison en Provence : mistral, soleil, chaleur
 description: Orienter sa maison en Provence : façade sud ouverte et ombragée, nord fermé au mistral, ouest protégé. Les repères du CAUE 13, pièce par pièce.
 slug: orienter-maison-provence-mistral-soleil
 date: 2026-12-27
@@ -49,7 +49,7 @@ Le CAUE conseille aussi un **volume simple et compact**. Il perd moins de chaleu
 
 ## Comment se protéger du mistral sans se priver d'air ?
 
-Autour de Marseille, le mistral souffle du **nord-ouest**, selon Météo-France. Sa vitesse moyenne est de l'ordre de 50 km/h, avec des rafales de 80 à 100 km/h ou davantage. Il peut durer plusieurs jours, et il est souvent plus fort en hiver et au printemps. Le relief change beaucoup de choses à l'échelle d'une parcelle : venez sur place un jour de vent.
+Autour de Marseille, le mistral souffle du **nord-ouest**, selon Météo-France. Il peut durer plusieurs jours, parfois plus d'une semaine, et il est souvent plus fort en hiver et au printemps. Marseille compte ainsi plus de jours avec des rafales de plus de 80 ou 100 km/h que la plupart des villes côtières de la Manche ou de l'Atlantique. Le relief change beaucoup de choses à l'échelle d'une parcelle : venez sur place un jour de vent.
 
 Trois moyens s'additionnent :
 
@@ -116,7 +116,7 @@ Les huit terrains du Clos des Cyprès, de 500 à 1 133 m², sont libres de const
 - **Le nord**, avec une boussole ou le plan cadastral, qui donne l'orientation de la parcelle.
 - **Les ombres** : colline, arbres, maisons voisines, existantes ou à venir. L'hiver, le soleil bas rend les masques bien plus gênants.
 - **Le vent** : un second passage un jour de mistral vaut mieux qu'une moyenne.
-- **Les vues et les vis-à-vis**, qui se jouent parfois contre l'orientation idéale.
+- **Les vues et les vis-à-vis**, qui se jouent parfois contre l'orientation idéale : le code civil impose [des distances entre une fenêtre et la limite du voisin](/blog/fenetre-limite-propriete-distances-vues-voisin/).
 - **L'accès**, puisqu'il commande la place du garage et du jardin.
 
 Un **architecte-conseil du CAUE 13** reçoit gratuitement les particuliers, sur rendez-vous, dans les communes adhérentes : demandez en mairie si c'est le cas de la vôtre.
@@ -134,7 +134,7 @@ Météo-France indique un vent de nord-ouest autour de Marseille. Le relief peut
 Non. Une façade nord peu ouverte protège du froid et du vent, mais quelques ouvertures permettent de faire traverser l'air les nuits d'été et apportent une lumière régulière.
 
 ### Que faire si le terrain est mal orienté ?
-Travaillez le plan plutôt que d'écarter le terrain d'emblée : maison en L, séjour tourné vers le jardin sud, protections verticales à l'ouest, pièces secondaires du côté du vent. Un architecte peut tester plusieurs implantations avant l'achat.
+Travaillez le plan plutôt que d'écarter le terrain d'emblée : maison en L, séjour tourné vers le jardin sud, protections verticales à l'ouest, pièces secondaires du côté du vent. Un architecte peut tester plusieurs implantations avant l'achat : voir [architecte, constructeur ou maître d'œuvre](/blog/architecte-constructeur-maitre-d-oeuvre-quel-contrat/).
 
 ### Peut-on se passer de climatisation en Provence ?
 Personne ne peut le promettre pour toutes les maisons et tous les étés. Selon le CAUE 13, une bonne isolation, une ventilation naturelle maîtrisée et des protections solaires efficaces permettent d'éviter d'y recourir. L'étude thermique de votre projet donnera une réponse plus précise.

@@ -24,13 +24,14 @@ cadrage: 52% 50%
 
 Un abri de jardin ou une annexe dont l'**emprise au sol** et la **surface de plancher** ne dépassent pas 5 m² n'exige aucune formalité d'urbanisme. Entre 5 m² et 20 m², il faut une **déclaration préalable**. Au-delà de 20 m², c'est un **permis de construire** (code de l'urbanisme, art. R. 421-1, R. 421-2 et R. 421-9). Dans tous les cas, le PLUi et le règlement du lotissement restent applicables.
 
-Ces règles concernent toute parcelle en lotissement, comme les huit [terrains du Clos des Cyprès](/lots), à Biver. Les règles citées sont celles en vigueur au 11/11/2026, lues sur Légifrance. Cet article est une information générale, pas un conseil juridique : pour votre projet, la mairie est l'interlocuteur.
+Ces règles concernent toute parcelle en lotissement, comme les huit [terrains du Clos des Cyprès](/lots), à Biver. Règles lues sur Légifrance le 11/11/2026, puis comparées à la fiche de Service-Public le 27/12/2026. Cet article est une information générale, pas un conseil juridique : pour votre projet, la mairie est l'interlocuteur.
 
 :::callout L'essentiel
 - Jusqu'à 5 m² d'emprise au sol et de surface de plancher, avec une hauteur de 12 m au plus : aucune formalité.
 - Au-dessus de 5 m² et jusqu'à 20 m² (emprise et surface de plancher), avec une hauteur de 12 m au plus : déclaration préalable.
 - Au-dessus de 20 m² : permis de construire.
-- Dans un site patrimonial remarquable, aux abords d'un monument historique ou dans un site classé, les formalités sont plus strictes.
+- Accolé à la maison, même un abri de 5 m² ou moins demande une déclaration préalable, car il modifie l'aspect du bâtiment (Service-Public).
+- Dans un site patrimonial remarquable, aux abords d'un monument historique ou dans un site classé, la déclaration préalable est exigée dès le premier mètre carré, jusqu'à 20 m².
 - Une construction dispensée de formalité doit tout de même respecter les règles d'urbanisme (code de l'urbanisme, art. L. 421-8).
 :::
 
@@ -47,6 +48,15 @@ Tableau : Abri de jardin ou annexe : la formalité selon la surface (hors secteu
 | Plus de 20 m² | | Permis de construire (art. R. 421-1) |
 
 Les conditions sont **cumulatives** : pour être dispensé de formalité, l'abri doit respecter ensemble le plafond de hauteur, d'emprise au sol et de surface de plancher. Il suffit qu'un seul seuil soit dépassé pour changer de régime.
+
+### Abri accolé à la maison : une règle différente
+
+Le tableau vaut pour un abri indépendant. S'il touche la maison, Service-Public distingue deux cas.
+
+- **Accolé, sans communiquer avec la maison** : la déclaration préalable s'impose même jusqu'à 5 m², parce que l'aspect extérieur du bâtiment change.
+- **Accolé et communicant** : le PLU peut le traiter comme une construction nouvelle ou comme une extension. Pour une extension en zone urbaine d'un PLU, la déclaration préalable suffit jusqu'à 40 m² ; au-delà, il faut un permis. Hors zone urbaine, le seuil reste à 20 m².
+
+Demandez au service urbanisme comment le règlement classe votre projet avant de choisir le formulaire. Un agrandissement de plus de 20 m² qui porte la maison au-delà de 150 m² relève du permis de construire, même en zone urbaine (CAUE des Bouches-du-Rhône).
 
 ## Emprise au sol, surface de plancher : que compter ?
 
@@ -68,16 +78,16 @@ Tableau : Autres aménagements courants du jardin et formalité d'urbanisme
 | Piscine (surface du bassin) | 10 m² au plus (R. 421-2) | 100 m² au plus, non couverte ou avec une couverture de moins de 1,80 m (R. 421-9) |
 | Terrasse | De plain-pied (R. 421-2) | |
 | Serre ou châssis (hauteur) | 1,80 m au plus (R. 421-2) | De 1,80 m à 4 m, sur 2 000 m² au plus par unité foncière (R. 421-9) |
-| Mur (hauteur au-dessus du sol) | Moins de 2 m (R. 421-2) | 2 m ou plus (R. 421-9) |
+| Mur, hors clôture et soutènement (hauteur au-dessus du sol) | Moins de 2 m (R. 421-2) | 2 m ou plus (R. 421-9) |
 
-Pour la piscine, voir [la surface de terrain nécessaire pour une maison avec piscine](/blog/surface-terrain-maison-piscine/). Pour les murs et les clôtures, voir [haie, arbres et clôture en limite de terrain](/blog/haie-arbres-cloture-limite-terrain-distances/).
+Pour la piscine, voir [la surface de terrain nécessaire pour une maison avec piscine](/blog/surface-terrain-maison-piscine/). Le bassin a aussi ses propres obligations : [alarme, barrière, couverture ou abri de piscine](/blog/piscine-privee-securite-barriere-alarme-couverture-abri/). Pour les murs et les clôtures, voir [la clôture à Gardanne : hauteur et déclaration](/blog/cloture-gardanne-regles-plui-declaration-prealable/) et [haie, arbres et clôture en limite de terrain](/blog/haie-arbres-cloture-limite-terrain-distances/). Les murs de soutènement suivent une autre règle, expliquée dans [construire sur un terrain en pente](/blog/construire-sur-terrain-en-pente-restanques-provence/).
 
 ## Même sans formalité, les règles du PLUi s'appliquent
 
 Une construction dispensée de toute formalité doit respecter les règles d'urbanisme (code de l'urbanisme, art. L. 421-8). Pour un abri ou une annexe, les points à relire dans le règlement du PLUi sont :
 
 - l'**emprise au sol** maximale du terrain, abri compris ;
-- les **reculs** par rapport à la voie et aux limites du voisin ;
+- les **reculs** par rapport à la voie et aux limites du voisin. Si le PLU ne prévoit rien, l'abri se place soit en limite de propriété, soit à 3 m au moins (Service-Public) ;
 - la **hauteur** et l'**aspect** : matériaux, couleurs, toiture ;
 - la part de **pleine terre** à conserver.
 
@@ -96,11 +106,11 @@ Dans un lotissement, le règlement peut encadrer l'implantation, la hauteur et l
 
 ## Abri de jardin et taxe d'aménagement : que faut-il prévoir ?
 
-Une construction qui exige une déclaration préalable ou un permis peut entrer dans l'assiette de la taxe d'aménagement. Les règles de calcul, les abattements et les annexes comme le garage ou l'abri de jardin sont détaillés dans [la taxe d'aménagement d'une maison : calcul](/blog/taxe-d-amenagement-maison-calcul/).
+Une construction qui exige une déclaration préalable ou un permis peut entrer dans l'assiette de la taxe d'aménagement. Les règles de calcul, les abattements et les annexes comme le garage ou l'abri de jardin sont détaillés dans [la taxe d'aménagement d'une maison : calcul](/blog/taxe-d-amenagement-maison-calcul/). L'abri peut aussi avoir une incidence sur vos impôts fonciers (Service-Public) : voir [la taxe foncière d'une maison neuve et sa déclaration](/blog/taxe-fonciere-maison-neuve-exoneration-declaration-90-jours/).
 
-## Déclarer un abri de jardin : comment faire ?
+## Déclaration d'un abri de jardin : comment faire ?
 
-La déclaration préalable se dépose à la mairie de la commune. Pour Gardanne, la mairie traite les demandes d'urbanisme par un guichet unique en ligne et au service urbanisme : les coordonnées sont rappelées dans [le certificat d'urbanisme, ce qu'il apporte avant d'acheter](/blog/certificat-d-urbanisme-terrain-a-batir/). Joignez un plan de situation, un plan de masse et une description de l'abri, avec ses dimensions et ses matériaux.
+La déclaration préalable (Cerfa n° 16702) se dépose à la mairie de la commune, en ligne si elle le propose, par lettre recommandée ou en main propre. Sur papier, comptez deux exemplaires du dossier. Le délai d'instruction est d'un mois en règle générale ; sans réponse à la fin de ce délai, la mairie ne s'est pas opposée aux travaux (Service-Public). Pour Gardanne, la mairie traite les demandes d'urbanisme par un guichet unique en ligne et au service urbanisme : les coordonnées sont rappelées dans [le certificat d'urbanisme, ce qu'il apporte avant d'acheter](/blog/certificat-d-urbanisme-terrain-a-batir/). Joignez un plan de situation, un plan de masse et une description de l'abri, avec ses dimensions et ses matériaux.
 
 ## Avant d'acheter ou de poser un abri : la liste
 
@@ -108,7 +118,7 @@ La déclaration préalable se dépose à la mairie de la commune. Pour Gardanne,
 2. **Relisez le règlement du PLUi** : emprise maximale, reculs, hauteur, aspect.
 3. **Demandez le règlement du lotissement** s'il en existe un.
 4. **Vérifiez la zone** : secteur protégé ou non, avec la mairie.
-5. **Déposez la déclaration** avant de commencer la pose, si l'abri dépasse 5 m².
+5. **Déposez la déclaration** avant de commencer la pose, si l'abri dépasse 5 m² ou s'il est accolé à la maison.
 
 ## Questions fréquentes
 
@@ -117,10 +127,10 @@ La déclaration préalable se dépose à la mairie de la commune. Pour Gardanne,
 Oui, hors secteurs protégés : au-dessus de 5 m² d'emprise au sol ou de surface de plancher, et jusqu'à 20 m² pour chacune, avec une hauteur de 12 m au plus, une déclaration préalable est exigée (code de l'urbanisme, art. R. 421-9).
 
 ### Un abri de 5 m² exige-t-il une autorisation ?
-Non au titre de ce code, s'il ne dépasse pas 5 m² d'emprise au sol, 5 m² de surface de plancher et 12 m de hauteur (art. R. 421-2). Il doit tout de même respecter les règles du PLUi (art. L. 421-8).
+Non, s'il est indépendant de la maison, hors secteur protégé, et s'il ne dépasse pas 5 m² d'emprise au sol, 5 m² de surface de plancher et 12 m de hauteur (code de l'urbanisme, art. R. 421-2). Accolé à la maison, il demande une déclaration préalable (Service-Public). Il doit tout de même respecter les règles du PLUi (art. L. 421-8).
 
 ### À partir de quelle surface faut-il un permis de construire pour une annexe ?
-Au-dessus de 20 m² d'emprise au sol ou de surface de plancher, une annexe est soumise à permis de construire (art. R. 421-1 et R. 421-9).
+Au-dessus de 20 m² d'emprise au sol ou de surface de plancher, une annexe indépendante est soumise à permis de construire (art. R. 421-1 et R. 421-9). Si le PLU la considère comme une extension de la maison, le seuil passe à 40 m² en zone urbaine (Service-Public).
 
 ### Un carport est-il soumis aux mêmes seuils qu'un abri fermé ?
 Oui, mais il se mesure surtout par son emprise au sol : étant ouvert, il n'a pas de surface de plancher, qui suppose un niveau clos et couvert (art. R\*420-1 et R. 111-22).
@@ -131,11 +141,20 @@ Il doit respecter les règles d'urbanisme (art. L. 421-8) : emprise maximale, re
 ### Quelle autorisation pour un abri de jardin de 20 m² ?
 Une déclaration préalable, hors secteurs protégés, si l'emprise au sol et la surface de plancher ne dépassent pas 20 m² chacune et la hauteur 12 m (code de l'urbanisme, art. R. 421-9). Au-delà de 20 m², il faut un permis de construire.
 
+### Combien de temps prend la déclaration d'un abri de jardin ?
+Un mois à partir du dépôt en mairie, en règle générale (Service-Public). S'il manque des pièces, la mairie a un mois pour les demander et vous avez trois mois pour les fournir : le délai d'instruction démarre quand le dossier est complet.
+
+### À quelle distance du voisin poser un abri de jardin ?
+Le PLU fixe la distance. S'il ne prévoit rien, l'abri se place soit en limite de propriété, soit à 3 m au moins (Service-Public). Dans un lotissement, relisez aussi le règlement.
+
 ### Quels documents fournir pour déclarer un abri de jardin ?
 Le formulaire de déclaration préalable, un plan de situation, un plan de masse et une description de l'abri, avec ses dimensions et ses matériaux. Le dossier se dépose à la mairie de la commune.
 :::
 
 :::source Sources
+- Service-Public, consulté le 27/12/2026 : [abri de jardin, quelle autorisation d'urbanisme ?](https://www.service-public.gouv.fr/particuliers/vosdroits/F662) (vérifié le 21/03/2025) ; [déclaration préalable](https://www.service-public.gouv.fr/particuliers/vosdroits/F17578) (vérifié le 22/10/2026).
+- [Déclaration préalable, permis de construire : fiche réglementaire](https://www.caue13.fr/sites/default/files/2026-07/01_FICHE-PRATIQUE_AUTORISATION-URBA_DP%20ou%20DC%20fiche%20reglementaire.pdf), CAUE des Bouches-du-Rhône, juillet 2026, consultée le 27/12/2026.
+- [Notice explicative des demandes d'autorisation d'urbanisme (Cerfa n° 51434)](https://www.formulaires.service-public.gouv.fr/cerfas/16700/notice/51434), consultée le 27/12/2026 : seuils et secteurs protégés.
 - Légifrance, consultés le 11/11/2026 : [code de l'urbanisme, art. R. 421-1](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000051190132) (en vigueur depuis le 19/02/2025) ; [art. R. 421-2](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000050497056) et [art. R. 421-9](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000037799137/) (en vigueur depuis le 16/11/2024) ; [art. L. 421-8](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000049398814) (en vigueur depuis le 11/04/2024).
 - Légifrance : [code de l'urbanisme, art. R. 111-22](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000031721274/) (surface de plancher, en vigueur depuis le 01/01/2016) ; art. R\*420-1 (emprise au sol, en vigueur depuis le 01/04/2014), au [chapitre Ier du livre IV](https://www.legifrance.gouv.fr/codes/id/LEGISCTA000006158918).
 :::

@@ -3,6 +3,7 @@ title: Lexique du terrain à bâtir et de la construction
 description: Lexique du terrain à bâtir : constructible, viabilisé, CUa, CCMI, DAACT, décennale, taxe d'aménagement. 37 définitions courtes, avec leurs sources.
 slug: lexique-terrain-a-batir-construction-maison
 date: 2026-11-11
+updated: 2026-12-27
 category: acheter-un-terrain
 tags: lexique, glossaire, définitions, terrain à bâtir, terrain constructible, terrain viabilisé, lotissement, CCMI, taxe d'aménagement, garantie décennale
 keyword: lexique du terrain à bâtir
@@ -65,7 +66,7 @@ Détail : [terrain libre de constructeur : définition et pièges](/blog/terrain
 ### Lotissement
 Dans un lotissement, le vendeur est le lotisseur : il obtient le permis d'aménager, réalise les travaux d'aménagement et vend les lots. Le lot vendu doit être constructible, viabilisé et délimité par un acte de bornage (Service-Public). Le Clos des Cyprès est un lotissement de huit lots, à Biver.
 
-Détail : [acheter un terrain en lotissement à Gardanne : les étapes](/blog/guide-acheter-terrain-lotissement-gardanne-biver/).
+Détail : [acheter un terrain en lotissement à Gardanne : les étapes](/blog/guide-acheter-terrain-lotissement-gardanne-biver/) et [lotissement ou terrain isolé : avantages et inconvénients](/blog/lotissement-ou-terrain-isole-avantages-inconvenients/).
 
 ### Bornage
 Opération par laquelle un géomètre-expert pose les bornes, rédige un procès-verbal et dresse un plan de bornage. Il est amiable (les voisins sont d'accord ; signé, il ne se conteste plus) ou judiciaire. Le cadastre ne garantit pas les limites réelles : c'est le bornage qui les fixe. Pour un lot de lotissement, le descriptif doit résulter d'un bornage (code de l'urbanisme, art. L. 115-4 et L. 115-5).
@@ -129,7 +130,7 @@ Détail : [frais de notaire d'un terrain à bâtir : le détail](/blog/frais-de-
 ### Permis de construire (PCMI)
 Il est exigé pour un bâtiment de plus de 20 m² (Service-Public) ; pour une maison individuelle, on utilise le formulaire PCMI. Le dossier compte huit pièces graphiques et descriptives, plus l'attestation RE2020. L'instruction dure deux mois à partir d'un dossier complet, trois en secteur protégé. Après la décision : l'affichage, le recours des tiers (deux mois) et la validité du permis (trois ans).
 
-Détail : [dossier de permis de construire d'une maison : les pièces](/blog/permis-de-construire-maison-individuelle-dossier/).
+Détail : [dossier de permis de construire d'une maison : les pièces](/blog/permis-de-construire-maison-individuelle-dossier/) et [permis de construire en lotissement : avant la livraison ?](/blog/permis-de-construire-lotissement-avant-livraison/)
 
 ### Déclaration préalable
 Une formalité allégée, exigée par exemple pour un abri de jardin ou une annexe de plus de 5 m² et jusqu'à 20 m² (emprise au sol et surface de plancher), pour une piscine enterrée sans couverture de 10 à 100 m² de bassin, pour une clôture dans quatre cas listés à l'article R. 421-12, ou pour des déblais et remblais de plus de 2 m sur 100 m² ou plus.
@@ -243,6 +244,9 @@ Les huit terrains du Clos des Cyprès sont libres de constructeur. Le plan, la d
 
 ### Que veut dire « libre de constructeur » ?
 Que vous choisissez librement qui conçoit et construit votre maison : constructeur (CCMI), architecte, maître d'œuvre ou artisans. C'est un terme d'usage, pas une notion définie par la loi.
+
+### Que veut dire « terrain piscinable » ?
+Qu'une piscine pourrait y être autorisée et construite. L'expression est commerciale : aucun texte ne la définit, et l'annonce ne garantit rien. Il faut vérifier les règles du PLU, la place disponible, le sol, les risques et l'eau : la méthode est dans [terrain piscinable : ce qu'il faut vérifier](/blog/terrain-piscinable-verifier-avant-achat/).
 
 ### Quelle différence entre CUa et CUb ?
 Le CUa est un certificat d'information : il donne les règles, les servitudes et les taxes d'un terrain. Le CUb est opérationnel : il dit en plus si votre projet est réalisable. Délais d'instruction : 1 mois pour le CUa, 2 mois pour le CUb.

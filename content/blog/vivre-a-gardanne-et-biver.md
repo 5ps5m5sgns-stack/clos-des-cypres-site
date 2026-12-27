@@ -3,6 +3,7 @@ title: Fait-il bon vivre à Gardanne et à Biver ? Trajets, écoles
 description: Vivre à Gardanne et à Biver : Aix en 8 à 9 min et Marseille en 27 à 36 min en TER, écoles, 2 collèges, 2 lycées, marchés et commerces. Avec sources.
 slug: vivre-a-gardanne-et-biver
 date: 2026-10-09
+updated: 2026-12-27
 category: vivre-a-gardanne-biver
 tags: vivre à Gardanne, Biver, trajets Gardanne Aix Marseille, écoles Gardanne, commerces Gardanne, construire à Gardanne
 keyword: vivre à Gardanne
@@ -19,7 +20,7 @@ format: balade
 ouverture: a
 ---
 
-**Vivre à Gardanne**, c'est habiter une commune de 21 597 habitants (INSEE, 2023) dont la gare TER met 8 à 9 minutes pour rejoindre Aix-en-Provence et 27 à 36 minutes pour Marseille-Saint-Charles. Biver, ancienne cité minière de la commune (code postal 13120), compte trois écoles publiques et des commerces de proximité. Voici distances, écoles, commerces et démarches, sources à l'appui, pour qui cherche un [terrain à bâtir à Gardanne](/terrain-a-batir-gardanne). La liste officielle des écoles, collèges et lycées de la commune, avec leur distance depuis le Clos des Cyprès, est dans [écoles à Gardanne et Biver](/blog/ecoles-gardanne-biver-liste-officielle/).
+**Vivre à Gardanne**, c'est habiter une commune de 21 597 habitants (INSEE, 2023) dont la gare TER met 8 à 9 minutes pour rejoindre Aix-en-Provence et 27 à 36 minutes pour Marseille-Saint-Charles. Biver n'est ni une ville ni une commune : c'est un quartier de Gardanne (code postal 13120), ancienne cité minière, avec trois écoles publiques et des commerces de proximité. Voici distances, écoles, commerces et démarches, sources à l'appui, pour qui cherche un [terrain à bâtir à Gardanne](/terrain-a-batir-gardanne). La liste officielle des écoles, collèges et lycées de la commune, avec leur distance depuis le Clos des Cyprès, est dans [écoles à Gardanne et Biver](/blog/ecoles-gardanne-biver-liste-officielle/).
 
 :::callout L'essentiel
 - **Population** : 21 597 habitants en 2023 (INSEE).
@@ -35,7 +36,7 @@ Gardanne, dans les Bouches-du-Rhône, compte 21 597 habitants en 2023 selon l'IN
 
 ### Biver, un quartier de Gardanne
 
-Biver n'est pas une commune : c'est un quartier de Gardanne. La mairie parle du « quartier Biver » ; l'annuaire de l'éducation nationale domicilie ses deux écoles élémentaires au « hameau de Biver ». Le code postal est celui de Gardanne : 13120. Le Clos des Cyprès, avenue du Pilon du Roy, se trouve à environ 3,7 km du cours de la République par la route (itinéraire OpenStreetMap, hors trafic). Le quartier est né d'un puits de mine creusé en 1891 : voir [l'histoire de Biver](/blog/histoire-de-biver-gardanne-puits-terrils-sainte-barbe/).
+Biver est un quartier de la commune de Gardanne : les demandes d'urbanisme, par exemple, se déposent à la mairie de Gardanne. La mairie parle du « quartier Biver » ; l'annuaire de l'éducation nationale domicilie ses deux écoles élémentaires au « hameau de Biver ». Le code postal est celui de Gardanne : 13120. Le Clos des Cyprès, avenue du Pilon du Roy, se trouve à environ 3,7 km du cours de la République par la route (itinéraire OpenStreetMap, hors trafic). Le quartier est né d'un puits de mine creusé en 1891 : voir [l'histoire de Biver](/blog/histoire-de-biver-gardanne-puits-terrils-sainte-barbe/).
 
 ### Une histoire minière encore visible
 
@@ -68,7 +69,7 @@ Huit terrains libres de constructeur, de 500 à 1 133 m², à Biver. Le plan, la
 
 ## Quelle distance entre Gardanne, Aix-en-Provence et Marseille ?
 
-Par la route, la gare de Gardanne est à environ 13 km de la gare d'Aix-en-Provence et à environ 25 km de Marseille-Saint-Charles (itinéraire OpenStreetMap, hors trafic). Depuis Biver, les durées en voiture sont les suivantes.
+Par la route, la gare de Gardanne est à environ 13 km de la gare d'Aix-en-Provence et à environ 25 km de Marseille-Saint-Charles (itinéraire OpenStreetMap, hors trafic). Pour un projet entre ces deux villes, voyez aussi nos pages [terrain à bâtir près d'Aix-en-Provence](/terrain-a-batir-aix-en-provence) et [terrain à bâtir près de Marseille](/terrain-a-batir-marseille). Depuis Biver, les durées en voiture sont les suivantes.
 
 Tableau : Depuis le Clos des Cyprès, à Biver, en voiture
 
@@ -134,9 +135,9 @@ OpenStreetMap, carte collaborative donc indicative, recense dans la commune, au 
 
 ## Terrain à vendre, construire une maison à Gardanne : quelles démarches ?
 
-Pour **construire une maison à Gardanne**, les règles locales sont celles du plan local d'urbanisme intercommunal (PLUi) du Pays d'Aix, approuvé le 5 décembre 2024 et opposable depuis le 19 décembre 2024 (mairie). Une carte interactive permet de lire les règles d'une parcelle. La mairie signale aussi une procédure de modification n° 2 du PLUi, dont la concertation a couru jusqu'au 31 août 2026 : vérifiez la version en vigueur avant d'engager un projet.
+Pour **construire une maison à Gardanne**, les règles locales sont celles du plan local d'urbanisme intercommunal (PLUi) du Pays d'Aix, approuvé le 5 décembre 2024 et opposable depuis le 19 décembre 2024 (mairie). Une carte interactive permet de lire les règles d'une parcelle. Le plan évolue : sa modification n° 1 a été approuvée le 15 décembre 2025 et l'enquête publique de la modification n° 2 est envisagée au printemps 2027 (Métropole). Vérifiez la version en vigueur avant d'engager un projet.
 
-Les demandes d'urbanisme se déposent en ligne depuis le 1er janvier 2022 ou sur papier au service urbanisme (bâtiment Saint-Roch, avenue de Nice). Selon ce service, un permis de construire est nécessaire pour toute construction neuve de plus de 20 m² de surface de plancher, et le recours à un architecte devient obligatoire au-delà de 150 m² de surface de plancher. Les étapes complètes figurent dans [construire sa maison, du terrain aux clés](/blog/construire-sa-maison-etapes-du-terrain-aux-cles/).
+Les demandes d'urbanisme se déposent en ligne depuis le 1er janvier 2022 ou sur papier au service urbanisme (bâtiment Saint-Roch, avenue de Nice). Selon ce service, un permis de construire est nécessaire pour toute construction neuve de plus de 20 m² de surface de plancher, et le recours à un architecte devient obligatoire au-delà de 150 m² de surface de plancher. Règles, risques, délais et taxes de la commune sont réunis dans [faire construire à Gardanne](/blog/faire-construire-a-gardanne-plui-demarches-delais/) ; les étapes complètes figurent dans [construire sa maison, du terrain aux clés](/blog/construire-sa-maison-etapes-du-terrain-aux-cles/).
 
 Pour un **terrain à vendre à Gardanne**, deux voies existent : un lot de lotissement, vendu par l'aménageur ([les étapes de l'achat en lotissement](/blog/guide-acheter-terrain-lotissement-gardanne-biver/)), ou un terrain vendu par un propriétaire. Dans ce second cas, la mairie rappelle que plusieurs droits de préemption peuvent s'appliquer selon le bien (urbain, SAFER, espaces naturels sensibles) : le notaire dépose alors une déclaration d'intention d'aliéner, instruite en deux mois pour le droit de préemption urbain.
 
@@ -175,6 +176,7 @@ Un terrain se vend en lotissement, par un aménageur, ou par un propriétaire, a
 - [Patrimoine et balades](https://www.ville-gardanne.fr/culture-et-tourisme/tourisme/patrimoine-et-balades/), mairie de Gardanne ; [Mine de lignite du puits Yvon Morandat](https://pop.culture.gouv.fr/notice/merimee/IA13001176), Inventaire du patrimoine, ministère de la Culture ; [Une ancienne mine reconvertie en pôle économique](https://www.banquedesterritoires.fr/une-ancienne-mine-reconvertie-en-pole-economique-durable-et-innovant-gardanne-13), Banque des Territoires, 7 avril 2021 ; consultés le 09/10/2026.
 - [Marché de Gardanne](https://www.myprovence.fr/agenda/marche/gardanne/marche-de-gardanne), Provence Tourisme, consulté le 09/10/2026.
 - [Plan local d'urbanisme](https://www.ville-gardanne.fr/vivre-a-gardanne/urbanisme/plan-local-durbanisme/), [Démarches d'autorisation d'urbanisme](https://www.ville-gardanne.fr/vivre-a-gardanne/urbanisme/demarches-dautorisation-durbanisme/) et [Foncier](https://www.ville-gardanne.fr/vivre-a-gardanne/urbanisme/foncier/), mairie de Gardanne, consultés le 09/10/2026.
+- [PLUi du Pays d'Aix : procédures en cours](https://ampmetropole.fr/missions/amenagement-du-territoire-et-urbanisme/planification-et-urbanisme/pays-daix/), Métropole Aix-Marseille-Provence, consulté le 27/12/2026.
 - [Géorisques](https://www.georisques.gouv.fr/), risques recensés à Gardanne (base Gaspar), consulté le 09/10/2026.
 - [OpenStreetMap](https://www.openstreetmap.org/), distances par la route et commerces, consulté le 09/10/2026.
 :::

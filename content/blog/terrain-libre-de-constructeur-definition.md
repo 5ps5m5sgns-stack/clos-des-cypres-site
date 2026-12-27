@@ -3,7 +3,7 @@ title: Terrain libre de constructeur ou non : définition et pièges
 description: Terrain libre de constructeur : vous choisissez constructeur, architecte ou artisans. Non libre (terrain lié) : constructeur imposé. Différences et pièges.
 slug: terrain-libre-de-constructeur-definition
 date: 2026-10-05
-updated: 2026-10-09
+updated: 2026-12-27
 category: acheter-un-terrain
 tags: terrain libre de constructeur, terrain lié, CCMI, architecte, maître d'œuvre, lotissement
 keyword: terrain libre de constructeur
@@ -18,7 +18,7 @@ format: comparatif
 photos: facade-ocre-jaune-rosiers-manosque=pleine@50% 55%
 ---
 
-Un **terrain libre de constructeur** est un terrain à bâtir que vous achetez sans devoir confier la construction à une entreprise désignée par le vendeur : vous choisissez votre architecte ou votre constructeur. L'expression est commerciale, pas juridique, et ne dit rien des règles à respecter. Au Clos des Cyprès, à Biver, [les huit terrains](/lots) sont libres de constructeur. Les mots techniques sont définis dans le [lexique du terrain à bâtir et de la construction](/blog/lexique-terrain-a-batir-construction-maison/).
+Un **terrain libre de constructeur** est un terrain à bâtir que vous achetez sans devoir confier la construction à une entreprise désignée par le vendeur : vous choisissez votre architecte ou votre constructeur. Un terrain **non libre de constructeur** est l'inverse : la vente est liée à un constructeur imposé. « Libre de constructeur » est une expression commerciale, pas juridique, et ne dit rien des règles à respecter. Au Clos des Cyprès, à Biver, [les huit terrains](/lots) sont libres de constructeur. Les mots techniques sont définis dans le [lexique du terrain à bâtir et de la construction](/blog/lexique-terrain-a-batir-construction-maison/).
 
 :::callout L'essentiel
 - **Définition** : « libre de constructeur » signifie que vous choisissez qui conçoit et construit. C'est un terme d'usage, pas une notion définie par la loi.
@@ -34,11 +34,23 @@ Un terrain libre de constructeur est un terrain à bâtir vendu seul, sans claus
 
 Que veut dire cette expression en droit ? Rien de précis : elle n'apparaît ni dans le Code de l'urbanisme ni dans le Code de la construction et de l'habitation (CCH), dans leurs versions consolidées vérifiées le 05/10/2026. C'est un terme d'usage, dont la portée dépend de la promesse de vente et des documents du lotissement.
 
-Ne la confondez pas avec « terrain libre de construction ». À la lettre, cette formule décrit un terrain sur lequel rien n'est bâti : elle ne dit pas qui construira. Pour savoir si vous pouvez choisir votre constructeur, cherchez la mention « libre de constructeur » dans l'annonce, puis vérifiez-la dans la promesse de vente.
+Ne la confondez pas avec « terrain libre de construction ». À la lettre, cette formule décrit un terrain sur lequel rien n'est bâti : elle ne dit pas qui construira. Elle ne renseigne donc pas sur votre liberté de choix.
+
+### Comment savoir si un terrain est libre de constructeur ?
+
+Vérifiez trois points, dans cet ordre :
+
+1. **L'annonce** : cherchez la mention « libre de constructeur ». Une annonce qui affiche un prix « terrain + maison » ou le nom d'un constructeur doit vous faire poser la question.
+2. **Le vendeur** : demandez par écrit si l'achat du terrain oblige à signer avec une entreprise, et si le terrain se vend seul.
+3. **La promesse de vente et le cahier des charges** : aucune clause ne doit désigner un constructeur. Faites inscrire la mention « libre de constructeur » dans la promesse.
+
+Les terrains libres de constructeur se trouvent aussi bien en lotissement, vendus par un aménageur, que chez un particulier : les deux cas sont comparés dans [lotissement ou terrain isolé](/blog/lotissement-ou-terrain-isole-avantages-inconvenients/).
 
 ## Terrain libre ou non libre de constructeur : quelles différences ?
 
 Un terrain non libre de constructeur, dit aussi terrain « lié », est vendu à condition de signer avec un constructeur désigné par le vendeur ou le lotisseur. L'offre « terrain + maison » en est la version packagée : un terrain et une maison présentés ensemble, au prix global.
+
+Le contrat change aussi. Selon Service-Public, le contrat de construction de maison individuelle (CCMI) se signe avec un constructeur qui **ne vous fournit pas le terrain**. Quand le même professionnel fournit le terrain et s'engage à construire la maison, il s'agit d'une **vente en l'état futur d'achèvement (VEFA)**, signée devant notaire, avec son propre calendrier de paiements. Devant une offre « terrain + maison », demandez donc d'abord : qui vend le terrain, et quel contrat vais-je signer ?
 
 Tableau : Terrain libre de constructeur ou terrain lié
 
@@ -88,7 +100,7 @@ Le Clos des Cyprès réunit huit terrains à bâtir de 500 à 1 133 m², propos�
 
 ## Constructeur (CCMI), architecte, maître d'œuvre ou artisans : comment choisir ?
 
-Le bon choix dépend de ce que vous déléguez : conception, coordination, risque financier. Quatre modes courants, selon la réglementation vérifiée le 09/10/2026.
+Le bon choix dépend de ce que vous déléguez : conception, coordination, risque financier. Quatre modes courants, selon la réglementation vérifiée le 09/10/2026. Pour comparer les contrats eux-mêmes, voyez [constructeur ou architecte : quel contrat choisir](/blog/architecte-constructeur-maitre-d-oeuvre-quel-contrat/).
 
 Tableau : Quatre façons de construire sur un terrain libre
 
@@ -144,7 +156,7 @@ L'achat d'un lot suit quatre étapes :
 3. **Signer l'acte authentique** chez le notaire.
 4. **Obtenir le permis de construire** : dans un lotissement, la date à laquelle il peut être accordé dépend de l'avancement des travaux d'aménagement (art. R. 442-18) ; à préciser avec l'aménageur et le notaire.
 
-Notre [guide d'achat en lotissement à Gardanne](/blog/guide-acheter-terrain-lotissement-gardanne-biver/) détaille chaque étape : promesse, étude de sol, financement, acte.
+Notre [guide d'achat en lotissement à Gardanne](/blog/guide-acheter-terrain-lotissement-gardanne-biver/) détaille chaque étape : promesse, étude de sol, financement, acte. Vous cherchez plus largement dans le département ? Voyez la page [terrain à bâtir dans les Bouches-du-Rhône](/terrain-a-batir-provence).
 
 ## Questions fréquentes
 
@@ -172,7 +184,7 @@ Oui : vous choisissez librement votre architecte et votre constructeur, dans le 
 :::
 
 :::source
-- [Construire sa maison : quel contrat passer ? (CCMI)](https://www.service-public.gouv.fr/particuliers/vosdroits/F34554), service-public.gouv.fr, page vérifiée le 10/07/2026, consultée le 09/10/2026.
+- [Construire sa maison : quel contrat passer ? (CCMI)](https://www.service-public.gouv.fr/particuliers/vosdroits/F34554), service-public.gouv.fr, page vérifiée le 10/07/2026, consultée le 27/12/2026.
 - [Faire appel à un architecte](https://www.service-public.gouv.fr/particuliers/vosdroits/F20568), service-public.gouv.fr, page vérifiée le 07/09/2026, consultée le 09/10/2026.
 - [Code de l'urbanisme, art. R. 431-2](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000038682379), Légifrance, version en vigueur depuis le 23/06/2019, consulté le 09/10/2026.
 - [Code de la consommation, art. L. 121-11](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000036923526), Légifrance, version en vigueur depuis le 02/07/2025, consulté le 09/10/2026.

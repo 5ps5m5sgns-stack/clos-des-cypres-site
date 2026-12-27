@@ -1,11 +1,12 @@
 ---
-title: Bornage terrain à bâtir : obligatoire ? Plan et frais
-description: Bornage terrain à bâtir : obligatoire à la vente d'un lot ? Qui paie le géomètre-expert, bornage amiable ou judiciaire, plan de bornage, borne disparue.
+title: Bornage d'un terrain à bâtir : obligatoire ? Qui paie ?
+description: Bornage d'un terrain : comment savoir s'il est borné, qui paie lors d'une vente, quand c'est obligatoire, bornage amiable ou judiciaire, borne disparue.
 slug: bornage-terrain-geometre
 date: 2026-10-14
+updated: 2026-12-27
 category: acheter-un-terrain
 tags: bornage, géomètre-expert, plan de bornage, borne, terrain borné, cadastre
-keyword: bornage terrain
+keyword: bornage d'un terrain
 image: /images-optimized/blog/bornage-terrain-geometre/couverture.avif
 image_width: 1600
 image_height: 900
@@ -19,7 +20,7 @@ format: dossier
 photos: tacheometre-geometre-bornage-terrain=pleine
 ---
 
-Faire un **bornage terrain**, c'est fixer la limite exacte entre deux propriétés privées et la matérialiser sur place par des bornes. Il n'est pas obligatoire par principe, mais l'acte de vente d'un terrain destiné à une maison doit dire si le descriptif résulte d'un bornage, et pour un lot de lotissement ce descriptif doit en résulter. Les huit [terrains libres de constructeur](/lots) du Clos des Cyprès, à Biver, sont livrés viabilisés et bornés. Le bornage sert aussi à mesurer les distances de plantation et de vue : voir [haie en limite de propriété](/blog/haie-arbres-cloture-limite-terrain-distances/) et [fenêtre en limite de propriété](/blog/fenetre-limite-propriete-distances-vues-voisin/).
+Le **bornage d'un terrain** fixe la limite exacte entre deux propriétés privées et la matérialise sur place par des bornes. Pour savoir si un terrain est borné, demandez le procès-verbal de bornage signé et son plan. Le bornage n'est pas obligatoire par principe, mais l'acte de vente d'un terrain destiné à une maison doit dire si le descriptif résulte d'un bornage, et pour un lot de lotissement ce descriptif doit en résulter. Les huit [terrains libres de constructeur](/lots) du Clos des Cyprès, à Biver, sont livrés viabilisés et bornés. Le bornage sert aussi à mesurer les distances de plantation et de vue : voir [haie en limite de propriété](/blog/haie-arbres-cloture-limite-terrain-distances/) et [fenêtre en limite de propriété](/blog/fenetre-limite-propriete-distances-vues-voisin/).
 
 Règles en vigueur au 14/10/2026. Cet article est une information générale, pas un conseil juridique : pour votre dossier, le notaire reste l'interlocuteur.
 
@@ -28,12 +29,13 @@ Règles en vigueur au 14/10/2026. Cet article est une information générale, pa
 - Le bornage est **amiable** (les voisins sont d'accord) ou **judiciaire** (le tribunal nomme un géomètre-expert). Signé, un bornage amiable ne se conteste plus.
 - À la vente d'un terrain destiné à une maison, l'acte doit indiquer si le descriptif résulte d'un bornage, sous peine de nullité (code de l'urbanisme, art. L. 115-4 et L. 115-5). Pour un lot de lotissement, ce descriptif doit résulter d'un bornage.
 - Le cadastre ne garantit pas les limites réelles : c'est le bornage qui les fixe.
+- **Qui paie ?** Le lotisseur pour un lot de lotissement ; les deux voisins, en général à parts égales, pour un bornage amiable ; pour la vente d'un terrain isolé, cela se négocie.
 - Aucun prix ici : nous n'avons trouvé aucune source officielle datée. Demandez un devis.
 :::
 
 ## Bornage d'un terrain : à quoi sert-il et qu'est-ce qu'une borne ?
 
-Le bornage fixe la limite entre votre terrain et celui de votre voisin grâce à des repères matériels, les **bornes** : piquets, pierres (Service-Public). Il sert à faire respecter ses limites avant de planter, de clôturer ou de creuser une piscine, et à sécuriser une vente : le plan est souvent annexé à l'acte notarié pour donner la surface exacte. Il aide aussi à respecter les distances d'implantation par rapport aux limites séparatives (ANIL), un point vu dans l'article sur la [surface de terrain pour une maison avec piscine](/blog/surface-terrain-maison-piscine/).
+Le bornage fixe la limite entre votre terrain et celui de votre voisin grâce à des repères matériels, les **bornes** : piquets, pierres (Service-Public). On parle souvent de « borne cadastrale » pour une borne de terrain, mais c'est le bornage signé qui lui donne sa valeur, pas le plan cadastral. Le bornage sert à faire respecter ses limites avant de planter, de poser une [clôture à Gardanne](/blog/cloture-gardanne-regles-plui-declaration-prealable/) ou de creuser un bassin sur un [terrain piscinable](/blog/terrain-piscinable-verifier-avant-achat/), et à sécuriser une vente : le plan est souvent annexé à l'acte notarié pour donner la surface exacte. Il aide aussi à respecter les distances d'implantation par rapport aux limites séparatives (ANIL), un point vu dans l'article sur la [surface de terrain pour une maison avec piscine](/blog/surface-terrain-maison-piscine/).
 
 Selon Service-Public :
 
@@ -43,6 +45,21 @@ Selon Service-Public :
 - il est impossible s'il existe déjà un bornage antérieur définitif.
 
 ![Borne de limite de propriété à embase rouge écaillée et collerette blanche, posée dans l'herbe au milieu de feuilles](/images-optimized/blog/bornage-terrain-geometre/borne-plastique-limite-propriete-herbe.avif "Illustration : une borne à collerette blanche dans l'herbe, au Semnoz (Haute-Savoie). Ce n'est pas un terrain du projet. § Photo : [Totodu74](https://commons.wikimedia.org/wiki/User:Totodu74), [CC0](https://creativecommons.org/publicdomain/zero/1.0/deed.en), [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Borne_cadastrale_de_marquage_de_propri%C3%A9t%C3%A9,_Semnoz.jpg), recadrée"){1200x800}
+
+## Comment savoir si un terrain est borné ?
+
+Demandez au vendeur ou au notaire le plan de bornage et le procès-verbal signé, puis cherchez les bornes sur place. Des bornes visibles ou un plan cadastral ne suffisent pas : la preuve est le procès-verbal signé par les voisins, ou un jugement.
+
+Avant la promesse de vente :
+
+1. Demandez le **plan de bornage** et le procès-verbal, ou à défaut les documents qui décrivent les limites (arpentage, piquetage).
+2. Repérez les **bornes sur place**, plan en main : nombre, position, état.
+3. Comparez la surface du plan à celle de l'annonce et du projet d'acte, plutôt qu'à la seule contenance cadastrale.
+4. Lisez dans la promesse la mention « le descriptif résulte ou non d'un bornage » (art. L. 115-4).
+5. Demandez au notaire si le procès-verbal a été publié au service de publicité foncière.
+6. Sans bornage, demandez s'il faut le prévoir avant la vente, et faites-le écrire dans la promesse.
+
+Complétez par les [contrôles à faire avant d'acheter à Biver](/blog/verifier-avant-dacheter-terrain-biver-gardanne/) et la page [terrain à bâtir à Gardanne](/terrain-a-batir-gardanne).
 
 ## Bornage terrain amiable, judiciaire, plan cadastral : quelle différence ?
 
@@ -76,7 +93,7 @@ Tableau : Ce que l'article L. 115-4 exige selon le terrain vendu
 | Terrain issu d'une division faite en zone d'aménagement concerté par la personne chargée de l'aménagement | Le descriptif résultant du bornage |
 | Terrain issu d'un remembrement par une association foncière urbaine | Le descriptif résultant du bornage |
 
-Hors de ces trois derniers cas, le bornage reste donc un choix : l'acte doit seulement dire s'il existe (Notaires de France). Service-Public rappelle que le vendeur d'un lot de lotissement doit livrer un terrain constructible, viabilisé et délimité par un acte de bornage.
+Hors de ces trois derniers cas, le bornage reste donc un choix : l'acte doit seulement dire s'il existe (Notaires de France). C'est l'une des différences entre un [lotissement et un terrain isolé](/blog/lotissement-ou-terrain-isole-avantages-inconvenients/). Service-Public rappelle que le vendeur d'un lot de lotissement doit livrer un terrain constructible, viabilisé et délimité par un acte de bornage.
 
 **Quelle sanction ?** L'absence de mention peut entraîner la nullité (art. L. 115-5). L'action doit être engagée avant l'expiration d'un mois à compter de l'acte authentique de vente ; la signature de cet acte, s'il comporte la mention, éteint le droit d'agir contre la promesse qui l'a précédé.
 
@@ -147,21 +164,6 @@ Ne la remplacez pas vous-même. Le plan de bornage indique l'emplacement des bor
 - **Si le bornage est définitif**, un nouveau bornage par un juge n'est pas possible : on repart du procès-verbal et du plan.
 - **Si vous ne la voyez pas**, vérifiez qu'elle n'est pas recouverte par la terre ou la végétation.
 
-## Comment savoir si un terrain est borné ?
-
-Demandez au vendeur ou au notaire le plan de bornage et le procès-verbal signé, puis cherchez les bornes sur place. Des bornes visibles ou un plan cadastral ne suffisent pas : la preuve est le procès-verbal signé par les voisins, ou un jugement.
-
-Avant la promesse de vente :
-
-1. Demandez le **plan de bornage** et le procès-verbal, ou à défaut les documents qui décrivent les limites (arpentage, piquetage).
-2. Repérez les **bornes sur place**, plan en main : nombre, position, état.
-3. Comparez la surface du plan à celle de l'annonce et du projet d'acte, plutôt qu'à la seule contenance cadastrale.
-4. Lisez dans la promesse la mention « le descriptif résulte ou non d'un bornage » (art. L. 115-4).
-5. Demandez au notaire si le procès-verbal a été publié au service de publicité foncière.
-6. Sans bornage, demandez s'il faut le prévoir avant la vente, et faites-le écrire dans la promesse.
-
-Complétez par les [contrôles à faire avant d'acheter à Biver](/blog/verifier-avant-dacheter-terrain-biver-gardanne/) et la page [terrain à bâtir à Gardanne](/terrain-a-batir-gardanne).
-
 ## Questions fréquentes
 
 :::faq
@@ -186,7 +188,7 @@ Nous ne donnons aucun montant : nous n'avons trouvé aucune source officielle da
 
 :::source Sources
 - Légifrance, consultés le 14/10/2026 : code de l'urbanisme, [art. L. 115-4](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000031210397) et [art. L. 115-5](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000031210399) (en vigueur depuis le 01/01/2016) ; code civil, [art. 646](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006429902), [art. 1619](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006441694) et [art. 1616 à 1623](https://www.legifrance.gouv.fr/codes/section_lc/LEGITEXT000006070721/LEGISCTA000006150281/) ; [code de procédure civile, art. 750-1](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000039501708/) ; [code de l'organisation judiciaire, art. R. 211-3-4](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000039012248/).
-- Service-Public, consulté le 14/10/2026 : [Bornage de terrains](https://www.service-public.gouv.fr/particuliers/vosdroits/F3037) (vérifié le 12/09/2025) ; [Obligations du vendeur d'un terrain en lotissement](https://www.service-public.gouv.fr/particuliers/vosdroits/F2484) (vérifié le 14/10/2026, relue le 11/11/2026) ; [Acte de vente d'un terrain à bâtir isolé](https://www.justice.fr/fiche/acte-vente-terrain-batir-isole) (Justice.fr, mis à jour le 09/05/2025).
+- Service-Public, consulté le 14/10/2026 : [Bornage de terrains](https://www.service-public.gouv.fr/particuliers/vosdroits/F3037) (vérifié le 12/09/2025, relu le 27/12/2026) ; [Obligations du vendeur d'un terrain en lotissement](https://www.service-public.gouv.fr/particuliers/vosdroits/F2484) (vérifié le 14/10/2026, relue le 11/11/2026) ; [Acte de vente d'un terrain à bâtir isolé](https://www.justice.fr/fiche/acte-vente-terrain-batir-isole) (Justice.fr, mis à jour le 09/05/2025).
 - Ordre des géomètres-experts, consulté le 14/10/2026 : [Bornage](https://www.geometre-expert.fr/prestation/foncier/bornage/), [Division de propriété](https://www.geometre-expert.fr/prestation/foncier/division-de-propriete/), [Le bornage au cœur d'une profession](https://www.geometre-expert.fr/actualite/geometre-expert-une-profession-ouverte-au-bornage/) et [Géofoncier](https://www.geofoncier.fr).
 - ANIL, consulté le 14/10/2026 : [Vente en lotissement : un assouplissement de l'obligation de bornage ?](https://www.anil.org/jurisprudences-vente-lotissement-assouplissement-obligation-bornage/) (Cass. civ. 3e, 30/06/2016, n° 15-20.623).
 - Notaires de France, consulté le 14/10/2026 : [La vente d'un terrain à bâtir](https://www.notaires.fr/fr/article/la-vente-dun-terrain-batir) (page mise à jour le 18/08/2026).
