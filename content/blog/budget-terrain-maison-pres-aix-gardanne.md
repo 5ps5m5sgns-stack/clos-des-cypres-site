@@ -65,7 +65,7 @@ Tableau : Ce que change la surface pour la taxe d'aménagement à Gardanne (esti
 
 Hypothèses : résidence principale, sans piscine ni stationnement extérieur, sans exonération, hors redevance d'archéologie préventive. La surface taxable n'est pas la surface habitable : elle compte tous les niveaux clos et couverts de plus de 1,80 m sous plafond. Pour le reste, seul un devis fait foi.
 
-Vos leviers : la surface, le mode de construction (CCMI à prix forfaitaire, ou architecte qui coordonne des entreprises, sans la garantie de livraison du CCMI) et la mise en concurrence de devis, facilitée par un terrain [libre de constructeur](/blog/terrain-libre-de-constructeur-definition/). L'ordre des démarches : [construire sa maison, du terrain aux clés](/blog/construire-sa-maison-etapes-du-terrain-aux-cles/).
+Vos leviers : la surface, le mode de construction (CCMI à prix forfaitaire, ou architecte qui coordonne des entreprises, sans la garantie de livraison du CCMI) et la mise en concurrence de devis, facilitée par un [terrain libre de constructeur](/blog/terrain-libre-de-constructeur-definition/). L'ordre des démarches : [construire sa maison, du terrain aux clés](/blog/construire-sa-maison-etapes-du-terrain-aux-cles/).
 
 ## Taxe d'aménagement : calcul, piscine et simulateur
 

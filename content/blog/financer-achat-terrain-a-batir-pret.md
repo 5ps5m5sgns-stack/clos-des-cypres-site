@@ -49,7 +49,7 @@ Tableau : Prêt « terrain » seul ou prêt global, les points à comparer
 
 ![Maison de village à la façade ocre et aux volets verts, avec un olivier au premier plan](/images-optimized/blog/financer-achat-terrain-a-batir-pret/maison-facade-ocre-olivier-tavernes.avif "Illustration : une maison de Tavernes (Var). Un prêt global finance le terrain et la construction de la maison. Ce n'est pas le Clos des Cyprès. § Photo : [Spencer Means](https://www.flickr.com/photos/hunky_punk/), [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/), [Flickr](https://www.flickr.com/photos/hunky_punk/31145641930/), recadrée"){1600x1067}
 
-Sur un terrain [libre de constructeur](/blog/terrain-libre-de-constructeur-definition/), vous choisissez le constructeur ou l'architecte : le prêt global se boucle donc, en général, une fois ce choix fait. Un prêt terrain seul reste possible si la banque l'accepte, sans garantie qu'elle financera ensuite la maison : demandez-lui comment elle envisage les deux étapes.
+Sur un [terrain libre de constructeur](/blog/terrain-libre-de-constructeur-definition/), vous choisissez le constructeur ou l'architecte : le prêt global se boucle donc, en général, une fois ce choix fait. Un prêt terrain seul reste possible si la banque l'accepte, sans garantie qu'elle financera ensuite la maison : demandez-lui comment elle envisage les deux étapes.
 
 ## Quel apport pour acheter un terrain à bâtir ?
 

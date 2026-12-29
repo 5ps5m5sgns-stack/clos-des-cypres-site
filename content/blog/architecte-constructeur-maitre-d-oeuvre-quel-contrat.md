@@ -94,7 +94,7 @@ Tableau : Quel contrat selon votre priorité
 | Une maison dessinée sur mesure pour votre terrain, avec un suivi de chantier | Maîtrise d'œuvre avec un architecte ou un maître d'œuvre |
 | Garder la main sur chaque lot, au prix d'un suivi plus lourd | Entreprises séparées |
 
-À noter : sur un terrain **libre de constructeur**, vous n'êtes lié à aucun constructeur imposé, ce qui vous permet de mettre en concurrence les trois formules (voir [sens, avantages et limites](/blog/terrain-libre-de-constructeur-definition/)). Pour chiffrer votre projet, le [budget pour construire une maison près d'Aix-en-Provence](/blog/budget-terrain-maison-pres-aix-gardanne/) détaille les postes à prévoir, sans prix de lot.
+À noter : sur un terrain **libre de constructeur**, vous n'êtes lié à aucun constructeur imposé, ce qui vous permet de mettre en concurrence les trois formules (voir [ce que veut dire « terrain libre de constructeur »](/blog/terrain-libre-de-constructeur-definition/)). Pour chiffrer votre projet, le [budget pour construire une maison près d'Aix-en-Provence](/blog/budget-terrain-maison-pres-aix-gardanne/) détaille les postes à prévoir, sans prix de lot.
 
 :::cta Choisir son terrain, puis son constructeur ou son architecte
 Huit terrains à bâtir libres de constructeur à Biver, de 500 à 1 133 m². Le plan, la disponibilité et le prix des lots vous sont communiqués lors de notre échange avec l'aménageur.
