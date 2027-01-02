@@ -144,7 +144,7 @@ Une surface tirée d'un plan de bornage repose sur des limites reconnues par les
 
 ## Un terrain borné en lotissement : que doit dire l'acte ?
 
-Dans un lotissement, le vendeur est le lotisseur : il doit livrer des lots délimités. Les huit lots du Clos des Cyprès, de 500 à 1 133 m², sont livrés viabilisés et bornés. L'aménageur PONTHIEU DH les vend directement ; le permis d'aménager (PA 013 041 22 K0001) est délivré ; la livraison est prévue en mars 2027, sous réserve de l'avancement du chantier, et l'acte authentique se signe à la livraison. Le descriptif du lot, dans la promesse ou l'acte, doit résulter du bornage (art. L. 115-4).
+Dans un lotissement, le vendeur est le lotisseur : il doit livrer des lots délimités. Les huit lots du Clos des Cyprès, de 601 à 1 063 m², sont livrés viabilisés et bornés. L'aménageur PONTHIEU DH les vend directement ; le permis d'aménager (PA 013 041 22 K0001) est délivré ; la livraison est prévue en mars 2027, sous réserve de l'avancement du chantier, et l'acte authentique se signe à la livraison. Le descriptif du lot, dans la promesse ou l'acte, doit résulter du bornage (art. L. 115-4).
 
 Le plan, la disponibilité et le prix des lots vous sont communiqués lors de notre échange. Pour les documents remis, la rétractation et le cahier des charges, voir [acheter un terrain en lotissement à Gardanne](/blog/guide-acheter-terrain-lotissement-gardanne-biver/), la [promesse de vente en lotissement](/blog/promesse-de-vente-terrain-lotissement/) et le [règlement et le cahier des charges](/blog/reglement-lotissement-cahier-des-charges/).
 

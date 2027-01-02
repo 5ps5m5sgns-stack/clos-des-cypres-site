@@ -83,7 +83,7 @@ Le dossier se dépose à la mairie de la commune du terrain, par voie dématéri
 Gardez la preuve du dépôt. En cas de dépôt électronique, c'est l'accusé de réception électronique qui tient lieu de récépissé : il indique le numéro d'enregistrement et la date de début possible des travaux (Service-Public).
 
 :::cta Un terrain pour votre projet de maison à Biver ?
-Huit terrains à bâtir libres de constructeur, de 500 à 1 133 m², livrés viabilisés et bornés. Le plan, la disponibilité et le prix des lots vous sont communiqués lors de notre échange avec l'aménageur.
+Huit terrains à bâtir libres de constructeur, de 601 à 1 063 m², livrés viabilisés et bornés. Le plan, la disponibilité et le prix des lots vous sont communiqués lors de notre échange avec l'aménageur.
 
 - [Appelez-nous au 06 20 53 43 92](tel:+33620534392)
 - [Voir les huit lots](/lots)

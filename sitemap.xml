@@ -3,20 +3,20 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://clos-des-cypres.fr/</loc>
-    <lastmod>2026-12-29</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <image:image>
       <image:loc>https://clos-des-cypres.fr/images-optimized/hero-aerial-villas-golden-hour.webp</image:loc>
     </image:image>
     <image:image>
-      <image:loc>https://clos-des-cypres.fr/images-optimized/vue-aerienne-lots-surfaces-jardins.webp</image:loc>
+      <image:loc>https://clos-des-cypres.fr/images-optimized/vue-aerienne-lots-surfaces-jardins-v2.webp</image:loc>
       <image:title>Vue d'ambiance non contractuelle : les huit lots du Clos des Cyprès et leur surface, vus du ciel</image:title>
     </image:image>
   </url>
   <url>
     <loc>https://clos-des-cypres.fr/lots</loc>
-    <lastmod>2026-12-29</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <image:image>
-      <image:loc>https://clos-des-cypres.fr/images-optimized/apercu-lotissement-3d-v2.webp</image:loc>
+      <image:loc>https://clos-des-cypres.fr/images-optimized/apercu-lotissement-3d-v3.webp</image:loc>
       <image:title>Vue 3D du lotissement : huit parcelles autour d'une voie en impasse et de sa placette, avec des maisons figurées à titre indicatif</image:title>
     </image:image>
     <image:image>
@@ -26,7 +26,7 @@
   </url>
   <url>
     <loc>https://clos-des-cypres.fr/terrain-a-batir-gardanne</loc>
-    <lastmod>2026-12-29</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <image:image>
       <image:loc>https://clos-des-cypres.fr/images-optimized/hero-aerial-villas-golden-hour.webp</image:loc>
       <image:title>Visualisation aérienne illustrative, non contractuelle, du lotissement Le Clos des Cyprès à Biver : maisons à toits de tuiles et piscines en lisière de bois</image:title>
@@ -34,42 +34,42 @@
   </url>
   <url>
     <loc>https://clos-des-cypres.fr/terrain-a-batir-aix-en-provence</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <image:image>
       <image:loc>https://clos-des-cypres.fr/images-optimized/terrain-provence-collines-doree.webp</image:loc>
     </image:image>
   </url>
   <url>
     <loc>https://clos-des-cypres.fr/terrain-a-batir-marseille</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <image:image>
       <image:loc>https://clos-des-cypres.fr/images-optimized/hero-aerial-villas-golden-hour.webp</image:loc>
     </image:image>
   </url>
   <url>
     <loc>https://clos-des-cypres.fr/terrain-a-batir-provence</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <image:image>
       <image:loc>https://clos-des-cypres.fr/images-optimized/villa-piscine-jardin-provencal.webp</image:loc>
     </image:image>
   </url>
   <url>
     <loc>https://clos-des-cypres.fr/environnement</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2027-01-02</lastmod>
   </url>
   <url>
     <loc>https://clos-des-cypres.fr/galerie</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <image:image>
-      <image:loc>https://clos-des-cypres.fr/images-optimized/vue-aerienne-lots-surfaces-jardins.webp</image:loc>
+      <image:loc>https://clos-des-cypres.fr/images-optimized/vue-aerienne-lots-surfaces-jardins-v2.webp</image:loc>
       <image:title>Vue d'ambiance non contractuelle : les huit lots du Clos des Cyprès et leur surface, vus du ciel</image:title>
     </image:image>
     <image:image>
-      <image:loc>https://clos-des-cypres.fr/images-optimized/vue-aerienne-lots-surfaces-angle-2-jardins.webp</image:loc>
+      <image:loc>https://clos-des-cypres.fr/images-optimized/vue-aerienne-lots-surfaces-angle-2-jardins-v2.webp</image:loc>
       <image:title>Vue d'ambiance non contractuelle : les huit lots du Clos des Cyprès sous un autre angle</image:title>
     </image:image>
     <image:image>
-      <image:loc>https://clos-des-cypres.fr/images-optimized/plan-lots-vue-zenithale-jardins.webp</image:loc>
+      <image:loc>https://clos-des-cypres.fr/images-optimized/plan-lots-vue-zenithale-jardins-v2.webp</image:loc>
       <image:title>Vue d'ambiance non contractuelle : plan des huit lots du Clos des Cyprès et leur surface, vu à la verticale</image:title>
     </image:image>
     <image:image>
@@ -151,15 +151,15 @@
   </url>
   <url>
     <loc>https://clos-des-cypres.fr/contact</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2027-01-02</lastmod>
   </url>
   <url>
     <loc>https://clos-des-cypres.fr/mentions-legales</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2027-01-02</lastmod>
   </url>
   <url>
     <loc>https://clos-des-cypres.fr/confidentialite</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2027-01-02</lastmod>
   </url>
   <url>
     <loc>https://clos-des-cypres.fr/blog/</loc>

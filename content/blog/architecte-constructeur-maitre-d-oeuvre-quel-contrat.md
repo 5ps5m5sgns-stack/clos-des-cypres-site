@@ -97,7 +97,7 @@ Tableau : Quel contrat selon votre priorité
 À noter : sur un terrain **libre de constructeur**, vous n'êtes lié à aucun constructeur imposé, ce qui vous permet de mettre en concurrence les trois formules (voir [ce que veut dire « terrain libre de constructeur »](/blog/terrain-libre-de-constructeur-definition/)). Pour chiffrer votre projet, le [budget pour construire une maison près d'Aix-en-Provence](/blog/budget-terrain-maison-pres-aix-gardanne/) détaille les postes à prévoir, sans prix de lot.
 
 :::cta Choisir son terrain, puis son constructeur ou son architecte
-Huit terrains à bâtir libres de constructeur à Biver, de 500 à 1 133 m². Le plan, la disponibilité et le prix des lots vous sont communiqués lors de notre échange avec l'aménageur.
+Huit terrains à bâtir libres de constructeur à Biver, de 601 à 1 063 m². Le plan, la disponibilité et le prix des lots vous sont communiqués lors de notre échange avec l'aménageur.
 
 - [Appelez-nous au 06 20 53 43 92](tel:+33620534392)
 - [Voir les huit lots](/lots)

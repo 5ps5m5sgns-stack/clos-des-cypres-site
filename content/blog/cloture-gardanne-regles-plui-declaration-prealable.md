@@ -105,7 +105,7 @@ Dans un lotissement, la clôture respecte aussi le règlement et le cahier des c
 Au Clos des Cyprès, à Biver, les documents du lotissement vous sont présentés lors de notre échange. Les lots sont libres de constructeur : vous intégrez la clôture et le portail au projet de votre architecte ou de votre constructeur, dès le [permis de construire en lotissement](/blog/permis-de-construire-lotissement-avant-livraison/).
 
 :::cta Un terrain à bâtir à Biver ?
-Les huit lots du Clos des Cyprès, de 500 à 1 133 m², sont proposés par l'aménageur PONTHIEU DH. Le plan, la disponibilité et le prix vous sont communiqués lors de notre échange.
+Les huit lots du Clos des Cyprès, de 601 à 1 063 m², sont proposés par l'aménageur PONTHIEU DH. Le plan, la disponibilité et le prix vous sont communiqués lors de notre échange.
 
 - [Appelez-nous au 06 20 53 43 92](tel:+33620534392)
 - [Le terrain à bâtir à Gardanne](/terrain-a-batir-gardanne)

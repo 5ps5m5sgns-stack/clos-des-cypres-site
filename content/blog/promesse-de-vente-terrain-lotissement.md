@@ -142,7 +142,7 @@ Tableau : De la promesse à l'acte authentique d'un lot, étape par étape
 **Avant de signer, demandez** la forme de l'avant-contrat, le montant de l'indemnité et sa consignation, les conditions suspensives et leurs délais, les pièces jointes, et ce qui est prévu en cas de retard de livraison. Pour situer ces lots, lisez ce qu'est [un terrain libre de constructeur](/blog/terrain-libre-de-constructeur-definition/), puis notre [guide pour acheter un terrain en lotissement](/blog/guide-acheter-terrain-lotissement-gardanne-biver/) et les [étapes pour construire sa maison](/blog/construire-sa-maison-etapes-du-terrain-aux-cles/).
 
 :::cta Un projet de terrain à Biver ?
-Huit lots libres de constructeur, de 500 à 1 133 m², à Biver (Gardanne). Le plan, la disponibilité, le prix et les termes de l'avant-contrat vous sont présentés lors de notre échange avec l'aménageur PONTHIEU DH ; le notaire en vérifie la portée juridique.
+Huit lots libres de constructeur, de 601 à 1 063 m², à Biver (Gardanne). Le plan, la disponibilité, le prix et les termes de l'avant-contrat vous sont présentés lors de notre échange avec l'aménageur PONTHIEU DH ; le notaire en vérifie la portée juridique.
 
 - [Appelez-nous au 06 20 53 43 92](tel:+33620534392)
 - [Voir les huit lots](/lots)

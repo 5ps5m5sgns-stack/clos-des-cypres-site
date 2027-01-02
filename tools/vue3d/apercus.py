@@ -16,7 +16,7 @@ from pathlib import Path
 from PIL import Image
 from playwright.sync_api import sync_playwright
 
-VERSION = "v2"
+VERSION = "v3"
 BASE = sys.argv[1] if len(sys.argv) > 1 else "http://127.0.0.1:8766"
 OUT = Path(__file__).resolve().parent.parent.parent / "images-optimized"
 NAME = f"apercu-lotissement-3d-{VERSION}"

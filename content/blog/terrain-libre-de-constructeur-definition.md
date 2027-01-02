@@ -91,7 +91,7 @@ Le permis d'aménager et, s'il y a lieu, le cahier des charges doivent vous êtr
 « Libre de constructeur » ne veut pas dire non plus « constructible » ni « viabilisé » : ce sont d'autres notions, expliquées dans [terrain à bâtir, constructible, viabilisé : les différences](/blog/terrain-a-batir-constructible-viabilise-differences/). Un terrain libre ne dit rien du sol ni des risques : voyez [ce qu'il faut vérifier avant d'acheter à Biver](/blog/verifier-avant-dacheter-terrain-biver-gardanne/).
 
 :::cta Un terrain libre de constructeur à Biver ?
-Le Clos des Cyprès réunit huit terrains à bâtir de 500 à 1 133 m², proposés par l'aménageur PONTHIEU DH. Le plan, la disponibilité et le prix vous sont communiqués lors de notre échange.
+Le Clos des Cyprès réunit huit terrains à bâtir de 601 à 1 063 m², proposés par l'aménageur PONTHIEU DH. Le plan, la disponibilité et le prix vous sont communiqués lors de notre échange.
 
 - [Appelez-nous au 06 20 53 43 92](tel:+33620534392)
 - [Voir les huit lots](/lots)
@@ -147,7 +147,7 @@ L'offre packagée n'est pas un défaut en soi : elle simplifie la démarche. Ell
 
 ## Comment acheter un terrain libre de constructeur à vendre à Biver ?
 
-À Biver (13120 Gardanne), le Clos des Cyprès réunit huit terrains à bâtir libres de constructeur, de 500 à 1 133 m², livrés viabilisés et proposés par l'aménageur PONTHIEU DH. Vous y choisissez votre architecte et votre constructeur. Le plan, la disponibilité et le prix vous sont communiqués lors de notre échange : [appelez-nous au 06 20 53 43 92](tel:+33620534392) ou [envoyez-nous un message](/contact).
+À Biver (13120 Gardanne), le Clos des Cyprès réunit huit terrains à bâtir libres de constructeur, de 601 à 1 063 m², livrés viabilisés et proposés par l'aménageur PONTHIEU DH. Vous y choisissez votre architecte et votre constructeur. Le plan, la disponibilité et le prix vous sont communiqués lors de notre échange : [appelez-nous au 06 20 53 43 92](tel:+33620534392) ou [envoyez-nous un message](/contact).
 
 L'achat d'un lot suit quatre étapes :
 

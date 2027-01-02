@@ -72,7 +72,7 @@ Sous permis d'aménager, l'indemnité d'immobilisation est plafonnée à 5 % du 
 - **Un calendrier imposé** : le permis de construire d'un lot ne peut, en principe, être accordé qu'à l'achèvement des travaux d'aménagement (art. R. 442-18) ; les exceptions sont dans [le permis de construire en lotissement avant la livraison](/blog/permis-de-construire-lotissement-avant-livraison/).
 
 :::cta Un lot viabilisé et libre de constructeur à Biver ?
-Le Clos des Cyprès réunit huit terrains de 500 à 1 133 m², sous permis d'aménager, livrés viabilisés. Le plan, la disponibilité et le prix vous sont communiqués lors de notre échange.
+Le Clos des Cyprès réunit huit terrains de 601 à 1 063 m², sous permis d'aménager, livrés viabilisés. Le plan, la disponibilité et le prix vous sont communiqués lors de notre échange.
 
 - [Voir les huit lots](/lots)
 - [Appelez-nous au 06 20 53 43 92](tel:+33620534392)

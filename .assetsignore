@@ -17,9 +17,12 @@ content
 docs
 
 # Planche PA9 (hypothèse d'implantation du dossier initial : 9 lots) : conservée dans le dépôt, NON déployée.
-# Le plan de composition à 8 lots (plan-officiel-composition*) est le seul plan publié.
 images-optimized/plan-masse-aerial-villas-v2*
 images-optimized/plan-officiel-implantation*
+
+# Plan de composition PA4 du 3 avril 2026 : plus cité par aucune page, et ses surfaces ne sont plus celles
+# communiquées par l'aménageur le 1er janvier 2027. Conservé dans le dépôt, NON déployé.
+images-optimized/plan-officiel-composition*
 
 # Photos drone originales non-optimisées (~105 Mo) — le site sert les WebP
 assets

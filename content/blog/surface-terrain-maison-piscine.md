@@ -20,7 +20,7 @@ format: chiffres
 photos: piscine-jardin-pinede-provence=pleine@50% 70%
 ---
 
-Il n'existe pas de **surface de terrain pour une maison avec piscine** valable partout : un PLU ne peut plus fixer de taille minimale de terrain. Dans notre exemple, une maison de plain-pied de 120 m² au sol, sa terrasse, un bassin de 32 m² et ses abords, l'allée et deux places occupent 260 m², soit 52 % d'un terrain de 500 m². L'emprise au sol, les reculs, la pleine terre et le stationnement de la zone disent ensuite si le projet passe. Voici la méthode, puis les autorisations et la taxe. Les huit [terrains du Clos des Cyprès](/lots) vont de 500 à 1 133 m².
+Il n'existe pas de **surface de terrain pour une maison avec piscine** valable partout : un PLU ne peut plus fixer de taille minimale de terrain. Dans notre exemple, une maison de plain-pied de 120 m² au sol, sa terrasse, un bassin de 32 m² et ses abords, l'allée et deux places occupent 260 m², soit 52 % d'un terrain de 500 m². L'emprise au sol, les reculs, la pleine terre et le stationnement de la zone disent ensuite si le projet passe. Voici la méthode, puis les autorisations et la taxe. Les huit [terrains du Clos des Cyprès](/lots) vont de 601 à 1 063 m².
 
 Les règles et les montants cités sont ceux en vigueur au 09/10/2026. Cet article est une information générale : il ne remplace ni le règlement de la zone, ni l'avis de la mairie, ni celui du notaire.
 
@@ -82,7 +82,7 @@ Le PLUi évolue : l'enquête publique sur la révision allégée n° 1 s'est ten
 Pour une piscine enterrée comme pour une autre, cela dépend de la définition du règlement. Pour le Service-Public, une piscine constitue de l'emprise au sol, alors qu'une terrasse de plain-pied sans fondations profondes en est exclue. Mais un PLU précise ses propres définitions. Celui du Pays d'Aix exclut le bassin des piscines non couvertes de l'emprise au sol, compte les terrasses de plus de 0,60 m de haut, traite le local technique d'une piscine comme une annexe et retire piscines et terrasses des « espaces libres ». Pour un bassin sous abri ou un local technique construit, demandez à la mairie comment le règlement les compte.
 
 :::cta Un projet de maison avec piscine à Biver ?
-Pour situer votre projet sur l'un des huit terrains, de 500 à 1 133 m², parlons-en : les règles applicables à chaque lot vous sont présentées lors de notre échange, sans engagement.
+Pour situer votre projet sur l'un des huit terrains, de 601 à 1 063 m², parlons-en : les règles applicables à chaque lot vous sont présentées lors de notre échange, sans engagement.
 
 - [Voir les huit lots](/lots)
 - [Nous contacter](/contact)
@@ -159,7 +159,7 @@ Cela dépend du PLU et, en lotissement, de son règlement. Le PLUi du Pays d'Aix
 Pour le Service-Public, une piscine constitue de l'emprise au sol, mais chaque PLU peut préciser sa définition. Le PLUi du Pays d'Aix, dans la version consultée, exclut le bassin des piscines non couvertes de l'emprise au sol, mais compte les terrasses de plus de 0,60 m de haut. Vérifiez le lexique du règlement et la zone de votre terrain.
 
 ### Peut-on construire une piscine dans un lotissement ?
-Le règlement de lotissement et le cahier des charges s'ajoutent au PLU et peuvent encadrer l'implantation et l'aspect des constructions. Lisez-les avant de signer. Pour les huit terrains du Clos des Cyprès, de 500 à 1 133 m², les règles de chaque lot vous sont présentées lors de notre échange : [appelez-nous au 06 20 53 43 92](tel:+33620534392) ou [écrivez-nous](/contact).
+Le règlement de lotissement et le cahier des charges s'ajoutent au PLU et peuvent encadrer l'implantation et l'aspect des constructions. Lisez-les avant de signer. Pour les huit terrains du Clos des Cyprès, de 601 à 1 063 m², les règles de chaque lot vous sont présentées lors de notre échange : [appelez-nous au 06 20 53 43 92](tel:+33620534392) ou [écrivez-nous](/contact).
 
 ### Quelle surface de terrain pour construire une maison de 100 m² ?
 Une maison de 100 m² de surface de plancher n'occupe pas 100 m² au sol : la surface de plancher se mesure au nu intérieur, sans garage ni épaisseur des murs, alors que l'emprise au sol les inclut. Avec un étage, l'emprise est plus petite qu'en plain-pied. Au terrain s'ajoutent les reculs, le stationnement et la pleine terre de la zone.

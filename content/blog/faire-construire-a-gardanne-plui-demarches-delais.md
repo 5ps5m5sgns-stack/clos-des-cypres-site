@@ -86,7 +86,7 @@ Le dossier de permis d'une maison individuelle comprend les pièces PCMI1 à PCM
 Le service urbanisme de Gardanne se trouve au bâtiment Saint-Roch, avenue de Nice, 13120 Gardanne. Téléphone : 04 42 51 79 62. Il ouvre de 8 h 30 à 12 h et de 13 h 30 à 17 h, sauf les mardis et jeudis ([mairie de Gardanne](https://www.ville-gardanne.fr/vivre-a-gardanne/urbanisme/demarches-dautorisation-durbanisme/), horaires relevés le 27/12/2026). Il traite les certificats d'urbanisme, les déclarations préalables et les permis de toute la commune, Biver compris.
 
 :::cta Faire construire à Biver ?
-Les huit terrains du Clos des Cyprès, de 500 à 1 133 m², sont libres de constructeur : vous choisissez votre architecte ou votre constructeur. Le plan, la disponibilité et le prix vous sont communiqués lors de notre échange.
+Les huit terrains du Clos des Cyprès, de 601 à 1 063 m², sont libres de constructeur : vous choisissez votre architecte ou votre constructeur. Le plan, la disponibilité et le prix vous sont communiqués lors de notre échange.
 
 - [Voir les huit lots](/lots)
 - [Appelez-nous au 06 20 53 43 92](tel:+33620534392)

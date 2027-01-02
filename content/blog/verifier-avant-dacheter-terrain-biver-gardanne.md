@@ -132,7 +132,7 @@ Un lotissement ajoute des règles ([Service-Public](https://www.service-public.g
 - l'état des risques et, en zone argileuse, l'étude géotechnique ;
 - le bornage et le plan du lot.
 
-Le Clos des Cyprès, à Biver, réunit huit terrains à bâtir libres de constructeur, de 500 à 1 133 m², proposés par l'aménageur PONTHIEU DH. Le règlement de lotissement, l'état des risques et les études techniques, comme le plan, la disponibilité et le prix, vous sont présentés lors de notre échange téléphonique. Démarche complète : [acheter un terrain en lotissement à Gardanne et à Biver](/blog/guide-acheter-terrain-lotissement-gardanne-biver/).
+Le Clos des Cyprès, à Biver, réunit huit terrains à bâtir libres de constructeur, de 601 à 1 063 m², proposés par l'aménageur PONTHIEU DH. Le règlement de lotissement, l'état des risques et les études techniques, comme le plan, la disponibilité et le prix, vous sont présentés lors de notre échange téléphonique. Démarche complète : [acheter un terrain en lotissement à Gardanne et à Biver](/blog/guide-acheter-terrain-lotissement-gardanne-biver/).
 
 ## Acheter un terrain : que savoir avant de signer, et que fait le notaire ?
 

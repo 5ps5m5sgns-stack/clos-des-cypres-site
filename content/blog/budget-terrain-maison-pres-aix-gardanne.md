@@ -80,7 +80,7 @@ La taxe n'est pas due à l'acte : vous déclarez les travaux terminés sur impot
 Si vous financez votre résidence principale avec un PTZ, Gardanne exonère de la part communale 40 % des surfaces situées au-delà des 100 premiers mètres carrés, hors annexes (art. 1635 quater E du code général des impôts) : à confirmer en mairie. Exemple dans [le calcul de la taxe d'aménagement](/blog/taxe-d-amenagement-maison-calcul/).
 
 :::cta Comparer ce budget à un terrain précis ?
-Le Clos des Cyprès réunit huit terrains à bâtir libres de constructeur, de 500 à 1 133 m², à Biver (13120 Gardanne), proposés par l'aménageur PONTHIEU DH. Le plan, la disponibilité et le prix vous sont communiqués lors de notre échange.
+Le Clos des Cyprès réunit huit terrains à bâtir libres de constructeur, de 601 à 1 063 m², à Biver (13120 Gardanne), proposés par l'aménageur PONTHIEU DH. Le plan, la disponibilité et le prix vous sont communiqués lors de notre échange.
 
 - [Voir les huit lots](/lots)
 - [Appelez-nous au 06 20 53 43 92](tel:+33620534392)

@@ -14,7 +14,7 @@ BASE = "https://clos-des-cypres.fr"
 LLMS_DATE_FR = os.environ.get("LLMS_DATE_FR")  # facultatif : « JJ/MM/AAAA » imposé ; sinon date la plus récente du sitemap
 
 RESUME = (
-    "Lotissement de huit terrains à bâtir, de 500 à 1 133 m², libres de constructeur, avenue du Pilon du Roy, à Biver "
+    "Lotissement de huit terrains à bâtir, de 601 à 1 063 m², libres de constructeur, avenue du Pilon du Roy, à Biver "
     "(commune de Gardanne, 13120, Bouches-du-Rhône), à environ 25 minutes d'Aix-en-Provence et 30 minutes de Marseille en voiture. "
     "Permis d'aménager n° PA 013 041 22 K0001 délivré ; livraison des terrains viabilisés prévue en mars 2027. "
     "Le plan, la disponibilité et le prix des lots sont communiqués lors d'un échange (06 20 53 43 92, ventes@ponthieu.fr) : "
@@ -71,7 +71,9 @@ def lots():
     """Surfaces des lots, lues dans les cartes de lots.html (jamais saisies ici : une seule source de vérité)."""
     s = open(os.path.join(ROOT, "lots.html"), encoding="utf-8").read()
     rows = re.findall(r'<li class="lotcard[^"]*" id="lot-(\d+)">.*?<p class="lotcard__surface">.*?</span>([\d&;a-z]+)<i>m²</i>', s, re.S)
-    return [(n, html.unescape(v).replace("\u00a0", " ")) for n, v in rows]
+    jardins = dict(re.findall(r'<li class="lotcard[^"]*" id="lot-(\d+)">(?:(?!</li>).)*?<span class="lotcard__jardin"[^>]*>\+ jardin ([\d&;a-z]+?)(?:&nbsp;)?m²', s, re.S))
+    return [(n, html.unescape(v).replace("\u00a0", " ") + (" m² + jardin attenant de %s" % html.unescape(jardins[n]).strip() if n in jardins else ""))
+            for n, v in rows]
 
 
 paths = [u[len(BASE):] or "/" for u in re.findall(r"<loc>([^<]+)</loc>", sitemap)]
@@ -83,7 +85,7 @@ for p in posts:
 out = ["# Le Clos des Cyprès", "", "> " + RESUME.replace("{DATE_FR}", DATE_FR), ""]
 LOTS = lots()
 if LOTS:
-    out += ["## Les %d lots (surface issue du plan de composition ; disponibilité et prix : lors d'un échange)" % len(LOTS), "",
+    out += ["## Les %d lots (surfaces communiquées par l'aménageur ; disponibilité et prix : lors d'un échange)" % len(LOTS), "",
             "| Lot | Surface |", "|---|---|"] + ["| Lot %s | %s m² |" % (n, v) for n, v in LOTS] + [""]
 out += ["## Le lotissement"]
 out += [line(p) for p in LOTISSEMENT if p in paths]

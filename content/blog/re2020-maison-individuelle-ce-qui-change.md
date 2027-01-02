@@ -121,7 +121,7 @@ Avant de signer, que ce soit un contrat de constructeur ou d'architecte ([les di
 5. **Le calendrier** : l'attestation d'achèvement conditionne la déclaration d'achèvement des travaux.
 
 :::cta Un terrain pour construire une maison RE2020 à Biver ?
-Huit terrains à bâtir libres de constructeur, de 500 à 1 133 m², livrés viabilisés et bornés. Le plan, la disponibilité et le prix des lots vous sont communiqués lors de notre échange avec l'aménageur.
+Huit terrains à bâtir libres de constructeur, de 601 à 1 063 m², livrés viabilisés et bornés. Le plan, la disponibilité et le prix des lots vous sont communiqués lors de notre échange avec l'aménageur.
 
 - [Appelez-nous au 06 20 53 43 92](tel:+33620534392)
 - [Voir les huit lots](/lots)

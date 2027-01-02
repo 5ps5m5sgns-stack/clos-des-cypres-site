@@ -104,7 +104,7 @@ Deux situations demandent une attention particulière :
 - **la piscine** : elle prend une bonne part du jardin sud. Voir [quelle surface de terrain pour une maison avec piscine](/blog/surface-terrain-maison-piscine/).
 
 :::cta Étudier l'orientation d'un lot à Biver
-Les huit terrains du Clos des Cyprès, de 500 à 1 133 m², sont libres de constructeur : vous choisissez qui dessine la maison. Le plan vous est communiqué lors de notre échange, et la visite se fait sur rendez-vous.
+Les huit terrains du Clos des Cyprès, de 601 à 1 063 m², sont libres de constructeur : vous choisissez qui dessine la maison. Le plan vous est communiqué lors de notre échange, et la visite se fait sur rendez-vous.
 
 - [Voir les huit lots](/lots)
 - [Appelez-nous au 06 20 53 43 92](tel:+33620534392)

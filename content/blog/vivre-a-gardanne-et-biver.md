@@ -61,7 +61,7 @@ Autres points vérifiables :
 - **Budget** : les prix ne sont pas comparés ici ; voyez le [budget d'une maison près d'Aix-en-Provence et de Gardanne](/blog/budget-terrain-maison-pres-aix-gardanne/).
 
 :::cta Un projet de terrain à Biver ?
-Huit terrains libres de constructeur, de 500 à 1 133 m², à Biver. Le plan, la disponibilité et le prix sont communiqués lors de notre échange.
+Huit terrains libres de constructeur, de 601 à 1 063 m², à Biver. Le plan, la disponibilité et le prix sont communiqués lors de notre échange.
 
 - [Voir les huit lots](/lots)
 - [Nous contacter](/contact)
@@ -141,7 +141,7 @@ Les demandes d'urbanisme se déposent en ligne depuis le 1er janvier 2022 ou sur
 
 Pour un **terrain à vendre à Gardanne**, deux voies existent : un lot de lotissement, vendu par l'aménageur ([les étapes de l'achat en lotissement](/blog/guide-acheter-terrain-lotissement-gardanne-biver/)), ou un terrain vendu par un propriétaire. Dans ce second cas, la mairie rappelle que plusieurs droits de préemption peuvent s'appliquer selon le bien (urbain, SAFER, espaces naturels sensibles) : le notaire dépose alors une déclaration d'intention d'aliéner, instruite en deux mois pour le droit de préemption urbain.
 
-Le Clos des Cyprès, à Biver, propose huit terrains à bâtir libres de constructeur, de 500 à 1 133 m², vendus par l'aménageur PONTHIEU DH. Sur le sens de « libre de constructeur », voyez la [définition d'un terrain libre de constructeur](/blog/terrain-libre-de-constructeur-definition/).
+Le Clos des Cyprès, à Biver, propose huit terrains à bâtir libres de constructeur, de 601 à 1 063 m², vendus par l'aménageur PONTHIEU DH. Sur le sens de « libre de constructeur », voyez la [définition d'un terrain libre de constructeur](/blog/terrain-libre-de-constructeur-definition/).
 
 ## Questions fréquentes
 
@@ -165,7 +165,7 @@ Au centre, le marché se tient le mercredi, le vendredi et le dimanche, de 7 h �
 Oui, sur un terrain constructible, dans le respect du PLUi du Pays d'Aix, opposable depuis le 19 décembre 2024. Un permis de construire est nécessaire pour une construction neuve de plus de 20 m² de surface de plancher ; la demande se dépose en ligne ou au service urbanisme de la mairie. En lotissement, d'autres documents s'ajoutent : voir [les étapes d'achat](/blog/guide-acheter-terrain-lotissement-gardanne-biver/).
 
 ### Où trouver un terrain à vendre à Gardanne ?
-Un terrain se vend en lotissement, par un aménageur, ou par un propriétaire, avec un notaire. Dans les deux cas, vérifiez qu'il est constructible et lisez les règles du PLUi : voir [ce qu'il faut vérifier avant d'acheter](/blog/verifier-avant-dacheter-terrain-biver-gardanne/). À Biver, le Clos des Cyprès propose huit terrains libres de constructeur, de 500 à 1 133 m² ; le plan, la disponibilité et le prix sont communiqués lors de notre échange. Voir le [terrain à bâtir à Gardanne](/terrain-a-batir-gardanne).
+Un terrain se vend en lotissement, par un aménageur, ou par un propriétaire, avec un notaire. Dans les deux cas, vérifiez qu'il est constructible et lisez les règles du PLUi : voir [ce qu'il faut vérifier avant d'acheter](/blog/verifier-avant-dacheter-terrain-biver-gardanne/). À Biver, le Clos des Cyprès propose huit terrains libres de constructeur, de 601 à 1 063 m² ; le plan, la disponibilité et le prix sont communiqués lors de notre échange. Voir le [terrain à bâtir à Gardanne](/terrain-a-batir-gardanne).
 :::
 
 :::source

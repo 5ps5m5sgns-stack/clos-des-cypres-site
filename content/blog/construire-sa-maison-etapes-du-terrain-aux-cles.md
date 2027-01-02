@@ -90,7 +90,7 @@ La loi ne l'interdit pas, mais elle pose une condition de desserte : si des trav
 Qui raccorde et qui paie : voir [la viabilisation d'un terrain](/blog/viabilisation-terrain-raccordements/). Au Clos des Cyprès, les lots seront livrés viabilisés et bornés ; la page des [lots](/lots) précise les réseaux.
 
 :::cta Un terrain pour construire votre maison à Biver ?
-Le Clos des Cyprès réunit huit terrains à bâtir libres de constructeur à Biver (Gardanne), de 500 à 1 133 m², proposés par l'aménageur PONTHIEU DH. Le plan, la disponibilité et le prix sont communiqués lors de notre échange.
+Le Clos des Cyprès réunit huit terrains à bâtir libres de constructeur à Biver (Gardanne), de 601 à 1 063 m², proposés par l'aménageur PONTHIEU DH. Le plan, la disponibilité et le prix sont communiqués lors de notre échange.
 
 - [Voir les huit lots](/lots)
 - [Nous contacter](/contact)

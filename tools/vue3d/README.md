@@ -8,7 +8,7 @@ La page `/lotissement-3d` (affichée seule ou dans le cadre « Explorer en 3D »
 | `lotissement-3d-config.js` | écrit à la main : réglages (`window.LOTISSEMENT`), chargé avant la scène |
 | `lotissement-3d.min.js` | **fabriqué** à partir de `tools/vue3d/src/` (commande ci-dessous) |
 | `images-optimized/vue3d-sol-v2-*.webp` | fabriqués par `sol.py` à partir de `sol-source.jpg` |
-| `images-optimized/apercu-lotissement-3d-v2*` | fabriqués par `apercus.py` (photos de la scène) |
+| `images-optimized/apercu-lotissement-3d-v3*` | fabriqués par `apercus.py` (photos de la scène) |
 
 Rien de ce dossier n'est mis en ligne (`tools` est dans `.assetsignore`).
 

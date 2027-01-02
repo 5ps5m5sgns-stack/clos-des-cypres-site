@@ -155,7 +155,7 @@ Faites inscrire dans la promesse les deux lots et ce que le notaire a confirmé.
 
 ## Acheter un lot au Clos des Cyprès, à Biver
 
-Le Clos des Cyprès réunit huit terrains à bâtir [libres de constructeur](/blog/terrain-libre-de-constructeur-definition/), de 500 à 1 133 m², à Biver (13120 Gardanne), à environ 25 minutes d'Aix-en-Provence et 30 minutes de Marseille en voiture. L'aménageur PONTHIEU DH les vend directement. Le permis d'aménager est délivré ; le dossier est consultable à la mairie de Gardanne (service urbanisme, bâtiment Saint-Roch, avenue de Nice). La livraison des terrains viabilisés est prévue en mars 2027, sous réserve de l'avancement du chantier, et l'acte authentique se signe à la livraison.
+Le Clos des Cyprès réunit huit terrains à bâtir [libres de constructeur](/blog/terrain-libre-de-constructeur-definition/), de 601 à 1 063 m², à Biver (13120 Gardanne), à environ 25 minutes d'Aix-en-Provence et 30 minutes de Marseille en voiture. L'aménageur PONTHIEU DH les vend directement. Le permis d'aménager est délivré ; le dossier est consultable à la mairie de Gardanne (service urbanisme, bâtiment Saint-Roch, avenue de Nice). La livraison des terrains viabilisés est prévue en mars 2027, sous réserve de l'avancement du chantier, et l'acte authentique se signe à la livraison.
 
 Le règlement de lotissement, l'état des risques et les études techniques vous sont présentés lors de notre échange téléphonique, comme le plan, la disponibilité et le prix des lots. Avant de signer, relisez [ce qu'il faut vérifier avant d'acheter à Biver](/blog/verifier-avant-dacheter-terrain-biver-gardanne/) et parcourez notre page [terrain à bâtir à Gardanne](/terrain-a-batir-gardanne).
 

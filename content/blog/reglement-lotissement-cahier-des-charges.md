@@ -152,7 +152,7 @@ Voir aussi [construire sa maison : les étapes](/blog/construire-sa-maison-etape
 
 ## Et pour un lot au Clos des Cyprès, à Biver ?
 
-Le Clos des Cyprès réunit huit terrains libres de constructeur, de 500 à 1 133 m², livrés viabilisés. Le permis d'aménager PA 013 041 22 K0001 est délivré ; son dossier se consulte à la mairie de Gardanne. Livraison prévue en mars 2027, sous réserve de l'avancement du chantier ; acte authentique à la livraison.
+Le Clos des Cyprès réunit huit terrains libres de constructeur, de 601 à 1 063 m², livrés viabilisés. Le permis d'aménager PA 013 041 22 K0001 est délivré ; son dossier se consulte à la mairie de Gardanne. Livraison prévue en mars 2027, sous réserve de l'avancement du chantier ; acte authentique à la livraison.
 
 Le règlement de lotissement, l'état des risques et les études techniques vous sont présentés lors de notre échange téléphonique, comme le plan, la disponibilité et le prix des lots. Posez-y les questions de cet article : quels documents seront annexés à la promesse, existe-t-il un cahier des charges, une association syndicale ? Voir aussi [terrain à bâtir à Gardanne](/terrain-a-batir-gardanne).
 

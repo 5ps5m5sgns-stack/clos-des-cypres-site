@@ -83,7 +83,7 @@ Dans les secteurs inondables repérés sur la planche 4.2-D du PLUi, une piscine
 En secteur de feu de forêt, l'eau de la piscine ne remplace pas la défense incendie : dans les zones agricoles et naturelles, le règlement précise que les piscines ne sont pas considérées comme des réserves d'eau pour les secours. Les obligations de débroussaillement s'appliquent indépendamment : voir [le débroussaillement obligatoire en Provence](/blog/debroussaillement-obligatoire-terrain-provence/).
 
 :::cta Un terrain à Biver pour votre maison avec piscine ?
-Les huit lots du Clos des Cyprès, de 500 à 1 133 m², sont libres de constructeur et livrés viabilisés. Les documents du lotissement et l'état des risques vous sont présentés lors de notre échange.
+Les huit lots du Clos des Cyprès, de 601 à 1 063 m², sont libres de constructeur et livrés viabilisés. Les documents du lotissement et l'état des risques vous sont présentés lors de notre échange.
 
 - [Voir les huit lots](/lots)
 - [Appelez-nous au 06 20 53 43 92](tel:+33620534392)
